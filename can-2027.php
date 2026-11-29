@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/blog/helpers.php';
-$date_maj_page = '2026-11-18'; // à mettre à jour après chaque journée (résultats, classements)
+$date_maj_page = '2026-11-29'; // à mettre à jour après chaque journée (résultats, classements)
 
 $articlesAll = load_articles_index(__DIR__);
 $articlesCan = array_values(array_filter($articlesAll, fn($a) => ($a['categorie'] ?? '') === 'CAN' || in_array('CAN 2027', $a['etiquettes'] ?? [], true)));
@@ -12,7 +12,7 @@ include __DIR__ . '/templates/header.php';
 
 $lk = 'class="text-green-400 underline hover:text-green-300"';
 
-// Classements après la journée 4 (points ; départage : différence de buts puis buts marqués, ordre indicatif). Source : Foot Mercato, calendrier de chaque groupe.
+// Classements après la journée 4 (points ; départage entre équipes à égalité : confrontations directes (points, différence de buts, buts marqués, buts à l'extérieur), puis différence de buts générale, ordre indicatif). Source : Foot Mercato, calendrier de chaque groupe.
 $classements = [
     'A' => [['Maroc', 12], ['Gabon', 6], ['Niger', 3], ['Lesotho', 3]],
     'B' => [['Angola', 10], ['Égypte', 8], ['Malawi', 4], ['Soudan du Sud', 0]],
@@ -24,8 +24,8 @@ $classements = [
     'H' => [['Ouganda', 6], ['Libye', 5], ['Botswana', 4], ['Tunisie', 3]],
     'I' => [['Algérie', 7], ['Togo', 6], ['Zambie', 5], ['Burundi', 3]],
     'J' => [['Sénégal', 10], ['Mozambique', 7], ['Soudan', 3], ['Éthiopie', 3]],
-    'K' => [['Mali', 12], ['Rwanda', 6], ['Cap-Vert', 3], ['Liberia', 3]],
-    'L' => [['Guinée-Bissau', 10], ['Nigeria', 7], ['Madagascar', 2], ['Tanzanie', 2]],
+    'K' => [['Mali', 12], ['Rwanda', 6], ['Liberia', 3], ['Cap-Vert', 3]],
+    'L' => [['Guinée-Bissau', 10], ['Nigeria', 7], ['Tanzanie', 2], ['Madagascar', 2]],
 ];
 $groupesTitres = [
     'A' => 'Groupe A : Maroc, Gabon, Niger, Lesotho',

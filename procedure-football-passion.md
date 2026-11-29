@@ -682,6 +682,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **29 novembre 2026, Ligue 2** : texte J13/J14 recollé par l'utilisateur comparé à `data/matchs.json` : scores J13 et programme J14 identiques, sauf l'heure de Rodez - Reims (lundi 7 décembre) corrigée de 19h45 à 20h45.
 
+- **29 novembre 2026, CAN 2027 (classements des 12 groupes après la J4)** : tableau recollé par l'utilisateur comparé à `$classements` de `can-2027.php` : points et ordre identiques dans les 10 groupes ; deux ordres corrigés pour les égalités de points, selon les confrontations directes (Flashscore) : groupe K, Liberia devant Cap-Vert (4-2 puis 2-0 pour Liberia au retour ; aller-retour à égalité de points et de buts, avantage buts à l'extérieur) ; groupe L, Tanzanie devant Madagascar (nul 1-1, but à l'extérieur). Commentaire de départage et `$date_maj_page` mis à jour.
+
 *Dernière mise à jour : 29 novembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026

@@ -680,7 +680,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **28 novembre 2026, articles Ligue Europa J5 (id 117) et Ligue Conférence J4 (id 118)** : `ligue-europa-journee-5-om-levski-rennes-nec-lyon-2026-2027` (catégorie Europa ; OM 24e avec 6 pts, Rennes 22e, Lyon 14e, Bournemouth leader parfait 15 pts) et `ligue-conference-journee-4-hearts-monaco-brighton-ajax-2026-2027` (catégorie Conference ; Monaco leader 12/12, Brighton 10 pts, Ajax meilleure attaque 13 buts, six équipes à 9 pts). Scores et classements calculés depuis `data/matchs.json` (points, différence de buts, buts marqués ; unicité des clubs français vérifiée par script). Vignettes générées par script (`vign-spec.ps1` + `vign-spec.json`), pas de reel Facebook fourni.
 
-*Dernière mise à jour : 28 novembre 2026*
+- **29 novembre 2026, Ligue 2** : texte J13/J14 recollé par l'utilisateur comparé à `data/matchs.json` : scores J13 et programme J14 identiques, sauf l'heure de Rodez - Reims (lundi 7 décembre) corrigée de 19h45 à 20h45.
+
+*Dernière mise à jour : 29 novembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

@@ -1,5 +1,20 @@
 [
     {
+        "id": 119,
+        "slug": "eliminatoires-can-2027-classements-journee-4",
+        "titre": "Éliminatoires CAN 2027 : les 12 classements après la 4e journée, Maroc et Mali en tête",
+        "categorie": "CAN",
+        "etiquettes": [
+            "CAN 2027",
+            "Éliminatoires"
+        ],
+        "date": "2026-11-29",
+        "extrait": "Après la 4e journée des éliminatoires de la CAN 2027, le Maroc et le Mali comptent 12 points. Voici les classements des 12 groupes, les chiffres marquants et la suite en mars 2027.",
+        "vignette": "/images/eliminatoires-can-2027-classements-journee-4.jpg",
+        "image_alt": "Éliminatoires CAN 2027 : classements des 12 groupes après la journée 4, Maroc et Mali en tête avec 12 points",
+        "titre_court": "CAN 2027 : les 12 classements après la J4"
+    },
+    {
         "id": 117,
         "slug": "ligue-europa-journee-5-om-levski-rennes-nec-lyon-2026-2027",
         "titre": "Ligue Europa, journée 5 : l'OM bat Levski Sofia (1-0), Rennes cède à Nimègue (3-1), Lyon accroché (0-0)",

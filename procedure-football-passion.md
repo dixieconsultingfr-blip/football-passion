@@ -684,6 +684,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **29 novembre 2026, CAN 2027 (classements des 12 groupes après la J4)** : tableau recollé par l'utilisateur comparé à `$classements` de `can-2027.php` : points et ordre identiques dans les 10 groupes ; deux ordres corrigés pour les égalités de points, selon les confrontations directes (Flashscore) : groupe K, Liberia devant Cap-Vert (4-2 puis 2-0 pour Liberia au retour ; aller-retour à égalité de points et de buts, avantage buts à l'extérieur) ; groupe L, Tanzanie devant Madagascar (nul 1-1, but à l'extérieur). Commentaire de départage et `$date_maj_page` mis à jour.
 
+- **29 novembre 2026, article CAN 2027 : classements après la J4 (id 119)** : `eliminatoires-can-2027-classements-journee-4`, catégorie CAN, tableau des 12 groupes (points et différence de buts) d'après le tableau détaillé fourni par l'utilisateur (cohérence vérifiée par script : V+N+D, points, buts marqués = buts encaissés par groupe, ordre des points). Chiffres marquants : Maroc et Mali 12 pts, Égypte 10-0, Afrique du Sud meilleure attaque (11), Soudan 12 buts encaissés. Ordre K et L selon confrontations directes. Vignette générée par script (`vign-spec.ps1`). Complète les articles 48 (J1) et 107 (qualifiés).
+
 *Dernière mise à jour : 29 novembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026

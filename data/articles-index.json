@@ -1,5 +1,20 @@
 [
     {
+        "id": 120,
+        "slug": "ligue-1-journee-12-lens-angers-sima-psg-lorient-monaco-ol-2026-2027",
+        "titre": "Ligue 1, journée 12 : Sima signe un quintuplé à Angers (2-5), Monaco gagne à Lyon (3-1), l'OM s'impose à Auxerre (2-0)",
+        "categorie": "L1",
+        "etiquettes": [
+            "Ligue 1",
+            "Clubs français"
+        ],
+        "date": "2026-11-30",
+        "extrait": "Angers 2-5 Lens avec cinq buts de Sima, PSG 2-0 Lorient, Nice 4-1 Troyes, Auxerre 0-2 OM, OL 1-3 Monaco : les neuf résultats de la 12e journée de Ligue 1 (27 au 29 novembre 2026) et le classement avec le PSG leader.",
+        "vignette": "/images/ligue-1-journee-12-lens-angers-sima-psg-lorient-monaco-ol-2026-2027.webp",
+        "image_alt": "Ligue 1 journee 12, resultats du 27 au 29 novembre 2026 : Angers 2-5 Lens (quintuple de Sima), PSG 2-0 Lorient, Nice 4-1 Troyes, Lyon 1-3 Monaco",
+        "titre_court": "L1 J12 : Sima x5 à Angers, Monaco bat l'OL"
+    },
+    {
         "id": 119,
         "slug": "eliminatoires-can-2027-classements-journee-4",
         "titre": "Éliminatoires CAN 2027 : les 12 classements après la 4e journée, Maroc et Mali en tête",

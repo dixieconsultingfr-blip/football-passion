@@ -686,7 +686,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **29 novembre 2026, article CAN 2027 : classements après la J4 (id 119)** : `eliminatoires-can-2027-classements-journee-4`, catégorie CAN, tableau des 12 groupes (points et différence de buts) d'après le tableau détaillé fourni par l'utilisateur (cohérence vérifiée par script : V+N+D, points, buts marqués = buts encaissés par groupe, ordre des points). Chiffres marquants : Maroc et Mali 12 pts, Égypte 10-0, Afrique du Sud meilleure attaque (11), Soudan 12 buts encaissés. Ordre K et L selon confrontations directes. Vignette générée par script (`vign-spec.ps1`). Complète les articles 48 (J1) et 107 (qualifiés).
 
-*Dernière mise à jour : 29 novembre 2026*
+- **30 novembre 2026, article Ligue 1 journée 12 (id 120)** : `ligue-1-journee-12-lens-angers-sima-psg-lorient-monaco-ol-2026-2027`, catégorie L1 ; 9 scores (27-29/11) et classement depuis `data/matchs.json` (PSG 29 pts, Paris FC 23, OM 3e à 21 pts, Le Havre dernier 2 pts) ; quintuplé de Sima, triplé de Wahi, buteurs OM (Gouiri, Paixão) et scénario Toulouse-Rennes repris du texte fourni (non vérifiés, « historique » non repris) ; reel Facebook 1865461331145525 intégré ; vignette `l1.png` (verticale 941x1672) convertie en WebP 1200x675 avec fond flouté.
+
+*Dernière mise à jour : 30 novembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

@@ -1,5 +1,35 @@
 [
     {
+        "id": 122,
+        "slug": "la-roche-vf-ligue-3-portrait-club-vendee-ville-napoleonienne-2026-2027",
+        "titre": "La Roche VF en Ligue 3 : portrait du leader vendéen, né de la fusion de 1989, dans la ville fondée par Napoléon",
+        "categorie": "L3",
+        "etiquettes": [
+            "La Roche VF",
+            "Ligue 3"
+        ],
+        "date": "2026-11-30",
+        "extrait": "Né de la fusion de deux clubs en 1989, passé par la Division d'honneur il y a treize ans, le Vendée Foot Club La Roche-sur-Yon, ou La Roche VF, est leader de la Ligue 3. Portrait du club et de la ville fondée par Napoléon.",
+        "vignette": "/images/la-roche-vf-ligue-3-portrait-modele.jpg",
+        "image_alt": "La Roche VF en Ligue 3, saison 2026-2027 : Vendée Foot Club fondé en 1989, stade Henri-Desgrange, ville de Napoléon en Vendée, maillot rouge",
+        "titre_court": "La Roche VF en Ligue 3 : portrait du leader"
+    },
+    {
+        "id": 121,
+        "slug": "orleans-ligue-3-portrait-club-guepe-jeanne-d-arc-2026-2027",
+        "titre": "US Orléans en Ligue 3 : portrait du club à la guêpe, de la finale de Coupe de France 1980 à la renaissance, dans la ville de Jeanne d'Arc",
+        "categorie": "L3",
+        "etiquettes": [
+            "US Orléans",
+            "Ligue 3"
+        ],
+        "date": "2026-11-30",
+        "extrait": "Finaliste de la Coupe de France en 1980, liquidé en 1992, passé par la Ligue 2 entre 2014 et 2020, l'US Orléans dispute la Ligue 3 en jaune et rouge. Portrait du club à la guêpe et de la ville de Jeanne d'Arc.",
+        "vignette": "/images/orleans-ligue-3-portrait-modele.jpg",
+        "image_alt": "US Orléans en Ligue 3, saison 2026-2027 : club fondé en 1976, stade de la Source, ville de Jeanne d'Arc, couleurs jaune et rouge",
+        "titre_court": "US Orléans en Ligue 3 : portrait du club"
+    },
+    {
         "id": 120,
         "slug": "ligue-1-journee-12-lens-angers-sima-psg-lorient-monaco-ol-2026-2027",
         "titre": "Ligue 1, journée 12 : Sima signe un quintuplé à Angers (2-5), Monaco gagne à Lyon (3-1), l'OM s'impose à Auxerre (2-0)",

@@ -690,7 +690,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **30 novembre 2026, deux nouveaux portraits Ligue 3 (ids 121 et 122)** : `orleans-ligue-3-portrait-club-guepe-jeanne-d-arc-2026-2027` (US Orléans : 14e, 14 pts) et `la-roche-vf-ligue-3-portrait-club-vendee-ville-napoleonienne-2026-2027` (La Roche VF : leader, 30 pts), choisis car ils s'affrontent à J14 avec Aubagne (Orléans) et Rouen (La Roche VF). Sources Wikipédia FR (club, ville, stade) reformulées ; bilans, tableaux de résultats et classement calculés depuis `data/matchs.json`. Vignettes au modèle fixe (« CLUB | LIGUE 3 », 4 cartes sans score ni classement), sans logo (aucun logo libre trouvé sur Wikimedia Commons). Piège PowerShell noté : `$e` et `$E` désignent la même variable (insensible à la casse), ce qui avait mis « OrlÉans » en majuscule accentuée dans la vignette. `todolist.md` mis à jour (8 clubs restants).
 
-*Dernière mise à jour : 30 novembre 2026*
+- **1er décembre 2026, article Rennes dans la tourmente (id 123)** : `rennes-dans-la-tourmente-haise-limoge-toulouse-3-2-ligue-1-2026-2027`, catégorie L1 ; texte fourni (post Facebook rédigé par l'utilisateur) vérifié : limogeage de Franck Haise confirmé (annoncé le 27/11 après NEC 3-1 ; adjoints Nalis et Ramaré écartés ; intérim Tambouret ; piste Sage non officielle ; sources Médiasportif, Homme du Match, Foot01) ; « une seule victoire sur les huit derniers matchs » et « 11e place » vérifiés avec `data/matchs.json` (dernière victoire : 3-0 contre Strasbourg le 25/10, puis 4 défaites et 2 nuls, 7 buts pour 14 contre) ; doublé de Lepaul et scénario 3-0 non vérifiés (introuvables dans les recherches), formulés « d'après notre récit » ; mention du possible départ du président non reprise. Vignette `rennes.png` convertie en WebP 1200x675, alt renseigné.
+
+*Dernière mise à jour : 1er décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

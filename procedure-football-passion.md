@@ -692,7 +692,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **1er décembre 2026, article Rennes dans la tourmente (id 123)** : `rennes-dans-la-tourmente-haise-limoge-toulouse-3-2-ligue-1-2026-2027`, catégorie L1 ; texte fourni (post Facebook rédigé par l'utilisateur) vérifié : limogeage de Franck Haise confirmé (annoncé le 27/11 après NEC 3-1 ; adjoints Nalis et Ramaré écartés ; intérim Tambouret ; piste Sage non officielle ; sources Médiasportif, Homme du Match, Foot01) ; « une seule victoire sur les huit derniers matchs » et « 11e place » vérifiés avec `data/matchs.json` (dernière victoire : 3-0 contre Strasbourg le 25/10, puis 4 défaites et 2 nuls, 7 buts pour 14 contre) ; doublé de Lepaul et scénario 3-0 non vérifiés (introuvables dans les recherches), formulés « d'après notre récit » ; mention du possible départ du président non reprise. Vignette `rennes.png` convertie en WebP 1200x675, alt renseigné.
 
-*Dernière mise à jour : 1er décembre 2026*
+- **2 décembre 2026, article Mbappé ou Lamine Yamal (id 124)** : `mbappe-ou-lamine-yamal-qui-preferez-vous-stats-liga-2026-2027`, catégorie Actu, reel Facebook 2357489278406022 intégré, vignette `mbappe yamal blog.png` en WebP 1200x675. Vérifications : Clasico 25/10 2-1 doublé de Mbappé (Sky Sports), Liga Mbappé 14 buts / Yamal 11 buts et 11 passes (LaLiga). Écarts avec le texte fourni : Real 4-0 Real Sociedad le 2/12 (La Nouvelle Tribune), le Real revient à 3 points avant Barça-Atlético, « 3e avec 33 points » non repris ; total toutes compétitions de Mbappé = 20 selon Foot Mercato (22 non confirmé, mais présent sur la vignette) ; « plus de 40 % des buts » et « Yamal 90 minutes » non repris.
+
+*Dernière mise à jour : 2 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

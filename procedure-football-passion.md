@@ -694,7 +694,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **2 décembre 2026, article Mbappé ou Lamine Yamal (id 124)** : `mbappe-ou-lamine-yamal-qui-preferez-vous-stats-liga-2026-2027`, catégorie Actu, reel Facebook 2357489278406022 intégré, vignette `mbappe yamal blog.png` en WebP 1200x675. Vérifications : Clasico 25/10 2-1 doublé de Mbappé (Sky Sports), Liga Mbappé 14 buts / Yamal 11 buts et 11 passes (LaLiga). Écarts avec le texte fourni : Real 4-0 Real Sociedad le 2/12 (La Nouvelle Tribune), le Real revient à 3 points avant Barça-Atlético, « 3e avec 33 points » non repris ; total toutes compétitions de Mbappé = 20 selon Foot Mercato (22 non confirmé, mais présent sur la vignette) ; « plus de 40 % des buts » et « Yamal 90 minutes » non repris.
 
-*Dernière mise à jour : 2 décembre 2026*
+- **4 décembre 2026, article droits TV Ligue 1 (id 125)** : `droits-tv-ligue-1-negociation-2027-2032-bein-disney-calendrier-faq`, catégorie L1 ; texte fourni reformulé, calendrier, tableau des candidats, FAQ visible + JSON-LD FAQPage. Recoupé avec Selectra (beIN et Disney+ seuls candidats, CA à 19h, environ 350 M€/an espérés, Canal+ absent) ; publié avant le vote (résultat inconnu). Écartés ou corrigés : droits de la Liga attribués à Disney+ (non vérifiable), « Ligue 1+ pour pallier l'absence de diffuseur 2024-2025 » (lancée à l'été 2025), phrase tronquée sur l'application. Attention : `droits-tv-ligue-1.php` et l'article 83 indiquent encore un dépôt jusqu'au 7 décembre. Vignette générée par script (l1.png de Téléchargements = programme J13, non utilisée).
+
+*Dernière mise à jour : 4 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

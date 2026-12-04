@@ -1,13 +1,13 @@
 <?php
 require_once __DIR__ . '/blog/helpers.php';
-$date_maj_page = '2026-11-18'; // page evergreen : à mettre à jour à chaque nouvelle édition, vainqueur ou changement de format
+$date_maj_page = '2026-12-04'; // page evergreen : à mettre à jour à chaque nouvelle édition, vainqueur ou changement de format
 
 $articlesAll = load_articles_index(__DIR__);
 $articlesLdn = array_values(array_filter($articlesAll, fn($a) => in_array('Ligue des nations', $a['etiquettes'] ?? [], true)));
 usort($articlesLdn, fn($a, $b) => strtotime($b['date']) <=> strtotime($a['date']));
 
-$page_title = 'Ligue des Nations UEFA : classements, calendrier et palmarès';
-$meta_desc  = "Ligue des Nations UEFA : édition 2026-2027 en cours, les 14 groupes et leurs classements, palmarès (Portugal, France, Espagne), format et lien avec l'Euro 2028.";
+$page_title = 'Ligue des Nations UEFA : classements, finale 2027 et palmarès';
+$meta_desc  = "Ligue des Nations UEFA 2026-2027 : quarts de finale (mars 2027), Final 4 du 9 au 13 juin 2027, lieu non confirmé, classements des 14 groupes et palmarès.";
 $og_image   = '/images/stades/euro-2028-wembley-stadium.jpg';
 include __DIR__ . '/templates/header.php';
 
@@ -41,6 +41,14 @@ $palmares = [
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Où se joue la finale de la Ligue des Nations 2027 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le pays organisateur de la phase finale à quatre (9 au 13 juin 2027) n'est pas encore confirmé par l'UEFA. La presse évoque des candidatures de la France (Lyon et Saint-Étienne), de l'Angleterre et de l'Espagne. La finale est prévue le dimanche 13 juin 2027 à 21h."
+      }
+    },
     {
       "@type": "Question",
       "name": "Qu'est-ce que la Ligue des Nations UEFA ?",
@@ -209,9 +217,36 @@ $palmares = [
 </section>
 
 <!-- FAQ -->
+<!-- Quarts de finale et finale 2027 -->
+<section id="finale-2027" style="scroll-margin-top:5rem" class="mb-12">
+    <h2 class="text-2xl font-bold text-white mb-2">Finale de la Ligue des Nations 2027 : lieu, dates et quarts de finale</h2>
+    <p class="text-gray-300 text-sm leading-relaxed mb-4">La phase finale à quatre se jouera du <strong class="text-white">9 au 13 juin 2027</strong>. Son <strong class="text-white">pays organisateur n'est pas encore confirmé</strong> par l'UEFA ; la presse évoque des candidatures de la France (Lyon et Saint-Étienne), de l'Angleterre et de l'Espagne. Avant cela, les quarts de finale se jouent en aller-retour en mars 2027 (<a href="https://fr.uefa.com/uefanationsleague/news/02a2-1fea1a5fb8bb-bb734a0c7381-1000--ligue-des-nations-2026-27-le-calendrier-et-tous-les-resu/" target="_blank" rel="nofollow noopener noreferrer" class="text-green-400 underline">calendrier UEFA</a>).</p>
+    <div class="bg-gray-800 border border-gray-700 rounded-xl overflow-x-auto">
+        <table class="w-full text-sm">
+            <caption class="text-left text-gray-400 text-xs px-4 pt-3 pb-1">Ligue des Nations 2026-2027 : quarts de finale (mars 2027) et phase finale à quatre (juin 2027)</caption>
+            <thead><tr class="text-gray-500 uppercase text-xs border-b border-gray-700"><th class="text-left px-4 py-2">Date</th><th class="text-left px-4 py-2">Rencontres</th><th class="text-left px-4 py-2">Étape</th></tr></thead>
+            <tbody class="divide-y divide-gray-700/60 text-gray-300">
+<tr><td class="px-4 py-2 whitespace-nowrap text-white font-medium">25 mars 2027</td><td class="px-4 py-2">Espagne - France ; Belgique - Allemagne</td><td class="px-4 py-2 text-gray-400">Quart de finale aller, 20h45</td></tr>
+<tr><td class="px-4 py-2 whitespace-nowrap text-white font-medium">27 mars 2027</td><td class="px-4 py-2">Norvège - Angleterre (18h) ; Pays-Bas - Portugal (20h45)</td><td class="px-4 py-2 text-gray-400">Quart de finale aller</td></tr>
+<tr><td class="px-4 py-2 whitespace-nowrap text-white font-medium">28 mars 2027</td><td class="px-4 py-2">France - Espagne ; Allemagne - Belgique</td><td class="px-4 py-2 text-gray-400">Quart de finale retour, 20h45</td></tr>
+<tr><td class="px-4 py-2 whitespace-nowrap text-white font-medium">30 mars 2027</td><td class="px-4 py-2">Angleterre - Norvège ; Portugal - Pays-Bas</td><td class="px-4 py-2 text-gray-400">Quart de finale retour, 20h45</td></tr>
+<tr><td class="px-4 py-2 whitespace-nowrap text-white font-medium">9 et 10 juin 2027</td><td class="px-4 py-2">Demi-finales</td><td class="px-4 py-2 text-gray-400">Phase finale à quatre, 21h</td></tr>
+<tr><td class="px-4 py-2 whitespace-nowrap text-white font-medium">13 juin 2027</td><td class="px-4 py-2">Match pour la 3e place (15h, à confirmer) et finale (21h)</td><td class="px-4 py-2 text-gray-400">Phase finale à quatre</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
 <section id="faq" style="scroll-margin-top:5rem" class="mb-12">
     <h2 class="text-2xl font-bold text-white mb-5">Foire aux questions : Ligue des Nations</h2>
     <div class="space-y-3">
+        <details class="group bg-gray-800 border border-gray-700 rounded-xl p-5 open:border-green-700">
+            <summary class="text-white font-semibold cursor-pointer list-none flex justify-between items-center gap-4">
+                Où se joue la finale de la Ligue des Nations 2027 ?
+                <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
+            </summary>
+            <p class="text-gray-400 text-sm leading-relaxed mt-3">Le pays organisateur de la phase finale à quatre (9 au 13 juin 2027) n'est pas encore confirmé par l'UEFA. La presse évoque des candidatures de la France (Lyon et Saint-Étienne), de l'Angleterre et de l'Espagne. La finale est prévue le dimanche 13 juin 2027 à 21h.</p>
+        </details>
         <details class="group bg-gray-800 border border-gray-700 rounded-xl p-5 open:border-green-700">
             <summary class="text-white font-semibold cursor-pointer list-none flex justify-between items-center gap-4">
                 Qu'est-ce que la Ligue des Nations UEFA ?

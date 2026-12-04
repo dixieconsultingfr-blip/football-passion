@@ -698,6 +698,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **4 décembre 2026, optimisations SEO d'après Google Search Console (requêtes fournies)** : (1) article Doué (114) : opération annoncée le 30/11 à Doha (Urban Hit, Sortiraparis), titre/meta « combien de temps », FAQ + JSON-LD, nouvelle vignette `desire-doue-opere-doha-ligament-croise-psg.jpg` (ancienne supprimée) ; (2) partage Ligue 1+ (23) : encadré réponse rapide, titre/meta « partager à 2, connexion simultanée », section TV LG (La Revue du Digital, août 2025) ; (3) guide Ligue 1+ (10) : section TV LG/Samsung et lien vers le partage ; (4) Angleterre-Espagne (105) : H2 et titre « classement », quarts de finale UEFA ; (5) hub `ligue-des-nations.php` : section Finale 2027 (quarts 25-30/03, Final 4 9-13/06, pays hôte non confirmé), FAQ + JSON-LD, titre/meta, date de maj. À suivre : position de ces requêtes dans 2 à 4 semaines.
 
+- **4 décembre 2026, actualisation droits TV Ligue 1** : `droits-tv-football.php`, `droits-tv-ligue-1.php` (FAQ visible et JSON-LD) et article 83 : dépôt des offres clos le 3/12 (et non le 7), offres de beIN Sports et Disney+, décision attendue le 4/12 ; quarts de finale LDN France-Espagne (25 et 28/03) ; lien CAN sans mention « journées 3 et 4 » ; nouvelle vignette article 83 (`...-cloture-3-decembre.jpg`, ancienne supprimée) ; `$date_maj_page` à jour. À faire après la décision LFP : indiquer le résultat sur ces pages et l'article 125. Badge « Offre limitée » Pass Ligue 1 14,99 € à vérifier sur plus.ligue1.com.
+
 *Dernière mise à jour : 4 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026

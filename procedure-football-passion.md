@@ -708,6 +708,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **6 décembre 2026, Ligue 2 journée 14** : 8 scores (4 et 5/12) saisis dans `data/matchs.json` (Rodez - Reims reste au lundi 7/12 à 20h45) ; Montpellier - Nantes (1-1) déplacé au vendredi 4/12 à 20h00 (il était saisi le 5/12 à 14h00) ; journée 15 ajoutée (ids suivants : 5 matchs le 11/12 à 20h, Red Star - Grenoble et Pau - Saint-Étienne le 12/12 à 14h, Metz - Reims le 12/12 à 20h, Sochaux - Montpellier le lundi 14/12 à 20h45). Classement : ASSE 32 pts (0-0 contre Nancy), Nancy 29, Montpellier 25. Pas d'article rédigé (non demandé).
 
+- **6 décembre 2026, article Ligue 2 journée 14 (id 126)** : `ligue-2-journee-14-asse-nancy-0-0-classement-2026-2027`, catégorie L2, focus ASSE - Nancy (0-0) et classement (ASSE 32 pts, +15, Nancy 29, Montpellier 25, Metz 23 ; Reims et Rodez à 13 matchs, Rodez - Reims lundi 7/12) ; scores et séries calculés depuis `data/matchs.json` (ASSE 10V 2N 2D, invaincue à domicile ; Nancy série de 7 victoires stoppée, 8 matchs sans défaite). « Mené 2-0 » de Dunkerque tiré du titre de la vidéo beIN Sports. Aucun buteur ni minute (non fournis). Vignette générée par script. À mettre à jour avec le score de Rodez - Reims si souhaité.
+
 *Dernière mise à jour : 6 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026

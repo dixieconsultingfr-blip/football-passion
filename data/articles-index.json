@@ -1,5 +1,20 @@
 [
     {
+        "id": 126,
+        "slug": "ligue-2-journee-14-asse-nancy-0-0-classement-2026-2027",
+        "titre": "Ligue 2, journée 14 : ASSE - Nancy (0-0), Saint-Étienne reste leader avec 32 points, le classement",
+        "categorie": "L2",
+        "etiquettes": [
+            "ASSE",
+            "Ligue 2"
+        ],
+        "date": "2026-12-06",
+        "extrait": "ASSE - Nancy 0-0, Boulogne 4-3 Pau, Dunkerque 3-2 Red Star, Clermont 0-3 Metz : les résultats de la 14e journée de Ligue 2 (4 et 5 décembre 2026) et le classement avec l'ASSE leader à 32 points.",
+        "vignette": "/images/ligue-2-journee-14-asse-nancy-0-0-classement-2026-2027.jpg",
+        "image_alt": "Ligue 2 journee 14, resultats du 4 et 5 decembre 2026 : Saint-Etienne 0-0 Nancy, Boulogne 4-3 Pau, Dunkerque 3-2 Red Star, Clermont 0-3 Metz",
+        "titre_court": "Ligue 2 J14 : ASSE - Nancy 0-0, l'ASSE leader"
+    },
+    {
         "id": 125,
         "slug": "droits-tv-ligue-1-negociation-2027-2032-bein-disney-calendrier-faq",
         "titre": "Droits TV de la Ligue 1 : la décision est reportée, beIN Sports et Disney+ sous le prix plancher",

@@ -3,7 +3,7 @@
 // (liens d'affiliation CTA + emplacements publicitaires AdSense, tous deux encore à activer).
 $page_title = 'Droits TV Football 2026-2027 : Quel abonnement choisir ?';
 $meta_desc  = "Comparez Ligue 1+, DAZN, Canal+ et beIN Sports pour 2026-2027, et découvrez où voir les Bleus en clair sur TF1. Nos astuces pour payer moins.";
-$date_maj_page = '2026-12-04'; // à mettre à jour à chaque modification de tarifs/offres — signal E-E-A-T pour Google
+$date_maj_page = '2026-12-06'; // à mettre à jour à chaque modification de tarifs/offres — signal E-E-A-T pour Google
 require_once __DIR__ . '/blog/helpers.php';
 include __DIR__ . '/templates/header.php';
 ?>
@@ -20,7 +20,7 @@ include __DIR__ . '/templates/header.php';
       "name": "Qui diffusera la Ligue 1 après 2027 ? Que prévoit l'appel d'offres de la LFP ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La LFP a lancé un appel d'offres en lot unique pour les droits TV de la Ligue 1 sur les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la décision de la LFP est attendue ce vendredi 4 décembre. Un diffuseur peut soit diffuser directement la Ligue 1, soit obtenir l'exclusivité de la distribution de Ligue 1+. Pour 2026-2027, rien ne change : tous les matchs restent sur Ligue 1+."
+        "text": "La LFP a lancé un appel d'offres en lot unique pour les droits TV de la Ligue 1 sur les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la LFP a repoussé sa décision de plusieurs jours : leurs offres seraient sous le prix plancher et les discussions se poursuivent. Un diffuseur peut soit diffuser directement la Ligue 1, soit obtenir l'exclusivité de la distribution de Ligue 1+. Pour 2026-2027, rien ne change : tous les matchs restent sur Ligue 1+."
       }
     },
     {
@@ -204,7 +204,7 @@ include __DIR__ . '/templates/header.php';
             <p class="text-yellow-400 text-xs font-semibold uppercase tracking-widest mb-2">À suivre · Ligue 1 après 2027</p>
             <h2 class="text-xl font-bold text-white mb-2">Nouvel appel d'offres pour les droits TV de la Ligue 1</h2>
             <p class="text-gray-300 text-sm leading-relaxed mb-3">
-                La LFP a lancé un appel d'offres en lot unique pour les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la décision de la LFP est attendue ce vendredi 4 décembre. Un diffuseur pourra soit diffuser la Ligue 1 directement, soit distribuer Ligue 1+ en exclusivité. Pour la saison 2026-2027, rien ne change : tous les matchs restent sur Ligue 1+.
+                La LFP a lancé un appel d'offres en lot unique pour les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la LFP a repoussé sa décision de plusieurs jours : leurs offres seraient sous le prix plancher et les discussions se poursuivent. Un diffuseur pourra soit diffuser la Ligue 1 directement, soit distribuer Ligue 1+ en exclusivité. Pour la saison 2026-2027, rien ne change : tous les matchs restent sur Ligue 1+.
             </p>
             <div class="flex flex-wrap gap-4 text-xs font-semibold">
                 <a href="/blog/droits-tv-ligue-1-appel-offres-lfp-2027-2032-lot-unique" class="text-green-400 hover:text-green-300">Lire notre article →</a>
@@ -326,7 +326,7 @@ include __DIR__ . '/templates/header.php';
                     <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
                 </summary>
                 <p class="text-gray-400 text-sm leading-relaxed mt-3">
-                    La LFP a lancé un appel d'offres en lot unique pour les droits TV de la Ligue 1 sur les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la décision de la LFP est attendue ce vendredi 4 décembre. Un diffuseur peut soit diffuser directement la Ligue 1, soit obtenir l'exclusivité de la distribution de Ligue 1+. Pour 2026-2027, rien ne change : tous les matchs restent sur Ligue 1+. <a href="/blog/droits-tv-ligue-1-appel-offres-lfp-2027-2032-lot-unique" class="text-green-400 hover:text-green-300">Lire notre article →</a>
+                    La LFP a lancé un appel d'offres en lot unique pour les droits TV de la Ligue 1 sur les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la LFP a repoussé sa décision de plusieurs jours : leurs offres seraient sous le prix plancher et les discussions se poursuivent. Un diffuseur peut soit diffuser directement la Ligue 1, soit obtenir l'exclusivité de la distribution de Ligue 1+. Pour 2026-2027, rien ne change : tous les matchs restent sur Ligue 1+. <a href="/blog/droits-tv-ligue-1-appel-offres-lfp-2027-2032-lot-unique" class="text-green-400 hover:text-green-300">Lire notre article →</a>
                 </p>
             </details>
 

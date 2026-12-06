@@ -700,7 +700,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **4 décembre 2026, actualisation droits TV Ligue 1** : `droits-tv-football.php`, `droits-tv-ligue-1.php` (FAQ visible et JSON-LD) et article 83 : dépôt des offres clos le 3/12 (et non le 7), offres de beIN Sports et Disney+, décision attendue le 4/12 ; quarts de finale LDN France-Espagne (25 et 28/03) ; lien CAN sans mention « journées 3 et 4 » ; nouvelle vignette article 83 (`...-cloture-3-decembre.jpg`, ancienne supprimée) ; `$date_maj_page` à jour. À faire après la décision LFP : indiquer le résultat sur ces pages et l'article 125. Badge « Offre limitée » Pass Ligue 1 14,99 € à vérifier sur plus.ligue1.com.
 
-*Dernière mise à jour : 4 décembre 2026*
+- **6 décembre 2026, droits TV Ligue 1 : décision reportée** : article 125 réécrit (titre, calendrier, candidats avec montants rapportés Disney+ environ 280 M€ et beIN 220-250 M€, FAQ et JSON-LD, nouvelle vignette `droits-tv-ligue-1-decision-reportee-beinsports-disney-2027-2032.jpg`, ancienne supprimée) ; pages `droits-tv-football.php`, `droits-tv-ligue-1.php` et article 83 mis à jour. Sources : franceinfo, Eurosport, Ouest-France (titres confirmant le report et des offres sous 300 M€, prix plancher d'environ 350 M€), RMC Sport (échéance de lundi 7 décembre, via recherche). Non repris du texte fourni : « plus de douze heures de discussions », montants présentés comme certains. Prochaine étape : décision de la LFP après le 7 décembre.
+
+*Dernière mise à jour : 6 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

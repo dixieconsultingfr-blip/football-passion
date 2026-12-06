@@ -702,6 +702,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **6 décembre 2026, droits TV Ligue 1 : décision reportée** : article 125 réécrit (titre, calendrier, candidats avec montants rapportés Disney+ environ 280 M€ et beIN 220-250 M€, FAQ et JSON-LD, nouvelle vignette `droits-tv-ligue-1-decision-reportee-beinsports-disney-2027-2032.jpg`, ancienne supprimée) ; pages `droits-tv-football.php`, `droits-tv-ligue-1.php` et article 83 mis à jour. Sources : franceinfo, Eurosport, Ouest-France (titres confirmant le report et des offres sous 300 M€, prix plancher d'environ 350 M€), RMC Sport (échéance de lundi 7 décembre, via recherche). Non repris du texte fourni : « plus de douze heures de discussions », montants présentés comme certains. Prochaine étape : décision de la LFP après le 7 décembre.
 
+- **6 décembre 2026, offre Black Friday Ligue 1+** (capture fournie par l'utilisateur, plus.ligue1.com) : Pass Ligue 1 à 9,99 €/mois pendant 2 mois, puis 19,99 €/mois pour deux connexions, engagement 12 mois, valable en France jusqu'au 13 décembre 2026. Remplace l'ancien badge « Offre limitée 14,99 € pendant 3 mois » sur `droits-tv-football.php` et `droits-tv-ligue-1.php` (cartes, FAQ visibles et JSON-LD), dans le guide Ligue 1+ (article 10, texte et tableau) et l'article de partage (23) ; `$date_maj_page` et `date_maj` à jour. À retirer ou modifier après le 13 décembre 2026.
+
 *Dernière mise à jour : 6 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026

@@ -34,7 +34,7 @@ include __DIR__ . '/templates/header.php';
       "name": "Quel est le prix de l'abonnement Ligue 1+ ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cinq formules : Pass Mobile à 19,99 €/mois (1 écran, sans engagement), Pass -26 ans à 11,99 €/mois (1 écran, sans engagement), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, engagement 12 mois ; une offre de lancement à 14,99 € les premiers mois a été proposée), Pass Direct 1 An à 199 € pour la saison complète (2 écrans, engagement 12 mois)."
+        "text": "Cinq formules : Pass Mobile à 19,99 €/mois (1 écran, sans engagement), Pass -26 ans à 11,99 €/mois (1 écran, sans engagement), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, engagement 12 mois ; offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026 ; une offre de lancement à 14,99 € avait été proposée en début de saison), Pass Direct 1 An à 199 € pour la saison complète (2 écrans, engagement 12 mois)."
       }
     },
     {
@@ -159,10 +159,10 @@ include __DIR__ . '/templates/header.php';
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
             <div class="bg-gray-800 border border-red-800 rounded-xl p-5">
-                <p class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-2">Offre limitée</p>
+                <p class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-2">Offre Black Friday · jusqu'au 13 décembre 2026</p>
                 <h3 class="text-white font-bold text-lg mb-1">Pass Ligue 1</h3>
-                <p class="text-3xl font-bold text-green-400 mb-1">14,99 €<span class="text-sm text-gray-400 font-normal"> /mois*</span></p>
-                <p class="text-gray-500 text-xs mb-4">*offre de lancement pendant 3 mois, puis 19,99 €/mois — engagement 12 mois. Le site officiel affiche 19,99 €/mois au 8 novembre 2026.</p>
+                <p class="text-3xl font-bold text-green-400 mb-1">9,99 €<span class="text-sm text-gray-400 font-normal"> /mois*</span></p>
+                <p class="text-gray-500 text-xs mb-4">*pendant 2 mois, puis 19,99 €/mois pour deux connexions — engagement 12 mois. Offre valable en France jusqu'au 13 décembre 2026 ; le tarif habituel est de 19,99 €/mois.</p>
                 <ul class="text-gray-400 text-sm space-y-1.5">
                     <li>✓ 2 écrans simultanés</li>
                     <li>✓ TV, mobile, tablette, PC</li>
@@ -268,7 +268,7 @@ include __DIR__ . '/templates/header.php';
                     Quel est le prix de l'abonnement Ligue 1+ ?
                     <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
                 </summary>
-                <p class="text-gray-400 text-sm leading-relaxed mt-3">Cinq formules : Pass Mobile à 19,99 €/mois (1 écran), Pass -26 ans à 11,99 €/mois (1 écran), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, 12 mois ; offre de lancement à 14,99 € les premiers mois), Pass Direct 1 An à 199 € (2 écrans, 12 mois).</p>
+                <p class="text-gray-400 text-sm leading-relaxed mt-3">Cinq formules : Pass Mobile à 19,99 €/mois (1 écran), Pass -26 ans à 11,99 €/mois (1 écran), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, 12 mois ; offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026), Pass Direct 1 An à 199 € (2 écrans, 12 mois).</p>
             </details>
             <details class="group bg-gray-800 border border-gray-700 rounded-xl p-5 open:border-green-700">
                 <summary class="text-white font-semibold cursor-pointer list-none flex justify-between items-center gap-4">

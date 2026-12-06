@@ -28,7 +28,7 @@ include __DIR__ . '/templates/header.php';
       "name": "Quel est le prix d'un abonnement à la Ligue 1 ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le prix dépend de la formule choisie sur Ligue 1+ : Pass Mobile à 19,99 €/mois (sans engagement, 1 utilisateur), Pass -26 ans à 11,99 €/mois (sans engagement, 1 utilisateur), Pass Mensuel à 24,99 €/mois (sans engagement, 2 utilisateurs), Pass Ligue 1 à 19,99 €/mois (engagement 12 mois, 2 utilisateurs ; une offre limitée à 14,99 € les 3 premiers mois a été proposée en début de saison), ou Pass Direct 1 An à 199 € payables en une fois (engagement 12 mois, 2 utilisateurs)."
+        "text": "Le prix dépend de la formule choisie sur Ligue 1+ : Pass Mobile à 19,99 €/mois (sans engagement, 1 utilisateur), Pass -26 ans à 11,99 €/mois (sans engagement, 1 utilisateur), Pass Mensuel à 24,99 €/mois (sans engagement, 2 utilisateurs), Pass Ligue 1 à 19,99 €/mois (engagement 12 mois, 2 utilisateurs ; offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026 (une offre de lancement à 14,99 € avait été proposée en début de saison)), ou Pass Direct 1 An à 199 € payables en une fois (engagement 12 mois, 2 utilisateurs)."
       }
     },
     {
@@ -44,7 +44,7 @@ include __DIR__ . '/templates/header.php';
       "name": "Quel est l'abonnement le moins cher à la Ligue 1 ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le Pass -26 ans (11,99 €/mois, sans engagement, 1 écran) est l'entrée de gamme pour les moins de 26 ans ; pour 2 écrans, le Pass Ligue 1 est à 19,99 €/mois (engagement 12 mois), après une offre de lancement à 14,99 € les 3 premiers mois. En partageant le Pass Direct 1 An (199 € pour la saison, 2 utilisateurs autorisés) avec un proche, le coût redescend à 99,50 € par personne."
+        "text": "Le Pass -26 ans (11,99 €/mois, sans engagement, 1 écran) est l'entrée de gamme pour les moins de 26 ans ; pour 2 écrans, le Pass Ligue 1 est à 19,99 €/mois (engagement 12 mois), après une offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026. En partageant le Pass Direct 1 An (199 € pour la saison, 2 utilisateurs autorisés) avec un proche, le coût redescend à 99,50 € par personne."
       }
     },
     {
@@ -135,10 +135,10 @@ include __DIR__ . '/templates/header.php';
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
             <div class="bg-gray-800 border border-green-800 rounded-xl p-5">
-                <p class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-2">Offre limitée</p>
+                <p class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-2">Offre Black Friday · jusqu'au 13 décembre 2026</p>
                 <h3 class="text-white font-bold text-lg mb-1">Pass Ligue 1</h3>
-                <p class="text-3xl font-bold text-green-400 mb-1">14,99 €<span class="text-sm text-gray-400 font-normal"> /mois*</span></p>
-                <p class="text-gray-500 text-xs mb-4">*pendant 3 mois, puis 19,99 €/mois</p>
+                <p class="text-3xl font-bold text-green-400 mb-1">9,99 €<span class="text-sm text-gray-400 font-normal"> /mois*</span></p>
+                <p class="text-gray-500 text-xs mb-4">*pendant 2 mois, puis 19,99 €/mois</p>
                 <ul class="text-gray-400 text-sm space-y-1.5">
                     <li>✓ 2 utilisateurs</li>
                     <li>✓ Engagement 12 mois</li>
@@ -336,7 +336,7 @@ include __DIR__ . '/templates/header.php';
                     <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
                 </summary>
                 <p class="text-gray-400 text-sm leading-relaxed mt-3">
-                    Le prix dépend de la formule choisie sur Ligue 1+ : Pass Mobile à 19,99 €/mois (sans engagement, 1 utilisateur), Pass -26 ans à 11,99 €/mois (sans engagement, 1 utilisateur), Pass Mensuel à 24,99 €/mois (sans engagement, 2 utilisateurs), Pass Ligue 1 à 19,99 €/mois (engagement 12 mois, 2 utilisateurs ; une offre limitée à 14,99 € les 3 premiers mois a été proposée en début de saison), ou Pass Direct 1 An à 199 € payables en une fois (engagement 12 mois, 2 utilisateurs).
+                    Le prix dépend de la formule choisie sur Ligue 1+ : Pass Mobile à 19,99 €/mois (sans engagement, 1 utilisateur), Pass -26 ans à 11,99 €/mois (sans engagement, 1 utilisateur), Pass Mensuel à 24,99 €/mois (sans engagement, 2 utilisateurs), Pass Ligue 1 à 19,99 €/mois (engagement 12 mois, 2 utilisateurs ; offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026 (une offre de lancement à 14,99 € avait été proposée en début de saison)), ou Pass Direct 1 An à 199 € payables en une fois (engagement 12 mois, 2 utilisateurs).
                 </p>
             </details>
 
@@ -356,7 +356,7 @@ include __DIR__ . '/templates/header.php';
                     <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
                 </summary>
                 <p class="text-gray-400 text-sm leading-relaxed mt-3">
-                    Le Pass -26 ans (11,99 €/mois, sans engagement, 1 écran) est l'entrée de gamme pour les moins de 26 ans ; pour 2 écrans, le Pass Ligue 1 est à 19,99 €/mois (engagement 12 mois), après une offre de lancement à 14,99 € les 3 premiers mois. En partageant le Pass Direct 1 An (199 € pour la saison, 2 utilisateurs autorisés) avec un proche, le coût redescend à 99,50 € par personne.
+                    Le Pass -26 ans (11,99 €/mois, sans engagement, 1 écran) est l'entrée de gamme pour les moins de 26 ans ; pour 2 écrans, le Pass Ligue 1 est à 19,99 €/mois (engagement 12 mois), après une offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026. En partageant le Pass Direct 1 An (199 € pour la saison, 2 utilisateurs autorisés) avec un proche, le coût redescend à 99,50 € par personne.
                 </p>
             </details>
 

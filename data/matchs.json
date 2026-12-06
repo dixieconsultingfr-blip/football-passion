@@ -14268,10 +14268,10 @@
         "heure": "20:00",
         "id": 9000692,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14281,10 +14281,10 @@
         "heure": "20:00",
         "id": 9000693,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 3,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14294,10 +14294,10 @@
         "heure": "20:00",
         "id": 9000694,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14307,10 +14307,10 @@
         "heure": "20:00",
         "id": 9000695,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14320,10 +14320,10 @@
         "heure": "20:00",
         "id": 9000696,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 4,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14333,23 +14333,23 @@
         "heure": "14:00",
         "id": 9000697,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 3,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
-        "date": "2026-12-05",
+        "date": "2026-12-04",
         "domicile": "Montpellier",
         "exterieur": "Nantes",
-        "heure": "14:00",
+        "heure": "20:00",
         "id": 9000698,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14359,10 +14359,10 @@
         "heure": "20:45",
         "id": 9000699,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14605,6 +14605,123 @@
         "exterieur": "Fleury 91",
         "heure": "14:45",
         "id": 9000718,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-11",
+        "domicile": "Nantes",
+        "exterieur": "FC Annecy",
+        "heure": "20:00",
+        "id": 9000719,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-11",
+        "domicile": "Nancy",
+        "exterieur": "Clermont",
+        "heure": "20:00",
+        "id": 9000720,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-11",
+        "domicile": "Boulogne",
+        "exterieur": "Rodez",
+        "heure": "20:00",
+        "id": 9000721,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-11",
+        "domicile": "Laval",
+        "exterieur": "USL Dunkerque",
+        "heure": "20:00",
+        "id": 9000722,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-11",
+        "domicile": "Guingamp",
+        "exterieur": "Dijon",
+        "heure": "20:00",
+        "id": 9000723,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-12",
+        "domicile": "Red Star",
+        "exterieur": "Grenoble",
+        "heure": "14:00",
+        "id": 9000724,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-12",
+        "domicile": "Pau FC",
+        "exterieur": "Saint-Etienne",
+        "heure": "14:00",
+        "id": 9000725,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-12",
+        "domicile": "Metz",
+        "exterieur": "Reims",
+        "heure": "20:00",
+        "id": 9000726,
+        "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2026-12-14",
+        "domicile": "Sochaux",
+        "exterieur": "Montpellier",
+        "heure": "20:45",
+        "id": 9000727,
         "journee": 15,
         "score_dom": null,
         "score_ext": null,

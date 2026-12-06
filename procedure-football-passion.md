@@ -706,6 +706,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **6 décembre 2026, Ligue 3 journée 14** : 9 scores (3 et 5/12) saisis dans `data/matchs.json` et journée 15 ajoutée (ids 9000710 à 9000718 : Orléans - Caen jeudi 10/12 à 20h45, 8 matchs samedi 12/12 à 14h45) ; classement : La Roche VF 33 pts, Amiens, Rouen et Versailles 26 pts. Les 10 portraits de clubs mis à jour (bilan, rang, tableau des résultats, prochain match, avis, meta/extraits pour Rouen, Versailles, Cannes et La Roche VF ; `date_maj` article et index) ; vérification par script : rang, points, victoires, buts, nombre de lignes du tableau et prochain match OK. Article récapitulatif J14 non rédigé (non demandé).
 
+- **6 décembre 2026, Ligue 2 journée 14** : 8 scores (4 et 5/12) saisis dans `data/matchs.json` (Rodez - Reims reste au lundi 7/12 à 20h45) ; Montpellier - Nantes (1-1) déplacé au vendredi 4/12 à 20h00 (il était saisi le 5/12 à 14h00) ; journée 15 ajoutée (ids suivants : 5 matchs le 11/12 à 20h, Red Star - Grenoble et Pau - Saint-Étienne le 12/12 à 14h, Metz - Reims le 12/12 à 20h, Sochaux - Montpellier le lundi 14/12 à 20h45). Classement : ASSE 32 pts (0-0 contre Nancy), Nancy 29, Montpellier 25. Pas d'article rédigé (non demandé).
+
 *Dernière mise à jour : 6 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026

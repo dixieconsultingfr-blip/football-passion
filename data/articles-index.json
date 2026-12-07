@@ -1,5 +1,20 @@
 [
     {
+        "id": 127,
+        "slug": "ligue-1-journee-13-psg-leader-om-nice-rennes-brest-2026-2027",
+        "titre": "Ligue 1, journée 13 : le PSG prend 8 points d'avance, l'OM bat Nice (1-0), Le Havre gagne enfin",
+        "categorie": "L1",
+        "etiquettes": [
+            "Ligue 1",
+            "Clubs français"
+        ],
+        "date": "2026-12-07",
+        "extrait": "Toulouse 0-2 PSG, Marseille 1-0 Nice, Rennes 4-3 Brest, Lens 0-1 Le Havre : les neuf résultats de la 13e journée de Ligue 1 (4 au 6 décembre 2026) et le classement avec le PSG leader.",
+        "vignette": "/images/ligue-1-journee-13-resultats-classement-psg-om-2026-2027.webp",
+        "image_alt": "Ligue 1 journée 13, résultats du dimanche : Troyes 1-2 Lyon, Rennes 4-3 Brest, Marseille 1-0 Nice, classement PSG 32 points, Marseille et Paris FC 24 points",
+        "titre_court": "L1 J13 : l'OM bat Nice, le PSG à +8 points"
+    },
+    {
         "id": 126,
         "slug": "ligue-2-journee-14-asse-nancy-0-0-classement-2026-2027",
         "titre": "Ligue 2, journée 14 : ASSE - Nancy (0-0), Saint-Étienne reste leader avec 32 points, le classement",

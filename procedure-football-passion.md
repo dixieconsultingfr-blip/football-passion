@@ -710,7 +710,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **6 décembre 2026, article Ligue 2 journée 14 (id 126)** : `ligue-2-journee-14-asse-nancy-0-0-classement-2026-2027`, catégorie L2, focus ASSE - Nancy (0-0) et classement (ASSE 32 pts, +15, Nancy 29, Montpellier 25, Metz 23 ; Reims et Rodez à 13 matchs, Rodez - Reims lundi 7/12) ; scores et séries calculés depuis `data/matchs.json` (ASSE 10V 2N 2D, invaincue à domicile ; Nancy série de 7 victoires stoppée, 8 matchs sans défaite). « Mené 2-0 » de Dunkerque tiré du titre de la vidéo beIN Sports. Aucun buteur ni minute (non fournis). Vignette générée par script. À mettre à jour avec le score de Rodez - Reims si souhaité.
 
-*Dernière mise à jour : 6 décembre 2026*
+- **7 décembre 2026, article Ligue 1 journée 13 (id 127)** : `ligue-1-journee-13-psg-leader-om-nice-rennes-brest-2026-2027`, catégorie L1 ; 9 scores (4-6/12) et classement depuis `data/matchs.json` (PSG 32 pts, OM et Paris FC 24, Lyon et Monaco 23, Le Havre 1re victoire) ; vignette `l1 j13.png` (1,86 Mo) optimisée en WebP 1200x675 de 118 Ko, alt renseigné. Pas de buteurs ni de reel Facebook fournis.
+
+*Dernière mise à jour : 7 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 

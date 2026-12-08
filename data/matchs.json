@@ -4759,9 +4759,9 @@
         "date": "2026-12-08",
         "heure": "18:45",
         "stade": "",
-        "status": "SCHEDULED",
-        "score_dom": null,
-        "score_ext": null
+        "status": "LIVE",
+        "score_dom": 0,
+        "score_ext": 0
     },
     {
         "id": 575414,
@@ -4771,9 +4771,9 @@
         "date": "2026-12-08",
         "heure": "18:45",
         "stade": "",
-        "status": "SCHEDULED",
-        "score_dom": null,
-        "score_ext": null
+        "status": "LIVE",
+        "score_dom": 0,
+        "score_ext": 0
     },
     {
         "id": 575415,

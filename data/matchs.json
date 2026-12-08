@@ -4760,7 +4760,7 @@
         "heure": "18:45",
         "stade": "",
         "status": "LIVE",
-        "score_dom": 3,
+        "score_dom": 4,
         "score_ext": 2
     },
     {
@@ -4773,7 +4773,7 @@
         "stade": "",
         "status": "LIVE",
         "score_dom": 3,
-        "score_ext": 2
+        "score_ext": 3
     },
     {
         "id": 575415,

@@ -1,5 +1,20 @@
 [
     {
+        "id": 128,
+        "slug": "droits-tv-ligue-1-bein-sports-remporte-appel-offres-2027-2032",
+        "titre": "Droits TV de la Ligue 1 : beIN Sports remporte l'appel d'offres pour 2027-2032",
+        "categorie": "L1",
+        "etiquettes": [
+            "Droits TV",
+            "Ligue 1"
+        ],
+        "date": "2026-12-08",
+        "extrait": "La LFP a attribué le 8 décembre 2026 la Ligue 1 à beIN Sports pour cinq saisons, de 2027-2028 à 2031-2032, avec 1,5 milliard d'euros minimum. Ce qui change pour les supporters.",
+        "vignette": "/images/droits-tv-ligue-1-bein-sports-diffuseur-2027-2032.jpg",
+        "image_alt": "Droits TV de la Ligue 1 : beIN Sports remporte l'appel d'offres 2027-2032 pour 1,5 milliard d'euros minimum sur cinq saisons",
+        "titre_court": "beIN Sports remporte la Ligue 1 2027-2032"
+    },
+    {
         "id": 127,
         "slug": "ligue-1-journee-13-psg-leader-om-nice-rennes-brest-2026-2027",
         "titre": "Ligue 1, journée 13 : le PSG prend 8 points d'avance, l'OM bat Nice (1-0), Le Havre gagne enfin",
@@ -32,18 +47,18 @@
     {
         "id": 125,
         "slug": "droits-tv-ligue-1-negociation-2027-2032-bein-disney-calendrier-faq",
-        "titre": "Droits TV de la Ligue 1 : la décision est reportée, beIN Sports et Disney+ sous le prix plancher",
+        "titre": "Droits TV de la Ligue 1 2027-2032 : calendrier et FAQ, jusqu'à la victoire de beIN Sports",
         "categorie": "L1",
         "etiquettes": [
             "Droits TV",
             "Ligue 1+"
         ],
         "date": "2026-12-04",
-        "extrait": "La LFP a repoussé sa décision sur les droits TV de la Ligue 1 2027-2032 : les offres de beIN Sports et de Disney+ seraient sous le prix plancher. Calendrier, scénarios pour Ligue 1+ et FAQ.",
-        "vignette": "/images/droits-tv-ligue-1-decision-reportee-beinsports-disney-2027-2032.jpg",
-        "image_alt": "Droits TV de la Ligue 1 2027-2032 : la LFP repousse sa décision, offres de beIN Sports et Disney+ sous le prix plancher",
-        "titre_court": "Droits TV Ligue 1 : décision reportée",
-        "date_maj": "2026-12-06"
+        "extrait": "Du lancement de l'appel d'offres à l'attribution à beIN Sports le 8 décembre 2026 : le calendrier des droits TV de la Ligue 1 2027-2032, les candidats et la FAQ.",
+        "vignette": "/images/droits-tv-ligue-1-calendrier-faq-bein-sports-attributaire.jpg",
+        "image_alt": "Droits TV de la Ligue 1 2027-2032 : calendrier de l'appel d'offres et FAQ, beIN Sports attributaire le 8 décembre 2026",
+        "titre_court": "Droits TV L1 : le calendrier et la FAQ",
+        "date_maj": "2026-12-08"
     },
     {
         "id": 124,
@@ -691,8 +706,8 @@
             "Ligue 1"
         ],
         "date": "2026-11-02",
-        "date_maj": "2026-12-06",
-        "extrait": "La LFP a lancé un appel d'offres pour les droits TV de la Ligue 1 sur 2027-2032, deux ans plus tôt que prévu : un lot unique, deux options (diffusion directe ou distribution de Ligue 1+), dépôt des offres clos le 3 décembre 2026.",
+        "date_maj": "2026-12-08",
+        "extrait": "La LFP a lancé un appel d'offres en lot unique pour les droits TV de la Ligue 1 2027-2032 : deux options proposées aux candidats. beIN Sports l'a remporté le 8 décembre 2026.",
         "vignette": "/images/droits-tv-ligue-1-appel-offres-lfp-2027-2032-cloture-3-decembre.jpg",
         "image_alt": "Appel d'offres LFP pour les droits TV de la Ligue 1 2027-2032 : lot unique, dépôt des offres clos le 3 décembre 2026",
         "titre_court": "Droits TV L1 : appel d'offres 2027-2032"

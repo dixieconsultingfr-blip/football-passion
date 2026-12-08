@@ -1,7 +1,7 @@
 <?php
 $page_title    = 'Droits TV Ligue 1 2026-2027 : tout savoir sur Ligue 1+';
 $meta_desc     = "Ligue 1+ diffuse 100 % des matchs en 2026-2027. Formules, prix, partage à 2 utilisateurs, plateformes d'accès : le guide complet pour ne rien rater de la Ligue 1 McDonald's.";
-$date_maj_page = '2026-12-06';
+$date_maj_page = '2026-12-08';
 require_once __DIR__ . '/blog/helpers.php';
 include __DIR__ . '/templates/header.php';
 ?>
@@ -18,7 +18,7 @@ include __DIR__ . '/templates/header.php';
       "name": "Qui diffusera la Ligue 1 à partir de 2027-2028 ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On ne le sait pas encore. La LFP a lancé un appel d'offres en lot unique pour les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la LFP a repoussé sa décision de plusieurs jours : leurs offres seraient sous le prix plancher et les discussions se poursuivent. Un diffuseur peut soit diffuser directement la Ligue 1, soit distribuer Ligue 1+ en exclusivité. Pour la saison 2026-2027, rien ne change : la Ligue 1 reste sur Ligue 1+."
+        "text": "beIN Sports. La LFP lui a attribué le 8 décembre 2026 l'intégralité de la Ligue 1 pour les saisons 2027-2028 à 2031-2032, avec un montant fixe minimum de 1,5 milliard d'euros sur cinq saisons. Il l'a emporté face à Disney+. Les prix et la distribution n'ont pas encore été annoncés. Pour la saison 2026-2027, rien ne change : la Ligue 1 reste sur Ligue 1+."
       }
     },
     {
@@ -108,7 +108,7 @@ include __DIR__ . '/templates/header.php';
             <h2 class="text-2xl font-bold text-white">Ligue 1+ : le diffuseur exclusif de la Ligue 1</h2>
         </div>
         <p class="text-gray-300 leading-relaxed mb-4">
-            La plateforme <strong class="text-white">Ligue 1+</strong>, éditée par la Filiale LFP 2, diffuse l'intégralité des matchs de la Ligue 1 McDonald's en exclusivité pour les saisons 2026-2027 à 2028-2029. Ce n'est plus Canal+, ce n'est plus Amazon Prime Video : un abonnement Ligue 1+ est désormais le seul moyen de regarder le championnat de France en direct.
+            La plateforme <strong class="text-white">Ligue 1+</strong>, éditée par la Filiale LFP 2, diffuse l'intégralité des matchs de la Ligue 1 McDonald's en exclusivité pour la saison 2026-2027 (beIN Sports prendra le relais à partir de 2027-2028). Ce n'est plus Canal+, ce n'est plus Amazon Prime Video : un abonnement Ligue 1+ est désormais le seul moyen de regarder le championnat de France en direct.
         </p>
         <p class="text-gray-300 leading-relaxed mb-4">
             En bonus : l'abonnement inclut aussi l'intégralité de la <strong class="text-white">Ligue 3 Betclic</strong> (309 rencontres par saison), dont Ligue 1+ détient également les droits exclusifs sur trois saisons.
@@ -126,9 +126,9 @@ include __DIR__ . '/templates/header.php';
 
     <!-- SECTION 1TER — APPEL D'OFFRES LFP 2027-2032 -->
     <section id="appel-offres-lfp" class="mb-10" style="scroll-margin-top:5rem">
-        <h2 class="text-2xl font-bold text-white mb-4">Et après 2027 ? Le nouvel appel d'offres de la LFP</h2>
+        <h2 class="text-2xl font-bold text-white mb-4">Et après 2027 ? La Ligue 1 passe sur beIN Sports</h2>
         <p class="text-gray-300 leading-relaxed mb-4">
-            La LFP a lancé un nouvel appel d'offres pour les droits TV de la Ligue 1 sur les saisons <strong class="text-white">2027-2028 à 2031-2032</strong>, deux ans plus tôt que prévu. Le dépôt des offres, ouvert le 3 novembre, s'est clos le <strong class="text-white">3 décembre 2026</strong> : selon la presse, <strong class="text-white">beIN Sports et Disney+</strong> ont déposé une offre, et la LFP a repoussé sa décision de plusieurs jours : leurs offres seraient sous le prix plancher et les discussions se poursuivent. Concrètement, la Ligue 1 pourrait changer de diffuseur dès 2027-2028 : aucun changement n'est à craindre pour la saison en cours, qui reste entièrement sur Ligue 1+.
+            Le 8 décembre 2026, la LFP a attribué les droits TV de la Ligue 1 à <strong class="text-white">beIN Sports</strong> pour les saisons <strong class="text-white">2027-2028 à 2031-2032</strong>, au terme d'un appel d'offres lancé deux ans plus tôt que prévu et disputé avec Disney+. Aucun changement pour la saison en cours, qui reste entièrement sur Ligue 1+.
         </p>
         <div class="overflow-x-auto mb-4">
             <table class="w-full text-sm bg-gray-800 border border-gray-700 rounded-xl overflow-hidden">
@@ -137,6 +137,8 @@ include __DIR__ . '/templates/header.php';
                     <tr><th class="text-left px-4 py-2">Élément</th><th class="text-left px-4 py-2">Situation</th></tr>
                 </thead>
                 <tbody class="text-gray-300">
+                    <tr class="border-t border-gray-700"><td class="px-4 py-2">Diffuseur retenu</td><td class="px-4 py-2">beIN Sports (8 décembre 2026)</td></tr>
+                    <tr class="border-t border-gray-700"><td class="px-4 py-2">Montant</td><td class="px-4 py-2">1,5 milliard d'euros fixe minimum sur cinq saisons (300 millions en moyenne par saison)</td></tr>
                     <tr class="border-t border-gray-700"><td class="px-4 py-2">Période concernée</td><td class="px-4 py-2">Saisons 2027-2028 à 2031-2032 (cinq saisons)</td></tr>
                     <tr class="border-t border-gray-700"><td class="px-4 py-2">Dépôt des offres</td><td class="px-4 py-2">Du 3 novembre au 3 décembre 2026 (clos)</td></tr>
                     <tr class="border-t border-gray-700"><td class="px-4 py-2">Format</td><td class="px-4 py-2">Un seul lot, tous les matchs de Ligue 1</td></tr>
@@ -146,10 +148,10 @@ include __DIR__ . '/templates/header.php';
             </table>
         </div>
         <p class="text-gray-400 text-sm leading-relaxed mb-3">
-            Si les offres sont jugées insuffisantes, la LFP peut conserver Ligue 1+ en autofinancement, ce qui lui coûterait environ 60 millions d'euros par an d'après les informations disponibles. Canal+, qui avait évoqué un possible retour à condition que l'opération ne soit pas déficitaire, n'a pas déposé d'offre selon la presse. À ne pas confondre avec la Liga espagnole, dont les droits ont été renouvelés pour 2027-2032 (DAZN et Telefónica/Movistar Plus+).
+            Le prix de l'abonnement, la distribution des matchs et l'avenir précis de Ligue 1+ n'ont pas encore été détaillés.
         </p>
-        <a href="/blog/droits-tv-ligue-1-appel-offres-lfp-2027-2032-lot-unique" class="inline-flex items-center gap-1 text-green-400 hover:text-green-300 text-xs font-semibold">
-            Lire notre article sur l'appel d'offres →
+        <a href="/blog/droits-tv-ligue-1-bein-sports-remporte-appel-offres-2027-2032" class="inline-flex items-center gap-1 text-green-400 hover:text-green-300 text-xs font-semibold">
+            Lire notre article sur la victoire de beIN Sports →
         </a>
     </section>
 
@@ -254,7 +256,7 @@ include __DIR__ . '/templates/header.php';
                     Qui diffusera la Ligue 1 à partir de 2027-2028 ?
                     <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
                 </summary>
-                <p class="text-gray-400 text-sm leading-relaxed mt-3">On ne le sait pas encore. La LFP a lancé un appel d'offres en lot unique pour les saisons 2027-2028 à 2031-2032. Le dépôt des offres, ouvert le 3 novembre, s'est clos le 3 décembre 2026 : selon la presse, beIN Sports et Disney+ ont déposé une offre, et la LFP a repoussé sa décision de plusieurs jours : leurs offres seraient sous le prix plancher et les discussions se poursuivent. Un diffuseur peut soit diffuser directement la Ligue 1, soit distribuer Ligue 1+ en exclusivité. Pour la saison 2026-2027, rien ne change : la Ligue 1 reste sur Ligue 1+.</p>
+                <p class="text-gray-400 text-sm leading-relaxed mt-3">beIN Sports. La LFP lui a attribué le 8 décembre 2026 l'intégralité de la Ligue 1 pour les saisons 2027-2028 à 2031-2032, avec un montant fixe minimum de 1,5 milliard d'euros sur cinq saisons. Il l'a emporté face à Disney+. Les prix et la distribution n'ont pas encore été annoncés. Pour la saison 2026-2027, rien ne change : la Ligue 1 reste sur Ligue 1+.</p>
             </details>
             <details class="group bg-gray-800 border border-gray-700 rounded-xl p-5 open:border-green-700">
                 <summary class="text-white font-semibold cursor-pointer list-none flex justify-between items-center gap-4">

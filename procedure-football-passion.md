@@ -1097,4 +1097,10 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **25 novembre 2026, article CAN 2025 / verdict du TAS (id 115)** : `can-2025-tas-rend-titre-senegal-maroc-verdict-24-novembre-2026`, catégorie CAN, texte fourni reformulé et recoupé (France 24, Foot Mercato, Goal ; le PDF du communiqué du TAS cité par l'utilisateur est introuvable sur le disque, composition de la formation reprise du texte fourni). Corrections : Ulrich Haas est membre de la formation du TAS (pas arbitre de match, arbitre de la finale = Jean-Jacques Ndala) ; le Maroc « prend acte » mais annonce vouloir utiliser tous les recours, contact avec Haas présenté comme allégation de la FRMF ; chronologie (17/03 CAF, 25/03 appel, 08/10 audience) et frais (FRMF 2/3, CAF 1/3) attribués. Vignette remplacée le jour même par `can 2025 blog.png` (Téléchargements) convertie en WebP 1200x675 (`can-2025-senegal-recupere-titre-tas-annule-decision-caf.webp`), l'image générée par script `can-2025-tas-rend-titre-...jpg` supprimée. À mettre à jour si le Maroc saisit le Tribunal fédéral suisse.
 
-*Dernière mise à jour : 25 novembre 2026*
+### 8 decembre 2026 - Droits TV Ligue 1 : beIN Sports attributaire
+
+- Nouvel article id 128 (droits-tv-ligue-1-bein-sports-remporte-appel-offres-2027-2032), sources : communiqué LFP cité par Made in Foot, franceinfo, Foot Mercato, Ouest-France.
+- Mise à jour des articles 125 (nouvelle vignette, ancienne supprimée) et 83, et des pages droits-tv-ligue-1.php et droits-tv-football.php.
+- Non annoncés à cette date : prix, distribution, avenir de Ligue 1+ et de la Ligue 3.
+
+*Dernière mise à jour : 8 décembre 2026*

@@ -4759,7 +4759,7 @@
         "date": "2026-12-08",
         "heure": "18:45",
         "stade": "",
-        "status": "LIVE",
+        "status": "FINISHED",
         "score_dom": 4,
         "score_ext": 2
     },
@@ -4771,7 +4771,7 @@
         "date": "2026-12-08",
         "heure": "18:45",
         "stade": "",
-        "status": "LIVE",
+        "status": "FINISHED",
         "score_dom": 3,
         "score_ext": 3
     },

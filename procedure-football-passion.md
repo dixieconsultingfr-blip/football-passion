@@ -1103,4 +1103,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 - Mise à jour des articles 125 (nouvelle vignette, ancienne supprimée) et 83, et des pages droits-tv-ligue-1.php et droits-tv-football.php.
 - Non annoncés à cette date : prix, distribution, avenir de Ligue 1+ et de la Ligue 3.
 
+### 8 decembre 2026 - Ligue 2 : Rodez 0-1 Reims
+
+- Score saisi dans matchs.json (source utilisateur) ; article L2 J14 complété (résultats, classement, vignette renouvelée).
+
 *Dernière mise à jour : 8 décembre 2026*

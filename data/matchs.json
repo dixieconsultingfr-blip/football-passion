@@ -14372,10 +14372,10 @@
         "heure": "20:45",
         "id": 9000700,
         "journee": 14,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",

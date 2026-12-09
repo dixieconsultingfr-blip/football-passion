@@ -4891,7 +4891,7 @@
         "date": "2026-12-09",
         "heure": "21:00",
         "stade": "",
-        "status": "LIVE",
+        "status": "FINISHED",
         "score_dom": 2,
         "score_ext": 4
     },
@@ -4903,8 +4903,8 @@
         "date": "2026-12-09",
         "heure": "21:00",
         "stade": "",
-        "status": "LIVE",
-        "score_dom": 1,
+        "status": "FINISHED",
+        "score_dom": 2,
         "score_ext": 1
     },
     {
@@ -4915,7 +4915,7 @@
         "date": "2026-12-09",
         "heure": "21:00",
         "stade": "",
-        "status": "LIVE",
+        "status": "FINISHED",
         "score_dom": 1,
         "score_ext": 1
     },

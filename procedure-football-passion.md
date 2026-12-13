@@ -1122,4 +1122,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 - CLAUDE.md : echange avec Muse et suppression des fichiers apres publication ; charte-graphique.md : logo ecusson ; todolist.md.
 - Fichiers de l'article Bleues supprimes de 04 - Articles (corbeille Drive).
 
+### 13 decembre 2026 - Scores deposes par Muse
+
+- Consignes de format deposees pour Krokmou ; taches planifiees football-passion-scores-soir et football-passion-scores-vendredi.
+
 *Dernière mise à jour : 13 décembre 2026*

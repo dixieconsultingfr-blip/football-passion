@@ -1,5 +1,20 @@
 [
     {
+        "id": 129,
+        "slug": "mondial-feminin-2027-tirage-bleues-groupe-f",
+        "titre": "Mondial féminin 2027 : les Bleues avec l'Islande, la Jamaïque et le Cameroun dans le groupe F",
+        "categorie": "France",
+        "etiquettes": [
+            "Bleues",
+            "Coupe du monde féminine"
+        ],
+        "date": "2026-12-13",
+        "extrait": "Tirage du Mondial féminin 2027 : les Bleues affronteront l'Islande le 27 juin, le Cameroun le 3 juillet et la Jamaïque le 7 juillet. Calendrier, adversaires et parcours.",
+        "vignette": "/images/mondial-feminin-2027-tirage-bleues-groupe-f.webp",
+        "image_alt": "Mondial féminin 2027, le tirage des Bleues, groupe F : France, Islande, Jamaïque, Cameroun",
+        "titre_court": "Bleues : le groupe F du Mondial 2027"
+    },
+    {
         "id": 128,
         "slug": "droits-tv-ligue-1-bein-sports-remporte-appel-offres-2027-2032",
         "titre": "Droits TV de la Ligue 1 : beIN Sports remporte l'appel d'offres pour 2027-2032",

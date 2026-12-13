@@ -1107,4 +1107,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Score saisi dans matchs.json (source utilisateur) ; article L2 J14 complété (résultats, classement, vignette renouvelée).
 
-*Dernière mise à jour : 8 décembre 2026*
+### 13 decembre 2026 - Nouveau logo ecusson et article tirage des Bleues (dossier d'echange Muse)
+
+- Logo ecusson FP (fourni via Google Drive) : en-tete, accueil, favicons, image Open Graph par defaut, logo du schema article ; slogan ajoute sur l'accueil.
+- Article id 129, texte Muse reecrit apres verification (Eurosport, Flashscore, Sport Business Club, Wikipedia).
+
+*Dernière mise à jour : 13 décembre 2026*

@@ -49,27 +49,20 @@ Hiérarchie (classes utilisées) :
 
 ---
 
-## 4. Logo — Concept C : monogramme "FP"
+## 4. Logo — écusson « FP »
 
-**Statut : validé et implémenté (19 août 2026).** Trois pistes ont été présentées (A — ballon intégré au mot "Football", B — écusson circulaire façon logo de compétition, C — monogramme "FP"). **Le concept C a été retenu** pour sa robustesse technique : c'est le seul des trois qui reste parfaitement lisible à 16×16 px (taille favicon).
+**Statut : choisi le 12 décembre 2026, en place sur le site depuis le 13 décembre.** Il remplace le monogramme en carré arrondi du 19 août 2026 (« concept C »).
 
-**Description** : carré à coins arrondis (`rx` ≈ 23% de la largeur) fond `#111827`, liseré fin `#15803d`, monogramme "FP" centré (F en blanc `#f3f4f6`, P en vert `#4ade80`, police système en gras), souligné d'un trait vert horizontal.
+**Description** : écusson à contour vert vif, fond bleu nuit, « FP » en très gros (F blanc, P vert), petit ballon vert au-dessus, étoile verte en dessous. Slogan : « L'actu foot avec fair-play et des avis éclairés » (sous le titre de l'accueil).
 
-**Fichiers produits** — regroupés dans `images/charte-graphique/` (tous les assets d'identité de marque, séparés des vignettes d'articles et des logos de compétitions tierces qui restent respectivement à la racine de `images/` et dans `images/logo/`) :
-| Fichier | Usage |
+| Fichier (`images/charte-graphique/`) | Usage |
 |---|---|
-| `favicon.svg` | Favicon navigateurs modernes (vectoriel, toutes tailles) |
-| `favicon.ico` | Favicon fallback (multi-résolution 16/32/48 px, embarqué PNG) |
-| `apple-touch-icon.png` | Icône iOS/Android à l'ajout sur écran d'accueil (180×180) |
-| `logo-fp-icon-512.png` | Icône haute résolution — à utiliser comme photo de profil Facebook/Instagram (512×512, à recadrer en cercle par la plateforme) |
-| `logo-football-passion.svg` | Wordmark complet (icône + texte) — utilisé dans le header du site |
-| `facebook-cover.png` | Photo de couverture Facebook (820×312) |
+| `logo-ecusson-fp.png` | écusson détouré (237×256) : en-tête et accueil |
+| `logo-ecusson-fp-512.png` | image Open Graph par défaut et logo du schema des articles |
+| `favicon-ecusson-32.png`, `favicon-ecusson-192.png`, `favicon.ico` | favicons |
+| `apple-touch-icon-ecusson.png` | icône mobile (180×180) |
 
-**Header du site** : `templates/header.php` affiche `logo-football-passion.svg` à la place de l'ancien texte `⚽ Football Passion`. Le texte du wordmark a ensuite été ajusté à la demande de l'utilisateur pour afficher `football-passion.fr` (couleurs conservées : blanc + vert) plutôt que "Football Passion", afin de renforcer le nom de domaine exact face à la concurrence sur le nom.
-
-**✅ Favicon corrigé** : le fichier était référencé mais absent (voir version précédente de cette charte) — c'est maintenant résolu, `favicon.svg` + `favicon.ico` + `apple-touch-icon.png` sont tous en place et liés dans `<head>`.
-
-**Reste à faire** : uploader `logo-fp-icon-512.png` comme photo de profil sur la page Facebook `facebook.com/footballpassionfr` (et Instagram une fois migré) — voir checklist section 7.
+En-tête : écusson + « football-passion.fr » en texte HTML (blanc et vert), dans `templates/header.php`. Les anciens fichiers (`logo-football-passion.svg`, `favicon.svg`, `logo-fp-icon-512.png`, `apple-touch-icon.png`) restent dans le dossier mais ne sont plus utilisés par le site. Sources des nouveaux fichiers : dossier d'échange Google Drive, `01 - Logo et charte graphique`.
 
 ---
 

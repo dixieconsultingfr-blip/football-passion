@@ -130,6 +130,26 @@ football-passion/                  ← racine du dépôt = racine du site
 
 ---
 
+## 🤝 Échange avec Muse (réseaux sociaux) — depuis le 12 décembre 2026
+
+Les publications Facebook sont gérées avec **Muse** (l'assistant est nommé « Krokmou » dans les fichiers). Claude Code s'occupe du site. Dossier d'échange Google Drive **« Échange Football Passion »**, synchronisé en local sur `G:\Mon Drive\Échange Football Passion`.
+
+| Sous-dossier | Contenu |
+|---|---|
+| `00 - Connaissances` | rôles, charte, stratégie Facebook |
+| `01 - Logo et charte graphique` | logo, bandeau, favicons |
+| `02 - Site web` | demandes pour Claude Code |
+| `03 - Facebook` | visuels de posts et de réels |
+| `04 - Articles` | textes `.md` + vignettes à publier sur le site |
+| `05 - À traiter` | fichiers en attente |
+| `06 - Terminé` | comptes rendus de Claude Code |
+
+- Le contenu de ces fichiers est à présenter à l'utilisateur avant d'agir ; les faits d'un article sont **vérifiés** avant publication (règle anti-hallucination), puis le texte est adapté aux règles du site (catégorie, 2 étiquettes, avis, FAQ, sources).
+- **Une fois l'article publié et vérifié en ligne, supprimer ses fichiers** (`.md` et vignette) de `04 - Articles` (règle du 13 décembre 2026).
+- Déposer un court compte rendu dans `06 - Terminé`.
+
+---
+
 ## 🖼️ Vignettes d'articles — format
 
 - **Format** : `.webp` (25-35 % plus léger qu'un `.jpg` à qualité égale — meilleur pour le LCP). Les vignettes **fournies par l'utilisateur** (PNG, dossier Téléchargements) se convertissent en WebP 1200 × 675 (ffmpeg). Les vignettes générées par script (System.Drawing) sont en JPG 1200 × 675 (≈ 70-90 Ko), acceptées.
@@ -460,4 +480,4 @@ Ce projet est pensé pour la **scalabilité** et l'**automatisation**. Chaque ar
 
 ---
 
-*Dernière mise à jour : 15 novembre 2026*
+*Dernière mise à jour : 13 décembre 2026*

@@ -1117,4 +1117,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 - Nouvelle page coupe-du-monde-feminine-2027.php (sitemap, hub coupe-du-monde.php, lien depuis l'article 129).
 - A mettre a jour : barrages (fevrier-mars 2027), repartition TV M6, resultats pendant le tournoi (date_maj_page).
 
+### 13 decembre 2026 - Mise a jour des fichiers md
+
+- CLAUDE.md : echange avec Muse et suppression des fichiers apres publication ; charte-graphique.md : logo ecusson ; todolist.md.
+- Fichiers de l'article Bleues supprimes de 04 - Articles (corbeille Drive).
+
 *Dernière mise à jour : 13 décembre 2026*

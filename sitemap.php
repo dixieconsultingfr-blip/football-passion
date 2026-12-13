@@ -47,6 +47,7 @@ $staticPages = [
     ['loc' => '/ligue-des-nations-groupe-n.php', 'changefreq' => 'weekly',  'priority' => '0.5'],
     ['loc' => '/coupe-du-monde-2030-paris-sportifs.php', 'changefreq' => 'monthly', 'priority' => '0.6'],
     ['loc' => '/coupe-du-monde.php',             'changefreq' => 'monthly', 'priority' => '0.5'],
+    ['loc' => '/coupe-du-monde-feminine-2027.php', 'changefreq' => 'weekly', 'priority' => '0.7'],
     ['loc' => '/coupe-du-monde-2030.php',        'changefreq' => 'weekly',  'priority' => '0.7'],
     ['loc' => '/coupe-du-monde-2030-les-stades.php', 'changefreq' => 'monthly', 'priority' => '0.6'],
     ['loc' => '/coupe-du-monde-2030-les-villes-hotes.php', 'changefreq' => 'monthly', 'priority' => '0.6'],

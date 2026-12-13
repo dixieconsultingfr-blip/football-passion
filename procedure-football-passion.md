@@ -1112,4 +1112,9 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 - Logo ecusson FP (fourni via Google Drive) : en-tete, accueil, favicons, image Open Graph par defaut, logo du schema article ; slogan ajoute sur l'accueil.
 - Article id 129, texte Muse reecrit apres verification (Eurosport, Flashscore, Sport Business Club, Wikipedia).
 
+### 13 decembre 2026 - Page Coupe du monde feminine 2027
+
+- Nouvelle page coupe-du-monde-feminine-2027.php (sitemap, hub coupe-du-monde.php, lien depuis l'article 129).
+- A mettre a jour : barrages (fevrier-mars 2027), repartition TV M6, resultats pendant le tournoi (date_maj_page).
+
 *Dernière mise à jour : 13 décembre 2026*

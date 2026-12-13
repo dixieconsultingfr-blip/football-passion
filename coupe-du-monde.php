@@ -3,6 +3,13 @@
 // Ajouter une entree dans $editions quand une nouvelle edition est connue (ex. CDM 2034).
 $editions = [
     [
+        'annee'  => 'féminine 2027',
+        'url'    => '/coupe-du-monde-feminine-2027.php',
+        'dates'  => '24 juin — 25 juillet 2027',
+        'pays'   => 'Brésil · les Bleues dans le groupe F',
+        'statut' => 'Prochain Mondial',
+    ],
+    [
         'annee'  => '2030',
         'url'    => '/coupe-du-monde-2030.php',
         'dates'  => '8 juin — 21 juillet 2030',
@@ -12,7 +19,7 @@ $editions = [
 ];
 
 $page_title = 'Coupe du Monde — Championnat du monde de football | Football Passion';
-$meta_desc  = "Toutes les éditions de la Coupe du Monde de la FIFA. Retrouvez la Coupe du Monde 2030 en Espagne, au Portugal, au Maroc et en Amérique du Sud : dates, stades, format.";
+$meta_desc  = "Toutes les éditions de la Coupe du Monde de la FIFA. Mondial féminin 2027 au Brésil et Coupe du Monde 2030 en Espagne, au Portugal, au Maroc et en Amérique du Sud.";
 include __DIR__ . '/templates/header.php';
 ?>
 

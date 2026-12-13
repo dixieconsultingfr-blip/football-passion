@@ -1130,4 +1130,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - 18 scores du 10 decembre saisis dans data/matchs.json (donnes par l'utilisateur) ; J7 et J8 deja au calendrier. Conference du 10 decembre : scores a recevoir.
 
+### 13 decembre 2026 - Ligue Conference J5
+
+- 18 scores du 10 decembre saisis dans data/matchs.json (donnes par l'utilisateur) ; J6 du 17 decembre deja au calendrier.
+
 *Dernière mise à jour : 13 décembre 2026*

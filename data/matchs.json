@@ -14619,10 +14619,10 @@
         "heure": "20:00",
         "id": 9000719,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14632,10 +14632,10 @@
         "heure": "20:00",
         "id": 9000720,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14645,10 +14645,10 @@
         "heure": "20:00",
         "id": 9000721,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 3,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14658,10 +14658,10 @@
         "heure": "20:00",
         "id": 9000722,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 4,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14671,10 +14671,10 @@
         "heure": "20:00",
         "id": 9000723,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14684,10 +14684,10 @@
         "heure": "14:00",
         "id": 9000724,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14697,10 +14697,10 @@
         "heure": "14:00",
         "id": 9000725,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 3,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14710,10 +14710,10 @@
         "heure": "20:00",
         "id": 9000726,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",
@@ -14723,6 +14723,123 @@
         "heure": "20:45",
         "id": 9000727,
         "journee": 15,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Metz",
+        "exterieur": "Nancy",
+        "heure": "14:00",
+        "id": 9000728,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Clermont",
+        "exterieur": "Pau FC",
+        "heure": "19:00",
+        "id": 9000729,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Dijon",
+        "exterieur": "Nantes",
+        "heure": "19:00",
+        "id": 9000730,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Grenoble",
+        "exterieur": "Sochaux",
+        "heure": "19:00",
+        "id": 9000731,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Rodez",
+        "exterieur": "Red Star",
+        "heure": "19:00",
+        "id": 9000732,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "USL Dunkerque",
+        "exterieur": "Boulogne",
+        "heure": "19:00",
+        "id": 9000733,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Reims",
+        "exterieur": "Laval",
+        "heure": "19:00",
+        "id": 9000734,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-02",
+        "domicile": "Montpellier",
+        "exterieur": "Guingamp",
+        "heure": "19:00",
+        "id": 9000735,
+        "journee": 16,
+        "score_dom": null,
+        "score_ext": null,
+        "stade": "",
+        "status": "SCHEDULED"
+    },
+    {
+        "competition": "L2",
+        "date": "2027-01-04",
+        "domicile": "FC Annecy",
+        "exterieur": "Saint-Etienne",
+        "heure": "20:45",
+        "id": 9000736,
+        "journee": 16,
         "score_dom": null,
         "score_ext": null,
         "stade": "",

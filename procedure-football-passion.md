@@ -1134,4 +1134,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - 18 scores du 10 decembre saisis dans data/matchs.json (donnes par l'utilisateur) ; J6 du 17 decembre deja au calendrier.
 
+### 13 decembre 2026 - Ligue 2 J15 et J16
+
+- 8 scores de la J15 (11-12 decembre) saisis, Sochaux-Montpellier le 14 ; calendrier J16 ajoute (2 et 4 janvier 2027), donnes par l'utilisateur.
+
 *Dernière mise à jour : 13 décembre 2026*

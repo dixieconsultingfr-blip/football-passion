@@ -148,6 +148,7 @@ Les publications Facebook sont gérées avec **Muse** (l'assistant est nommé «
 - **Une fois l'article publié et vérifié en ligne, supprimer ses fichiers** (`.md` et vignette) de `04 - Articles` (règle du 13 décembre 2026).
 - Déposer un court compte rendu dans `06 - Terminé`.
 - **Scores déposés par Muse** (`05 - À traiter`, fichiers `scores-*.md`, format dans `00 - Connaissances/consignes-scores-pour-krokmou.md`) : intégrés par la tâche planifiée `football-passion-scores-soir` de l'application (tous les jours vers 23h45), qui publie après contrôle, sans validation préalable.
+- **À chaque intégration de scores** (fichier de Muse ou scores collés), ajouter une ligne dans `suivi-scores.md` avec le taux de réussite ; corriger la ligne si une erreur est découverte ensuite.
 
 ---
 

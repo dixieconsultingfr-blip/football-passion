@@ -46,6 +46,7 @@ Suivi des actions en attente. Le détail/historique complet de chaque action res
 
 ## 💡 Pistes moyen/long terme (non actées)
 
+- [ ] **Intégration des scores de Muse par n8n** (piste notée le 13 décembre 2026) : lecture des `scores-*.md` sur Google Drive, contrôles, mise à jour de `data/matchs.json` via GitHub, sans le PC. En attendant : intégration et vérification par Claude Code ; à envisager s'il y a des erreurs ou si le PC devient une contrainte (voir `suivi-scores.md`).
 - [ ] Panel admin léger
 - [ ] Fonctionnalités d'engagement communautaire (sondages...)
 - [ ] Liens d'affiliation réels sur les CTA de `droits-tv-football.php` (actuellement `href="#"`) — penser à ajouter `rel="sponsored noopener noreferrer"` au moment de les activer.

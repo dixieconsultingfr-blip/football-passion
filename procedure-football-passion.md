@@ -1142,4 +1142,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Tache football-passion-scores-soir passee a tous les jours 23h45 ; tache du vendredi desactivee ; consignes Krokmou mises a jour.
 
+### 13 decembre 2026 - Suivi du taux de reussite des scores
+
+- Nouveau fichier suivi-scores.md ; n8n note en todolist, on garde l'integration avec verification par Claude Code.
+
 *Dernière mise à jour : 13 décembre 2026*

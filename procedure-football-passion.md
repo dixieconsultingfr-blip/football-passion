@@ -1126,4 +1126,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Consignes de format deposees pour Krokmou ; taches planifiees football-passion-scores-soir et football-passion-scores-vendredi.
 
+### 13 decembre 2026 - Europa League J6
+
+- 18 scores du 10 decembre saisis dans data/matchs.json (donnes par l'utilisateur) ; J7 et J8 deja au calendrier. Conference du 10 decembre : scores a recevoir.
+
 *Dernière mise à jour : 13 décembre 2026*

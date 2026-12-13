@@ -1138,4 +1138,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - 8 scores de la J15 (11-12 decembre) saisis, Sochaux-Montpellier le 14 ; calendrier J16 ajoute (2 et 4 janvier 2027), donnes par l'utilisateur.
 
+### 13 decembre 2026 - Verification des scores tous les soirs
+
+- Tache football-passion-scores-soir passee a tous les jours 23h45 ; tache du vendredi desactivee ; consignes Krokmou mises a jour.
+
 *Dernière mise à jour : 13 décembre 2026*

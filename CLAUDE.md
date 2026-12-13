@@ -147,7 +147,7 @@ Les publications Facebook sont gérées avec **Muse** (l'assistant est nommé «
 - Le contenu de ces fichiers est à présenter à l'utilisateur avant d'agir ; les faits d'un article sont **vérifiés** avant publication (règle anti-hallucination), puis le texte est adapté aux règles du site (catégorie, 2 étiquettes, avis, FAQ, sources).
 - **Une fois l'article publié et vérifié en ligne, supprimer ses fichiers** (`.md` et vignette) de `04 - Articles` (règle du 13 décembre 2026).
 - Déposer un court compte rendu dans `06 - Terminé`.
-- **Scores déposés par Muse** (`05 - À traiter`, fichiers `scores-*.md`, format dans `00 - Connaissances/consignes-scores-pour-krokmou.md`) : intégrés par deux tâches planifiées de l'application (dimanche à mercredi 23h45, vendredi 11h), qui publient après contrôle, sans validation préalable.
+- **Scores déposés par Muse** (`05 - À traiter`, fichiers `scores-*.md`, format dans `00 - Connaissances/consignes-scores-pour-krokmou.md`) : intégrés par la tâche planifiée `football-passion-scores-soir` de l'application (tous les jours vers 23h45), qui publie après contrôle, sans validation préalable.
 
 ---
 

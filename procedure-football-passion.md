@@ -1146,4 +1146,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Nouveau fichier suivi-scores.md ; n8n note en todolist, on garde l'integration avec verification par Claude Code.
 
-*Dernière mise à jour : 13 décembre 2026*
+### 14 decembre 2026 - Scores Ligue 3 J15 (fichier de Muse)
+
+- 9 scores des 10 et 12 decembre saisis dans data/matchs.json, recoupes avec globalsportsarchive.com ; 8 scores de L2 du meme fichier deja en ligne et identiques. suivi-scores.md complete.
+
+*Dernière mise à jour : 14 décembre 2026*

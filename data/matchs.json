@@ -14502,10 +14502,10 @@
         "heure": "20:45",
         "id": 9000710,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 4,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14515,10 +14515,10 @@
         "heure": "14:45",
         "id": 9000711,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14528,10 +14528,10 @@
         "heure": "14:45",
         "id": 9000712,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 3,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14541,10 +14541,10 @@
         "heure": "14:45",
         "id": 9000713,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14554,10 +14554,10 @@
         "heure": "14:45",
         "id": 9000714,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14567,10 +14567,10 @@
         "heure": "14:45",
         "id": 9000715,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 3,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14580,10 +14580,10 @@
         "heure": "14:45",
         "id": 9000716,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14593,10 +14593,10 @@
         "heure": "14:45",
         "id": 9000717,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 1,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L3",
@@ -14606,10 +14606,10 @@
         "heure": "14:45",
         "id": 9000718,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",

@@ -1160,4 +1160,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 - Article id 130 coupe-de-france-32es-de-finale-programme (texte de Muse corrige : titre exact avec le programme des 32 matchs, mention France 3 retiree car non recoupee, tableaux avec legende et date, FAQ, sources). Verifie : Lens tenant du titre (finale 2026, 3-1 contre Nice), PSG 16 titres, Milizac-PSG au tirage. Horaires et chaines : donnees FFF transmises par Muse, page fff.fr inaccessible a mon controle.
 - Consignes de scores completees (CDF, tirs au but, liste de 64 clubs) ; tache du soir mise a jour.
 
+### 15 decembre 2026 - Encart Coupe de France sur l'accueil
+
+- Encart ajoute dans index.php (avant Euro 2028), texte statique a mettre a jour a chaque tour (voir todolist).
+
 *Dernière mise à jour : 15 décembre 2026*

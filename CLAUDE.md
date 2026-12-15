@@ -233,7 +233,7 @@ Consommé par `calendrier.php`. Trié par `date` (croissant pour les matchs à v
 ```json
 {
   "id": 1,
-  "competition": "L1 | L2 | CL | Europa | France",
+  "competition": "L1 | L2 | L3 | CL | Europa | Conference | CDF | France",
   "domicile": "Paris Saint-Germain",
   "exterieur": "Olympique de Marseille",
   "date": "2026-08-15",
@@ -245,6 +245,7 @@ Consommé par `calendrier.php`. Trié par `date` (croissant pour les matchs à v
 }
 ```
 
+- **Coupe de France (`CDF`, depuis le 15 décembre 2026)** : champs en plus `tour` (ex. « 32es de finale »), `niv_dom`/`niv_ext` (division : L1 à L3, N1 à N3, R1 à R3), `chaine`, et `tab_dom`/`tab_ext` (tirs au but, seulement s'il y en a). Page `coupe-de-france.php` ; noms de clubs de L1 à L3 comme dans leurs championnats, clubs amateurs en ASCII. Après le tirage, ajouter les affiches du tour suivant dans `matchs.json` et mettre à jour `$date_maj_page` et le tableau du calendrier de la page.
 - `status: FINISHED` + `score_dom`/`score_ext` renseignés → apparaît dans "Derniers résultats"
 - Sinon → apparaît dans "Prochains matchs"
 - `id` unique et stable (utile pour que n8n sache quelle entrée mettre à jour plutôt que dupliquer)

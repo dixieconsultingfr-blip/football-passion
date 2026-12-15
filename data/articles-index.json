@@ -1,5 +1,20 @@
 [
     {
+        "id": 130,
+        "slug": "coupe-de-france-32es-de-finale-programme",
+        "titre": "Coupe de France : les 32es de finale, le programme complet du week-end",
+        "categorie": "Coupe de France",
+        "etiquettes": [
+            "Coupe de France",
+            "32es de finale"
+        ],
+        "date": "2026-12-15",
+        "extrait": "Les 32 matchs des 32es de finale de la Coupe de France, du vendredi 18 au dimanche 20 décembre 2026 : Nice-Toulouse, Milizac-PSG, Castanet-OM, Reipertswiller-Lens et le tirage des 16es.",
+        "vignette": "/images/coupe-de-france-32es-de-finale-programme.webp",
+        "image_alt": "Coupe de France, 32es de finale : le programme, PSG, OM, OL et Lens entrent en lice",
+        "titre_court": "Coupe de France : le programme des 32es"
+    },
+    {
         "id": 129,
         "slug": "mondial-feminin-2027-tirage-bleues-groupe-f",
         "titre": "Mondial féminin 2027 : les Bleues avec l'Islande, la Jamaïque et le Cameroun dans le groupe F",

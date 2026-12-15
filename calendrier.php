@@ -9,6 +9,7 @@ $competitions = [
     'CL'         => 'Champions League',
     'Europa'     => 'Europa League',
     'Conference' => 'Ligue Conférence',
+    'CDF'        => 'Coupe de France',
     'France'     => 'Équipe de France',
 ];
 

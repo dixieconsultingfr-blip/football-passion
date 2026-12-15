@@ -16,6 +16,7 @@ $staticPages = [
     ['loc' => '/champions-league.php',          'changefreq' => 'daily',   'priority' => '0.8'],
     ['loc' => '/europa-league.php',             'changefreq' => 'daily',   'priority' => '0.8'],
     ['loc' => '/conference-league.php',         'changefreq' => 'daily',   'priority' => '0.7'],
+    ['loc' => '/coupe-de-france.php',           'changefreq' => 'daily',   'priority' => '0.8'],
     ['loc' => '/equipe-france.php',             'changefreq' => 'weekly',  'priority' => '0.8'],
     ['loc' => '/droits-tv-can-2027.php',         'changefreq' => 'weekly',  'priority' => '0.6'],
     ['loc' => '/can-2027.php',                   'changefreq' => 'weekly',  'priority' => '0.7'],

@@ -1154,4 +1154,10 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Sochaux-Montpellier 0-0 (J15, 14/12) saisi dans data/matchs.json ; source non recoupee (sportytrader bloque les acces automatises). suivi-scores.md complete.
 
+### 15 decembre 2026 - Page et article Coupe de France
+
+- Demande de Muse (A-FAIRE-claude-code-page-coupe-de-france.md). Nouvelle page coupe-de-france.php (32 matchs des 32es de finale, calendrier de l'edition, tirage, FAQ), 32 matchs saisis dans data/matchs.json (competition CDF), categorie « Coupe de France », entree footer, sitemap, calendrier, archives, bandeau.
+- Article id 130 coupe-de-france-32es-de-finale-programme (texte de Muse corrige : titre exact avec le programme des 32 matchs, mention France 3 retiree car non recoupee, tableaux avec legende et date, FAQ, sources). Verifie : Lens tenant du titre (finale 2026, 3-1 contre Nice), PSG 16 titres, Milizac-PSG au tirage. Horaires et chaines : donnees FFF transmises par Muse, page fff.fr inaccessible a mon controle.
+- Consignes de scores completees (CDF, tirs au but, liste de 64 clubs) ; tache du soir mise a jour.
+
 *Dernière mise à jour : 15 décembre 2026*

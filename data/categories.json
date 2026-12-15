@@ -8,5 +8,6 @@
   { "id": 5, "code": "Euro", "name": "Euro", "slug": "euro", "description": "Championnat d'Europe" },
   { "id": 6, "code": "CDM", "name": "Coupe du Monde", "slug": "coupe-du-monde", "description": "Coupe du Monde FIFA" },
   { "id": 7, "code": "CAN", "name": "CAN", "slug": "can", "description": "Coupe d'Afrique des Nations" },
+  { "id": 11, "code": "Coupe de France", "name": "Coupe de France", "slug": "coupe-de-france", "description": "Coupe de France - 32es de finale à la finale" },
   { "id": 8, "code": "France", "name": "France", "slug": "france", "description": "Équipe de France" }
 ]

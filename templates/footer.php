@@ -41,6 +41,7 @@
                         <li><a href="/champions-league.php" class="hover:text-green-400 transition-colors">Champions League</a></li>
                         <li><a href="/europa-league.php" class="hover:text-green-400 transition-colors">Europa League</a></li>
                         <li><a href="/conference-league.php" class="hover:text-green-400 transition-colors">Ligue Conférence</a></li>
+                        <li><a href="/coupe-de-france.php" class="hover:text-green-400 transition-colors">Coupe de France</a></li>
                         <li><a href="/equipe-france.php" class="hover:text-green-400 transition-colors">Équipe de France</a></li>
                         <li><a href="/ligue-des-nations.php" class="hover:text-green-400 transition-colors">Ligue des Nations</a></li>
                         <li><a href="/euro-2028.php" class="hover:text-green-400 transition-colors">Euro 2028</a></li>

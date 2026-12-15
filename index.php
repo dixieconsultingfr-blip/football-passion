@@ -25,6 +25,7 @@ $hubs = [
     'champions-league' => '/champions-league.php',
     'europa-league'    => '/europa-league.php',
     'conference-league' => '/conference-league.php',
+    'coupe-de-france'  => '/coupe-de-france.php',
 ];
 
 $page_title = 'Football Passion — L1, L2, Champions League, Europa, Euro, CDM';
@@ -34,7 +35,7 @@ include __DIR__ . '/templates/header.php';
 ?>
 
 <?php
-$tickerComps = ['L1', 'L2', 'L3', 'CL', 'Europa', 'Conference']; $tickerLabel = '⚽ Actus & scores'; $tickerLink = '/calendrier.php'; $tickerGlobal = 4; $tickerArticles = 3;
+$tickerComps = ['L1', 'L2', 'L3', 'CL', 'Europa', 'Conference', 'CDF']; $tickerLabel = '⚽ Actus & scores'; $tickerLink = '/calendrier.php'; $tickerGlobal = 4; $tickerArticles = 3;
 include __DIR__ . '/templates/ticker-resultats.php';
 ?>
 

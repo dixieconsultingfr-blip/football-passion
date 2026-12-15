@@ -28,9 +28,9 @@ $tickerEtiquettes = ['CL' => 'C1', 'Europa' => 'C3', 'Conference' => 'C4'];
 $tickerLiens = [
     'L1' => '/ligue-1.php#resultats', 'L2' => '/ligue-2.php#resultats', 'L3' => '/ligue-3.php#resultats',
     'CL' => '/champions-league.php', 'Europa' => '/europa-league.php', 'Conference' => '/conference-league.php',
-    'LDN' => '/ligue-des-nations.php', 'CAN' => '/can-2027.php#classements',
+    'LDN' => '/ligue-des-nations.php', 'CAN' => '/can-2027.php#classements', 'CDF' => '/coupe-de-france.php#resultats',
 ];
-$tickerPriorite = ['LDN' => 0, 'CAN' => 1, 'CL' => 2, 'Europa' => 3, 'Conference' => 4, 'L1' => 5, 'L2' => 6, 'L3' => 7];
+$tickerPriorite = ['LDN' => 0, 'CAN' => 1, 'CL' => 2, 'Europa' => 3, 'Conference' => 4, 'L1' => 5, 'L2' => 6, 'L3' => 7, 'CDF' => 8];
 
 // Tous les matchs terminés des sources
 $tickerPool = [];

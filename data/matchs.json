@@ -14723,10 +14723,10 @@
         "heure": "20:45",
         "id": 9000727,
         "journee": 15,
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED"
+        "status": "FINISHED"
     },
     {
         "competition": "L2",

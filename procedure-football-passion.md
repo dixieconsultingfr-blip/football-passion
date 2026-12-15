@@ -1150,4 +1150,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - 9 scores des 10 et 12 decembre saisis dans data/matchs.json, recoupes avec globalsportsarchive.com ; 8 scores de L2 du meme fichier deja en ligne et identiques. suivi-scores.md complete.
 
-*Dernière mise à jour : 14 décembre 2026*
+### 15 decembre 2026 - Score L2 du lundi (fichier de Muse)
+
+- Sochaux-Montpellier 0-0 (J15, 14/12) saisi dans data/matchs.json ; source non recoupee (sportytrader bloque les acces automatises). suivi-scores.md complete.
+
+*Dernière mise à jour : 15 décembre 2026*

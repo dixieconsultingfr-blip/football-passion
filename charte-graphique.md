@@ -49,20 +49,21 @@ Hiérarchie (classes utilisées) :
 
 ---
 
-## 4. Logo — écusson « FP »
+## 4. Logo — « FP dynamique »
 
-**Statut : choisi le 12 décembre 2026, en place sur le site depuis le 13 décembre.** Il remplace le monogramme en carré arrondi du 19 août 2026 (« concept C »).
+**Statut : choisi par Jérôme le 16 décembre 2026, en place sur le site le même jour.** Il remplace l'écusson FP du 13 décembre (lui-même venu remplacer le monogramme du 19 août 2026).
 
-**Description** : écusson à contour vert vif, fond bleu nuit, « FP » en très gros (F blanc, P vert), petit ballon vert au-dessus, étoile verte en dessous. Slogan : « L'actu foot avec fair-play et des avis éclairés » (sous le titre de l'accueil).
+**Description** : lettre F blanche, lettre P vert vif, petit ballon de football à droite du P, contour d'écusson fin blanc et vert, traînée verte sous les lettres, sur fond bleu nuit. Slogan : « L'actu foot avec fair-play et des avis éclairés » (sous le titre de l'accueil).
 
 | Fichier (`images/charte-graphique/`) | Usage |
 |---|---|
-| `logo-ecusson-fp.png` | écusson détouré (237×256) : en-tête et accueil |
-| `logo-ecusson-fp-512.png` | image Open Graph par défaut et logo du schema des articles |
-| `favicon-ecusson-32.png`, `favicon-ecusson-192.png`, `favicon.ico` | favicons |
-| `apple-touch-icon-ecusson.png` | icône mobile (180×180) |
+| `logo-fp-dynamique.png` | logo détouré, fond transparent (286×220) : en-tête et accueil |
+| `logo-fp-dynamique-512.png` | logo du schema des articles (carré, fond bleu nuit) |
+| `og-football-passion-dynamique.jpg` | image de partage par défaut (1200×630, tirée du bandeau de Muse) |
+| `favicon-dynamique-32.png`, `favicon-dynamique-192.png`, `favicon.ico` | favicons (le .ico est regénéré à 16, 32 et 48 px) |
+| `apple-touch-icon-dynamique.png` | icône mobile (180×180) |
 
-En-tête : écusson + « football-passion.fr » en texte HTML (blanc et vert), dans `templates/header.php`. Les anciens fichiers (`logo-football-passion.svg`, `favicon.svg`, `logo-fp-icon-512.png`, `apple-touch-icon.png`) restent dans le dossier mais ne sont plus utilisés par le site. Sources des nouveaux fichiers : dossier d'échange Google Drive, `01 - Logo et charte graphique`.
+En-tête : logo + « football-passion.fr » en texte HTML (blanc et vert), dans `templates/header.php`. Les fichiers de l'écusson (`*ecusson*`) et des anciennes versions restent dans le dossier mais ne sont plus utilisés. Sources : dossier d'échange Google Drive, `01 - Logo et charte graphique` (pack `football-passion-logo-fp-dynamique.zip`, logo 1080 px et bandeau 1640×924).
 
 ---
 

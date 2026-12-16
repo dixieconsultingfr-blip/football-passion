@@ -483,4 +483,4 @@ Ce projet est pensé pour la **scalabilité** et l'**automatisation**. Chaque ar
 
 ---
 
-*Dernière mise à jour : 13 décembre 2026*
+*Dernière mise à jour : 16 décembre 2026*

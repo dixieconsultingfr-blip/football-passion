@@ -46,7 +46,7 @@ if ($slug !== '') {
     $articleUrlAbs = 'https://football-passion.fr/blog/' . rawurlencode($article['slug']);
     $canonical_url = $articleUrlAbs;
     include BASE_PATH . '/templates/header.php';
-    $articleImageAbs = 'https://football-passion.fr' . ($article['image'] ?? $article['vignette'] ?? '/images/charte-graphique/logo-ecusson-fp-512.png');
+    $articleImageAbs = 'https://football-passion.fr' . ($article['image'] ?? $article['vignette'] ?? '/images/charte-graphique/logo-fp-dynamique-512.png');
     ?>
     <script type="application/ld+json">
     {
@@ -71,7 +71,7 @@ if ($slug !== '') {
         "name": "Football Passion",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://football-passion.fr/images/charte-graphique/logo-ecusson-fp-512.png"
+          "url": "https://football-passion.fr/images/charte-graphique/logo-fp-dynamique-512.png"
         }
       }
     }

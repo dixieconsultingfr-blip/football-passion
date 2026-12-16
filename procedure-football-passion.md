@@ -1170,4 +1170,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 - Vignette de Muse refusee (texte coupe sur les cotes, « Demain 17h » faux le jour J) : vignette refaite avec le generateur du site (JPG).
 - A faire apres le match : ajouter le resultat dans l'article (date_maj).
 
+### 16 decembre 2026 - Nouveau logo « FP dynamique »
+
+- Demande de Muse (A-FAIRE-claude-code-logo-fp-dynamique.md). Logo detoure (cle de couleur sur le fond bleu nuit, PIL), favicons et icone mobile du pack, favicon.ico regenere (16/32/48), image de partage 1200x630 tiree du bandeau. header.php, index.php, blog/index.php et charte-graphique.md mis a jour. Anciens fichiers *ecusson* laisses dans images/charte-graphique/.
+
 *Dernière mise à jour : 15 décembre 2026*

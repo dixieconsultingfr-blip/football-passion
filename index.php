@@ -58,7 +58,7 @@ include __DIR__ . '/templates/ticker-resultats.php';
 
     <div class="relative py-16 px-6 text-center">
         <div class="inline-flex items-center gap-4 mb-4">
-            <img src="/images/charte-graphique/logo-ecusson-fp.png" alt="" width="237" height="256" class="w-14 sm:w-20 h-auto drop-shadow-lg" />
+            <img src="/images/charte-graphique/logo-fp-dynamique.png" alt="" width="286" height="220" class="w-20 sm:w-28 h-auto drop-shadow-lg" />
             <h1 class="text-4xl sm:text-5xl font-bold text-white">Football <span class="text-green-400">Passion</span></h1>
         </div>
         <p class="text-base sm:text-lg italic text-green-400 mb-4">L'actu foot avec fair-play et des avis éclairés</p>

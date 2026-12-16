@@ -10,7 +10,7 @@
     $og_url_final   = $canonical_url ?? ('https://football-passion.fr' . strtok($_SERVER['REQUEST_URI'] ?? '/', '?'));
     $og_title_final = $page_title ?? 'Football Passion';
     $og_desc_final  = $meta_desc  ?? 'Hub evergreen football — L1, L2, CL, Europa, Euro, CDM, CAN';
-    $og_image_final = $og_image   ?? 'https://football-passion.fr/images/charte-graphique/logo-ecusson-fp-512.png';
+    $og_image_final = $og_image   ?? 'https://football-passion.fr/images/charte-graphique/og-football-passion-dynamique.jpg';
     if ($og_image_final !== '' && $og_image_final[0] === '/') {
         $og_image_final = 'https://football-passion.fr' . $og_image_final;
     }
@@ -37,10 +37,10 @@
     <script src="https://cdn.tailwindcss.com"></script>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/images/charte-graphique/favicon-ecusson-32.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/images/charte-graphique/favicon-ecusson-192.png" />
-    <link rel="icon" type="image/x-icon" href="/images/charte-graphique/favicon.ico?v=2" />
-    <link rel="apple-touch-icon" href="/images/charte-graphique/apple-touch-icon-ecusson.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/charte-graphique/favicon-dynamique-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/charte-graphique/favicon-dynamique-192.png" />
+    <link rel="icon" type="image/x-icon" href="/images/charte-graphique/favicon.ico?v=3" />
+    <link rel="apple-touch-icon" href="/images/charte-graphique/apple-touch-icon-dynamique.png" />
 
     <!-- Google AdSense -->
     <meta name="google-adsense-account" content="ca-pub-1397315006076063">
@@ -51,7 +51,7 @@
     <header class="bg-gray-900 border-b border-green-500">
         <nav class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-y-3">
             <a href="/" class="flex items-center gap-2 shrink-0">
-                <img src="/images/charte-graphique/logo-ecusson-fp.png" alt="Football Passion" width="237" height="256" class="h-10 w-auto" />
+                <img src="/images/charte-graphique/logo-fp-dynamique.png" alt="Football Passion" width="286" height="220" class="h-10 w-auto" />
                 <span class="text-lg font-extrabold tracking-tight text-gray-100">football-<span class="text-green-400">passion.fr</span></span>
             </a>
             <ul class="flex flex-wrap gap-x-5 gap-y-2 sm:gap-6 text-sm sm:text-base">

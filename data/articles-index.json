@@ -1,5 +1,20 @@
 [
     {
+        "id": 131,
+        "slug": "psg-finale-intercontinentale-mamelodi-sundowns",
+        "titre": "Finale intercontinentale : le PSG défend son titre mondial face aux Mamelodi Sundowns",
+        "categorie": "Actu",
+        "etiquettes": [
+            "PSG",
+            "Coupe intercontinentale"
+        ],
+        "date": "2026-12-16",
+        "extrait": "Le PSG défend son titre mondial face aux Mamelodi Sundowns en finale de la Coupe intercontinentale, mercredi 16 décembre à 17h au Qatar, en clair sur M6 : enjeux, adversaire et infos pratiques.",
+        "vignette": "/images/psg-finale-intercontinentale-mamelodi-sundowns.jpg",
+        "image_alt": "Coupe intercontinentale, finale PSG - Mamelodi Sundowns, mercredi 16 décembre 2026 à 17h, en clair sur M6",
+        "titre_court": "Finale intercontinentale : PSG - Sundowns"
+    },
+    {
         "id": 130,
         "slug": "coupe-de-france-32es-de-finale-programme",
         "titre": "Coupe de France : les 32es de finale, le programme complet du week-end",

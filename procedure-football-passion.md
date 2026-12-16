@@ -1164,4 +1164,10 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Encart ajoute dans index.php (avant Euro 2028), texte statique a mettre a jour a chaque tour (voir todolist).
 
+### 16 decembre 2026 - Article finale intercontinentale PSG - Mamelodi Sundowns
+
+- Article id 131 (categorie Actu) depuis le texte de Muse. Verifie par recherche web : date, heure, stade, M6 et beIN SPORTS, Sundowns - Palmeiras 0-0 puis 5-4 aux t.a.b. Retires faute de source : « premier match officiel face a un club sud-africain », premiere confrontation PSG-Sundowns, paragraphe Luis Enrique (article Le Figaro non retrouve).
+- Vignette de Muse refusee (texte coupe sur les cotes, « Demain 17h » faux le jour J) : vignette refaite avec le generateur du site (JPG).
+- A faire apres le match : ajouter le resultat dans l'article (date_maj).
+
 *Dernière mise à jour : 15 décembre 2026*

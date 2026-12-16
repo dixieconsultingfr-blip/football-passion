@@ -2,17 +2,18 @@
     {
         "id": 131,
         "slug": "psg-finale-intercontinentale-mamelodi-sundowns",
-        "titre": "Finale intercontinentale : le PSG défend son titre mondial face aux Mamelodi Sundowns",
+        "titre": "Finale intercontinentale : le PSG bat les Mamelodi Sundowns (2-0) et garde son titre mondial",
         "categorie": "Actu",
         "etiquettes": [
             "PSG",
             "Coupe intercontinentale"
         ],
         "date": "2026-12-16",
-        "extrait": "Le PSG défend son titre mondial face aux Mamelodi Sundowns en finale de la Coupe intercontinentale, mercredi 16 décembre à 17h au Qatar, en clair sur M6 : enjeux, adversaire et infos pratiques.",
-        "vignette": "/images/psg-finale-intercontinentale-mamelodi-sundowns.jpg",
-        "image_alt": "Coupe intercontinentale, finale PSG - Mamelodi Sundowns, mercredi 16 décembre 2026 à 17h, en clair sur M6",
-        "titre_court": "Finale intercontinentale : PSG - Sundowns"
+        "extrait": "Le PSG s'impose 2-0 face aux Mamelodi Sundowns en finale de la Coupe intercontinentale (Ferran Torres 44', Quentin Ndjantou 87') et conserve son titre mondial.",
+        "vignette": "/images/psg-sundowns-resultat-finale-intercontinentale.jpg",
+        "image_alt": "PSG vs Mamelodi Sundowns, finale de la Coupe intercontinentale : victoire 2-0 du PSG le 16 décembre 2026",
+        "titre_court": "PSG 2-0 Sundowns : titre mondial conservé",
+        "date_maj": "2026-12-16"
     },
     {
         "id": 130,

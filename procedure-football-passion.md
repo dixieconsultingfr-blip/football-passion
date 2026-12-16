@@ -1174,4 +1174,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Demande de Muse (A-FAIRE-claude-code-logo-fp-dynamique.md). Logo detoure (cle de couleur sur le fond bleu nuit, PIL), favicons et icone mobile du pack, favicon.ico regenere (16/32/48), image de partage 1200x630 tiree du bandeau. header.php, index.php, blog/index.php et charte-graphique.md mis a jour. Anciens fichiers *ecusson* laisses dans images/charte-graphique/.
 
+### 16 decembre 2026 (soir) - Resultat finale intercontinentale dans l'article 131
+
+- Demande de Muse (A-FAIRE-claude-article-psg-mamelodi-resultat.md). Score 2-0 (Torres 44', Ndjantou 87') verifie par recherche web : Eurosport, beIN SPORTS, Culture PSG, Ouest-France, ESPN. Article mis a jour (titre, meta, extrait, contenu, FAQ, sources, lien reel Facebook), date_maj. Vignette verticale de Muse (bandes noires) non utilisee, remplacee par une vignette generee. Ancienne vignette retiree.
+
 *Dernière mise à jour : 15 décembre 2026*

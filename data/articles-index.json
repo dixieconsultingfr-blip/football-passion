@@ -1,5 +1,35 @@
 [
     {
+        "id": 133,
+        "slug": "concarneau-ligue-3-portrait-thoniers-ville-close-2026-2027",
+        "titre": "Concarneau en Ligue 3 : portrait des Thoniers, champions de National en 2023, dans la ville close et le port de pêche",
+        "categorie": "L3",
+        "etiquettes": [
+            "US Concarneau",
+            "Ligue 3"
+        ],
+        "date": "2026-12-18",
+        "extrait": "Fondé en 1911, champion de National en 2023, passé par la Ligue 2 : l'US Concarneau, les Thoniers, est 7e de la Ligue 3. Portrait du club du Finistère et de la ville close.",
+        "vignette": "/images/concarneau-ligue-3-portrait-modele.jpg",
+        "image_alt": "US Concarneau en Ligue 3, saison 2026-2027 : club fondé en 1911, stade Guy-Piriou, ville close et port de pêche du Finistère, couleurs bleu, blanc et rouge",
+        "titre_court": "Concarneau en Ligue 3 : portrait des Thoniers"
+    },
+    {
+        "id": 132,
+        "slug": "fleury-91-ligue-3-portrait-club-essonne-2026-2027",
+        "titre": "Fleury 91 en Ligue 3 : portrait du club de l'Essonne, monté pas à pas de la Division d'honneur au monde professionnel",
+        "categorie": "L3",
+        "etiquettes": [
+            "Fleury 91",
+            "Ligue 3"
+        ],
+        "date": "2026-12-18",
+        "extrait": "Né en 1970, champion de National 2 en 2025 et 5e de la Ligue 3 après quinze journées, le FC Fleury 91 a gravi les échelons un à un. Portrait du club de l'Essonne et de la ville de Fleury-Mérogis.",
+        "vignette": "/images/fleury-91-ligue-3-portrait-modele.jpg",
+        "image_alt": "Fleury 91 en Ligue 3, saison 2026-2027 : club fondé en 1970, stade Robert-Bobin à Bondoufle, Fleury-Mérogis en Essonne, couleurs rouge, blanc et noir",
+        "titre_court": "Fleury 91 en Ligue 3 : portrait du club"
+    },
+    {
         "id": 131,
         "slug": "psg-finale-intercontinentale-mamelodi-sundowns",
         "titre": "Finale intercontinentale : le PSG bat les Mamelodi Sundowns (2-0) et garde son titre mondial",

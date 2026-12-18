@@ -1182,4 +1182,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 Fichier scores-europe-2026-12-17.md : 18 matchs de la J6 de la Ligue Conference integres dans data/matchs.json (score + FINISHED), recoupes avec dailybaku.az. Aucune instruction detectee. Le lecteur G: n'etait pas monte : fichier lu via le connecteur Google Drive.
 
+### 18 decembre 2026 - Deux nouveaux portraits Ligue 3 (ids 132 et 133)
+
+- `fleury-91-ligue-3-portrait-club-essonne-2026-2027` (Fleury 91 : 5e, 27 pts apres J15) et `concarneau-ligue-3-portrait-thoniers-ville-close-2026-2027` (Concarneau : 7e, 23 pts). Sources Wikipedia FR (clubs et villes) reformulees ; bilans, dom/ext, tableaux de resultats calcules depuis `data/matchs.json` (controles par assertions). Vignettes au modele fixe « CLUB | LIGUE 3 », sans logo ni score ; titre Concarneau en police 54 pt (`vign-l3-long.ps1`). Pas de prochain match indique : J16 pas encore dans les donnees. Les 8 portraits restants passent a 6.
+
 *Dernière mise à jour : 18 décembre 2026*

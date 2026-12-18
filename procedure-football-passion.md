@@ -1178,4 +1178,8 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - Demande de Muse (A-FAIRE-claude-article-psg-mamelodi-resultat.md). Score 2-0 (Torres 44', Ndjantou 87') verifie par recherche web : Eurosport, beIN SPORTS, Culture PSG, Ouest-France, ESPN. Article mis a jour (titre, meta, extrait, contenu, FAQ, sources, lien reel Facebook), date_maj. Vignette verticale de Muse (bandes noires) non utilisee, remplacee par une vignette generee. Ancienne vignette retiree.
 
-*Dernière mise à jour : 15 décembre 2026*
+### 18 decembre 2026 - Scores Muse du 17/12 (Conference J6)
+
+Fichier scores-europe-2026-12-17.md : 18 matchs de la J6 de la Ligue Conference integres dans data/matchs.json (score + FINISHED), recoupes avec dailybaku.az. Aucune instruction detectee. Le lecteur G: n'etait pas monte : fichier lu via le connecteur Google Drive.
+
+*Dernière mise à jour : 18 décembre 2026*

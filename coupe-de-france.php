@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/blog/helpers.php';
-$date_maj_page = '2026-12-15'; // à mettre à jour après chaque tour : tirage, nouvelles affiches, diffusion
+$date_maj_page = '2026-12-20'; // à mettre à jour après chaque tour : tirage, nouvelles affiches, diffusion
 
 $matchsAll = json_decode(@file_get_contents(__DIR__ . '/data/matchs.json'), true) ?? [];
 $matchsCdf = array_values(array_filter($matchsAll, fn($m) => ($m['competition'] ?? '') === 'CDF'));

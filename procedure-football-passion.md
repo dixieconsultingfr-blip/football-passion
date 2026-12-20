@@ -1186,4 +1186,8 @@ Fichier scores-europe-2026-12-17.md : 18 matchs de la J6 de la Ligue Conference 
 
 - `fleury-91-ligue-3-portrait-club-essonne-2026-2027` (Fleury 91 : 5e, 27 pts apres J15) et `concarneau-ligue-3-portrait-thoniers-ville-close-2026-2027` (Concarneau : 7e, 23 pts). Sources Wikipedia FR (clubs et villes) reformulees ; bilans, dom/ext, tableaux de resultats calcules depuis `data/matchs.json` (controles par assertions). Vignettes au modele fixe « CLUB | LIGUE 3 », sans logo ni score ; titre Concarneau en police 54 pt (`vign-l3-long.ps1`). Pas de prochain match indique : J16 pas encore dans les donnees. Les 8 portraits restants passent a 6.
 
-*Dernière mise à jour : 18 décembre 2026*
+### 20 decembre 2026 - Scores Muse Coupe de France (32es, 18 et 19/12)
+
+Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) : 21 scores integres dans data/matchs.json (FINISHED, tab_dom/tab_ext pour les 5 seances de tirs au but), recoupes par moi avec peuple-vert.fr. `$date_maj_page` de coupe-de-france.php passe au 20/12. Aucune instruction detectee dans les fichiers. Le fichier scores-europe-2026-12-17.md etait deja integre (18/12) : identique, rien a modifier.
+
+*Dernière mise à jour : 20 décembre 2026*

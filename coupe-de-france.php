@@ -30,6 +30,8 @@ $calendrier = [
 ];
 
 $faq = [
+    ['Quel est le prochain tour de la Coupe de France ?', "Les 16es de finale, le week-end des 9 et 10 janvier 2027. Le tirage au sort a eu lieu le 20 décembre 2026 ; les 16 affiches sont sur cette page, les jours et horaires de chaque match restent à confirmer."],
+    ['Où voir les matchs de la Coupe de France de football 2026-2027 ?', "Sur cette page : les résultats des 32 matchs des 32es de finale, les affiches des 16es et le calendrier jusqu'à la finale du 15 mai 2027. D'après la programmation de la FFF, beIN SPORTS a diffusé les matchs des 32es de finale."],
     ['Quand se jouent les 32es de finale de la Coupe de France 2026-2027 ?', "Du vendredi 18 au dimanche 20 décembre 2026. C'est le tour d'entrée des 18 clubs de Ligue 1."],
     ['Quand a lieu le tirage des 16es de finale ?', "Le dimanche 20 décembre 2026 à 19h45, diffusé sur beIN SPORTS. Les 16es de finale se jouent le week-end des 9 et 10 janvier 2027 (jours et horaires à confirmer)."],
     ['Qui est le tenant du titre ?', "Le RC Lens, vainqueur de l'édition 2026 face à Nice (3-1) au Stade de France. C'était son premier titre dans la compétition."],
@@ -45,8 +47,8 @@ $articlesCdf = array_values(array_filter($articlesAll, fn($a) =>
 ));
 usort($articlesCdf, fn($a, $b) => strtotime($b['date']) <=> strtotime($a['date']));
 
-$page_title = 'Coupe de France 2026-2027 : programme et résultats';
-$meta_desc  = "Coupe de France 2026-2027 : programme et résultats des 32es de finale (18-20 décembre), tirage des 16es, calendrier jusqu'à la finale du 15 mai 2027.";
+$page_title = 'Coupe de France 2026-2027 : matchs, prochain tour, résultats';
+$meta_desc  = "Matchs de Coupe de France de football 2026-2027 : résultats des 32es de finale, tirage et affiches des 16es (prochain tour, 9-10 janvier 2027), calendrier jusqu'à la finale.";
 $og_image   = '/images/coupe-de-france-32es-de-finale-programme.webp';
 
 // Tirage des 16es de finale du 20/12/2026 (Flashscore, Eurosport, Foot Mercato). [domicile, niveau, extérieur, niveau, note]
@@ -121,6 +123,7 @@ include __DIR__ . '/templates/header.php';
 <header class="mb-8 border-b border-gray-800 pb-6">
     <p class="text-green-400 text-xs font-semibold uppercase tracking-widest mb-1">110e édition · entrée des clubs de Ligue 1</p>
     <h1 class="text-4xl font-bold text-white mb-2">Coupe de France 2026-2027</h1>
+    <p class="text-gray-300 text-sm max-w-3xl mb-3"><strong class="text-white">Prochain tour de la Coupe de France :</strong> les 16es de finale, le week-end des 9 et 10 janvier 2027. Tous les matchs de la Coupe de France de football 2026-2027 sont ici : résultats des 32es de finale et affiches du tirage.</p>
     <p class="text-gray-400 text-sm mb-3">Calendriers · Résultats · Analyses — mis à jour le <time datetime="<?= $date_maj_page ?>"><?= date_fr_long($date_maj_page) ?></time></p>
     <dl class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm max-w-3xl">
         <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tour en cours</dt><dd class="text-white font-semibold">16es de finale, 9-10 janvier</dd></div>

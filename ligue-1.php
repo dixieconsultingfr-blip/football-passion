@@ -34,9 +34,12 @@ foreach ($termines as $m) {
         else                            { $table[$eq]['P']++; }
     }
 }
+// Retraits de points décidés par la DNCG ou la LFP (club => points retirés)
+// OM : 1 point retiré par la DNCG le 17/12/2026, sans appel.
+$penalitesPoints = ['Olympique de Marseille' => 1];
 foreach ($table as &$t) {
     $t['DB']  = $t['BP'] - $t['BC'];
-    $t['Pts'] = $t['G'] * 3 + $t['N'];
+    $t['Pts'] = $t['G'] * 3 + $t['N'] - ($penalitesPoints[$t['club']] ?? 0);
 }
 unset($t);
 $classement = array_values($table);

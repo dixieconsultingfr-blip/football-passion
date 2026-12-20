@@ -1190,4 +1190,12 @@ Fichier scores-europe-2026-12-17.md : 18 matchs de la J6 de la Ligue Conference 
 
 Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) : 21 scores integres dans data/matchs.json (FINISHED, tab_dom/tab_ext pour les 5 seances de tirs au but), recoupes par moi avec peuple-vert.fr. `$date_maj_page` de coupe-de-france.php passe au 20/12. Aucune instruction detectee dans les fichiers. Le fichier scores-europe-2026-12-17.md etait deja integre (18/12) : identique, rien a modifier.
 
+### 20 decembre 2026 - Trois articles Muse (ids 134, 135, 136) + point retire a l'OM
+
+- Articles : `om-dncg-point-retire-pas-d-appel-mercato-hiver-2026-2027` (L1, sources AFP/Capitol et Le Meridional lues, RMC Sport inaccessible), `versailles-nantes-3-0-but-gag-dupe-coupe-de-france-2026-2027` (Coupe de France ; sources FC Nantes, Tribune Nantaise, Le Sport a Nantes), `ligue-3-coupe-de-france-32es-de-finale-versailles-cannes-rouen-2026-2027` (Coupe de France ; resultats verifies dans data/matchs.json, dimanche 20/12 presente comme a jouer).
+- Vignettes de Muse refusees (OM : carre avec bandes noires ; Versailles et L3 : meme fichier, titre coupe en haut) : 3 vignettes regenerees 1200x675, texte a 60 px des bords (`vign-spec.ps1`).
+- Affirmations de Muse non retenues faute de source : « pressé par un attaquant versaillais » et « une des plus grosses boulettes de l'histoire » (beIN).
+- `ligue-1.php` : ajout de `$penalitesPoints` (OM -1 point, DNCG 17/12/2026) pour que le classement affiche 26 points comme dans l'article.
+- Scores Conference 17/12 et Coupe de France 18-19/12 : deja integres (voir entrees precedentes). Dimanche 20/12 : pas encore de fichier.
+
 *Dernière mise à jour : 20 décembre 2026*

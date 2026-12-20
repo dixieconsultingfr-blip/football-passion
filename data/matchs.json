@@ -15201,10 +15201,10 @@
         "niv_dom": "N2",
         "niv_ext": "L1",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 5,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15217,10 +15217,10 @@
         "niv_dom": "N2",
         "niv_ext": "L1",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 6,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15233,11 +15233,13 @@
         "niv_dom": "L1",
         "niv_ext": "L2",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED",
-        "tour": "32es de finale"
+        "status": "FINISHED",
+        "tour": "32es de finale",
+        "tab_dom": 4,
+        "tab_ext": 1
     },
     {
         "competition": "CDF",
@@ -15249,10 +15251,10 @@
         "niv_dom": "L3",
         "niv_ext": "L1",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15265,10 +15267,10 @@
         "niv_dom": "L1",
         "niv_ext": "L2",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15281,10 +15283,10 @@
         "niv_dom": "N2",
         "niv_ext": "L1",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 0,
+        "score_ext": 6,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15297,10 +15299,10 @@
         "niv_dom": "L3",
         "niv_ext": "L3",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 2,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15313,10 +15315,10 @@
         "niv_dom": "R1",
         "niv_ext": "L3",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15329,10 +15331,10 @@
         "niv_dom": "R1",
         "niv_ext": "N2",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 1,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15345,10 +15347,10 @@
         "niv_dom": "R1",
         "niv_ext": "N2",
         "chaine": "beIN SPORTS multiplex",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 3,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     },
     {
@@ -15361,10 +15363,10 @@
         "niv_dom": "R1",
         "niv_ext": "L1",
         "chaine": "beIN SPORTS 1",
-        "score_dom": null,
-        "score_ext": null,
+        "score_dom": 2,
+        "score_ext": 0,
         "stade": "",
-        "status": "SCHEDULED",
+        "status": "FINISHED",
         "tour": "32es de finale"
     }
 ]

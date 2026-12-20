@@ -1198,4 +1198,10 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 - `ligue-1.php` : ajout de `$penalitesPoints` (OM -1 point, DNCG 17/12/2026) pour que le classement affiche 26 points comme dans l'article.
 - Scores Conference 17/12 et Coupe de France 18-19/12 : deja integres (voir entrees precedentes). Dimanche 20/12 : pas encore de fichier.
 
+### 20 decembre 2026 (soir) - Scores 32es du dimanche + tirage des 16es
+
+- scores-coupe-de-france-2026-12-20.md : 11 matchs integres dans data/matchs.json (FINISHED, Lyon-Nancy 4-1 t.a.b.). Recoupes eurofootnews / peuple-vert par Muse. Lens qualifie : Lens - Auxerre.
+- Tirage des 16es : 16 affiches ajoutees dans coupe-de-france.php (tableau $tirage16). Sources : Flashscore, Eurosport, Foot Mercato. Divergences gardees telles quelles : ordre domicile/exterieur pour Nimes-Montpellier et Reims-Versailles ; Clermont ou Red Star (recours en cours). Dates : week-end des 9 et 10 janvier 2027 (Flashscore 8-10), horaires inconnus. Sochaux = L2 (3 sources, donnees du site).
+- Article L3 en Coupe mis a jour (Concarneau et Versailles en 16es, 7 clubs de L3 elimines) ; articles Versailles-Nantes et OM : phrases de suite mises a jour. Teaser accueil mis a jour.
+
 *Dernière mise à jour : 20 décembre 2026*

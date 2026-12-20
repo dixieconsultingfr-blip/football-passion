@@ -21,8 +21,8 @@ $parJourTermines = $groupeParJour($termines);
 
 $calendrier = [
     ['32es de finale', 'du vendredi 18 au dimanche 20 décembre 2026', '2026-12-18'],
-    ['Tirage des 16es de finale', 'dimanche 20 décembre 2026, 19h45, sur beIN SPORTS', '2026-12-20'],
-    ['16es de finale', 'samedi 9 janvier 2027', '2027-01-09'],
+    ['Tirage des 16es de finale', 'effectué le dimanche 20 décembre 2026', '2026-12-20'],
+    ['16es de finale', 'week-end des 9 et 10 janvier 2027 (jours et horaires à confirmer)', '2027-01-09'],
     ['8es de finale', 'mercredi 3 février 2027', '2027-02-03'],
     ['Quarts de finale', 'mercredi 3 mars 2027', '2027-03-03'],
     ['Demi-finales', 'mercredi 21 avril 2027', '2027-04-21'],
@@ -31,7 +31,7 @@ $calendrier = [
 
 $faq = [
     ['Quand se jouent les 32es de finale de la Coupe de France 2026-2027 ?', "Du vendredi 18 au dimanche 20 décembre 2026. C'est le tour d'entrée des 18 clubs de Ligue 1."],
-    ['Quand a lieu le tirage des 16es de finale ?', "Le dimanche 20 décembre 2026 à 19h45, diffusé sur beIN SPORTS. Les 16es de finale sont programmés le samedi 9 janvier 2027."],
+    ['Quand a lieu le tirage des 16es de finale ?', "Le dimanche 20 décembre 2026 à 19h45, diffusé sur beIN SPORTS. Les 16es de finale se jouent le week-end des 9 et 10 janvier 2027 (jours et horaires à confirmer)."],
     ['Qui est le tenant du titre ?', "Le RC Lens, vainqueur de l'édition 2026 face à Nice (3-1) au Stade de France. C'était son premier titre dans la compétition."],
     ['Quel club a le plus de Coupes de France ?', "Le Paris Saint-Germain, avec 16 victoires. L'Olympique de Marseille suit avec 10 titres."],
     ['Quand a lieu la finale 2027 ?', "Le samedi 15 mai 2027. C'est la 110e édition de la Coupe de France."],
@@ -48,6 +48,26 @@ usort($articlesCdf, fn($a, $b) => strtotime($b['date']) <=> strtotime($a['date']
 $page_title = 'Coupe de France 2026-2027 : programme et résultats';
 $meta_desc  = "Coupe de France 2026-2027 : programme et résultats des 32es de finale (18-20 décembre), tirage des 16es, calendrier jusqu'à la finale du 15 mai 2027.";
 $og_image   = '/images/coupe-de-france-32es-de-finale-programme.webp';
+
+// Tirage des 16es de finale du 20/12/2026 (Flashscore, Eurosport, Foot Mercato). [domicile, niveau, extérieur, niveau, note]
+$tirage16 = [
+    ['ES Thaon', 'N2', 'Olympique de Marseille', 'L1', ''],
+    ['Strasbourg', 'L1', 'Le Havre', 'L1', ''],
+    ['Brest', 'L1', 'Rennes', 'L1', ''],
+    ['Chambly', 'N1', 'AS Monaco', 'L1', ''],
+    ['Nîmes', 'N1', 'Montpellier', 'L2', "ordre domicile/extérieur selon les sources"],
+    ['Saint-Pryvé Saint-Hilaire', 'N1', 'Sochaux', 'L2', ''],
+    ["Les Genêts d'Anglet", 'N2', 'Annecy', 'L2', ''],
+    ['RC Lens', 'L1', 'Auxerre', 'L1', ''],
+    ['Les Ulis', 'R1', 'Lorient', 'L1', ''],
+    ['Bayonne', 'N1', 'Nice', 'L1', ''],
+    ['Concarneau', 'L3', 'Paris Saint-Germain', 'L1', ''],
+    ['Endoume Catalans', 'R1', 'Olympique Lyonnais', 'L1', ''],
+    ['Clermont ou Red Star', 'L2', 'Le Mans', 'L1', "recours sur Clermont - Red Star (6-1) en cours d'examen"],
+    ['Reims', 'L2', 'Versailles', 'L3', "ordre domicile/extérieur selon les sources"],
+    ['Racing Besançon', 'N2', 'Saint-Étienne', 'L2', ''],
+    ['Lille', 'L1', 'Troyes', 'L1', ''],
+];
 
 // Une ligne de match : équipes, niveau, score ou heure
 function ligne_cdf(array $m, array $niveauLibelle): void {
@@ -103,7 +123,7 @@ include __DIR__ . '/templates/header.php';
     <h1 class="text-4xl font-bold text-white mb-2">Coupe de France 2026-2027</h1>
     <p class="text-gray-400 text-sm mb-3">Calendriers · Résultats · Analyses — mis à jour le <time datetime="<?= $date_maj_page ?>"><?= date_fr_long($date_maj_page) ?></time></p>
     <dl class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm max-w-3xl">
-        <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tour en cours</dt><dd class="text-white font-semibold">32es de finale, 18-20 décembre</dd></div>
+        <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tour en cours</dt><dd class="text-white font-semibold">16es de finale, 9-10 janvier</dd></div>
         <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tenant du titre</dt><dd class="text-white font-semibold">RC Lens</dd></div>
         <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Finale</dt><dd class="text-white font-semibold">samedi 15 mai 2027</dd></div>
     </dl>
@@ -137,9 +157,9 @@ include __DIR__ . '/templates/header.php';
 
         <section id="programme" style="scroll-margin-top:5rem" aria-labelledby="h-prog">
             <h2 id="h-prog" class="text-xl font-bold text-white mb-1">Prochains matchs</h2>
-            <p class="text-gray-500 text-xs mb-3">Heures de Paris. Programmation FFF actualisée le 11 décembre 2026 : elle a déjà changé plusieurs fois, vérifiez avant le coup d'envoi.</p>
+            <p class="text-gray-500 text-xs mb-3">Heures de Paris. Vérifiez avant le coup d'envoi : la programmation peut changer.</p>
             <?php if (!$parJourAVenir): ?>
-            <div class="bg-gray-800 rounded-xl border border-gray-700 p-6 text-center text-gray-500 text-sm">Aucun match programmé pour le moment. Les 16es de finale seront connus après le tirage du 20 décembre.</div>
+            <div class="bg-gray-800 rounded-xl border border-gray-700 p-6 text-center text-gray-500 text-sm">Aucun match programmé pour le moment. Les 32es de finale sont terminés ; les 16es de finale sont à suivre dans la section « Tirage des 16es de finale » ci-dessous.</div>
             <?php else: foreach ($parJourAVenir as $jour => $liste): ?>
             <h3 class="text-green-400 text-xs font-semibold uppercase tracking-wider mt-5 mb-2"><?= date_fr_jour($jour) ?> · <?= htmlspecialchars($liste[0]['tour'] ?? '') ?></h3>
             <ul class="bg-gray-900/40 border border-gray-800 rounded-xl divide-y divide-gray-800">
@@ -151,7 +171,16 @@ include __DIR__ . '/templates/header.php';
 
         <section id="tirage" style="scroll-margin-top:5rem" class="bg-gray-900/40 border border-green-800/40 rounded-xl p-5">
             <h2 class="text-xl font-bold text-white mb-2">Tirage des 16es de finale</h2>
-            <p class="text-gray-300 text-sm leading-relaxed">Le tirage au sort a lieu le <strong class="text-white">dimanche 20 décembre 2026 à 19h45</strong>, en direct sur beIN SPORTS. Les affiches seront publiées ici dès qu'elles sont connues ; les 16es de finale se jouent le samedi 9 janvier 2027.</p>
+            <p class="text-gray-300 text-sm leading-relaxed mb-3">Le tirage au sort a eu lieu le <strong class="text-white">dimanche 20 décembre 2026</strong>. Les 16es de finale se jouent le week-end des 9 et 10 janvier 2027 ; les jours et horaires de chaque match ne sont pas encore connus.</p>
+            <ul class="bg-gray-900/40 border border-gray-800 rounded-xl divide-y divide-gray-800">
+                <?php foreach ($tirage16 as [$d, $nd, $e, $ne, $note]): ?>
+                <li class="px-3 py-2.5">
+                    <p class="text-sm text-white leading-tight"><?= htmlspecialchars($d) ?><abbr title="<?= htmlspecialchars($niveauLibelle[$nd] ?? $nd) ?>" class="no-underline text-[10px] text-gray-500 ml-1 align-middle"><?= $nd ?></abbr> <span class="text-gray-500 mx-1">-</span> <?= htmlspecialchars($e) ?><abbr title="<?= htmlspecialchars($niveauLibelle[$ne] ?? $ne) ?>" class="no-underline text-[10px] text-gray-500 ml-1 align-middle"><?= $ne ?></abbr></p>
+                    <?php if ($note): ?><p class="text-[11px] text-gray-500 mt-0.5"><?= htmlspecialchars($note) ?></p><?php endif; ?>
+                </li>
+                <?php endforeach; ?>
+            </ul>
+            <p class="text-gray-500 text-xs mt-3">Source : tirage officiel relayé par Flashscore, Eurosport et Foot Mercato. Nous mettrons les affiches à jour dès la confirmation des dates, des heures et de la décision sur le recours Clermont - Red Star.</p>
         </section>
 
         <section id="faq" style="scroll-margin-top:5rem">

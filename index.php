@@ -77,11 +77,11 @@ include __DIR__ . '/templates/ticker-resultats.php';
 <section class="mb-6">
     <a href="/coupe-de-france.php" class="flex flex-col sm:flex-row sm:items-center gap-3 bg-gray-900/60 border border-green-700/70 hover:border-green-500 rounded-xl p-5 transition-colors">
         <div class="flex-1">
-            <p class="text-green-400 text-xs font-semibold uppercase tracking-wider mb-1">Ce week-end · du 18 au 20 décembre</p>
-            <p class="text-white font-bold">Coupe de France : les 32es de finale, les 18 clubs de Ligue 1 entrent en lice</p>
-            <p class="text-gray-400 text-sm mt-1">Nice - Toulouse, Milizac - PSG, Castanet - OM, Lyon - Nancy, Reipertswiller - Lens : les 32 matchs avec horaires et diffusion, puis le tirage des 16es dimanche à 19h45.</p>
+            <p class="text-green-400 text-xs font-semibold uppercase tracking-wider mb-1">Tirage des 16es effectué · matchs les 9 et 10 janvier</p>
+            <p class="text-white font-bold">Coupe de France : les 16es de finale sont connus, Concarneau (L3) reçoit le PSG</p>
+            <p class="text-gray-400 text-sm mt-1">Thaon - OM, Concarneau - PSG, Endoume - Lyon, Brest - Rennes : les 16 affiches, et tous les résultats des 32es de finale.</p>
         </div>
-        <span class="text-green-400 text-xs font-semibold shrink-0">Voir le programme →</span>
+        <span class="text-green-400 text-xs font-semibold shrink-0">Voir les affiches →</span>
     </a>
 </section>
 

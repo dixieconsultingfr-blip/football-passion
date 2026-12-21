@@ -1,5 +1,20 @@
 [
     {
+        "id": 137,
+        "slug": "mercato-hiver-2027-ligue-1-dossiers-psg-om-ol-monaco-le-havre",
+        "titre": "Mercato d'hiver 2027 en Ligue 1 : PSG, OM, OL, Monaco, Le Havre, les dossiers en cours et à suivre",
+        "categorie": "L1",
+        "etiquettes": [
+            "Mercato",
+            "Ligue 1"
+        ],
+        "date": "2026-12-21",
+        "extrait": "Le mercato d'hiver ouvre le 1er janvier 2027 : PSG et son ailier, OM libre mais prudent, OL et Monaco sous contrôle, Le Havre sans indemnité. Les dossiers en cours et à suivre.",
+        "vignette": "/images/mercato-hiver-ligue-1-2027-dossiers-brulants.webp",
+        "image_alt": "Mercato d'hiver Ligue 1, les dossiers brûlants : PSG, OM, OL, Monaco, Le Havre, du 1er janvier au 1er février 2027",
+        "titre_court": "Mercato d'hiver L1 : les dossiers à suivre"
+    },
+    {
         "id": 136,
         "slug": "ligue-3-coupe-de-france-32es-de-finale-versailles-cannes-rouen-2026-2027",
         "titre": "La Ligue 3 en Coupe de France : Versailles et Concarneau en 16es, sept autres clubs éliminés",

@@ -1204,4 +1204,10 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 - Tirage des 16es : 16 affiches ajoutees dans coupe-de-france.php (tableau $tirage16). Sources : Flashscore, Eurosport, Foot Mercato. Divergences gardees telles quelles : ordre domicile/exterieur pour Nimes-Montpellier et Reims-Versailles ; Clermont ou Red Star (recours en cours). Dates : week-end des 9 et 10 janvier 2027 (Flashscore 8-10), horaires inconnus. Sochaux = L2 (3 sources, donnees du site).
 - Article L3 en Coupe mis a jour (Concarneau et Versailles en 16es, 7 clubs de L3 elimines) ; articles Versailles-Nantes et OM : phrases de suite mises a jour. Teaser accueil mis a jour.
 
-*Dernière mise à jour : 20 décembre 2026*
+### 21 decembre 2026 - Page newsletter, article mercato, programme de la reprise
+
+- Page `newsletter.php` creee (meme endpoint `newsletter-subscribe.php`, Brevo, pas de changement d'outil). Lien « Newsletter » ajoute dans le menu (header.php), la colonne Navigation du pied de page et le sitemap. Le bloc d'inscription du pied de page (present sur TOUTES les pages, pas seulement l'accueil) est remplace par un bandeau « Recevoir la newsletter » qui renvoie vers la page.
+- Article mercato id 137 (`mercato-hiver-2027-ligue-1-dossiers-psg-om-ol-monaco-le-havre`) : sources lues (actu-football, BeFootball/OneFootball x3, footballclubdemarseille, actufoot). Non repris : « Maza » (absent de toutes les sources) ; propos de Lorenzi (aucune citation). Le Havre : retrogradation « conservatoire » (levable selon la presse) et non definitive. Vignette de Muse conforme, reutilisee. A mettre a jour pendant le mercato (1er janvier - 1er fevrier 2027).
+- Programme : seul Metz - Nancy (L2) change dans matchs.json (samedi 2/1 14h00 -> lundi 4/1 20h45, selon Muse : sport.fr, kicker.ch, engagespourmetz.fr, non relus car bloques ; une page agregateur donne 14h45). Paris FC - Le Havre (3/1 17h15) et Annecy - Saint-Etienne (4/1 20h45) etaient deja bons.
+
+*Dernière mise à jour : 21 décembre 2026*

@@ -59,6 +59,7 @@ $staticPages = [
     ['loc' => '/droits-tv-champions-league.php', 'changefreq' => 'monthly', 'priority' => '0.7'],
     ['loc' => '/droits-tv-europa-league.php',    'changefreq' => 'monthly', 'priority' => '0.7'],
     ['loc' => '/a-propos.php',                  'changefreq' => 'monthly', 'priority' => '0.3'],
+    ['loc' => '/newsletter.php',                'changefreq' => 'monthly', 'priority' => '0.5'],
     ['loc' => '/contact.php',                   'changefreq' => 'monthly', 'priority' => '0.3'],
     ['loc' => '/mentions-legales.php',          'changefreq' => 'yearly',  'priority' => '0.1'],
     ['loc' => '/politique-confidentialite.php', 'changefreq' => 'yearly',  'priority' => '0.1'],

@@ -1,5 +1,35 @@
 [
     {
+        "id": 139,
+        "slug": "le-puy-ligue-3-portrait-club-velay-2026-2027",
+        "titre": "Le Puy en Ligue 3 : portrait du Puy-en-Velay Football Club, de la Division 2 à la remontée, dans la ville de la dentelle et de la lentille",
+        "categorie": "L3",
+        "etiquettes": [
+            "Le Puy-en-Velay FC",
+            "Ligue 3"
+        ],
+        "date": "2026-12-22",
+        "extrait": "Né en 1941, cinq saisons en Division 2, trois accessions au National : le Puy-en-Velay Football Club est 11e de la Ligue 3. Portrait du club de Haute-Loire et de la ville de la dentelle et de la lentille.",
+        "vignette": "/images/le-puy-ligue-3-portrait-modele.jpg",
+        "image_alt": "Le Puy-en-Velay Football Club en Ligue 3, saison 2026-2027 : club de Haute-Loire, stade Charles-Massot à Espaly-Saint-Marcel, ville de la dentelle et de la lentille verte du Puy",
+        "titre_court": "Le Puy en Ligue 3 : portrait du club"
+    },
+    {
+        "id": 138,
+        "slug": "quevilly-ligue-3-portrait-finaliste-coupe-france-2012-2026-2027",
+        "titre": "Quevilly en Ligue 3 : portrait de l'US Quevilly Rouen Métropole, finaliste de la Coupe de France 2012, banlieue de Rouen",
+        "categorie": "L3",
+        "etiquettes": [
+            "US Quevilly Rouen Métropole",
+            "Ligue 3"
+        ],
+        "date": "2026-12-22",
+        "extrait": "Fondé en 1902, finaliste de la Coupe de France en 1927 et en 2012, passé par la Ligue 2 : l'US Quevilly Rouen Métropole est 10e de la Ligue 3. Portrait du club et de la ville du Petit-Quevilly.",
+        "vignette": "/images/quevilly-ligue-3-portrait-modele.jpg",
+        "image_alt": "US Quevilly Rouen Métropole en Ligue 3, saison 2026-2027 : club fondé en 1902, stade Robert-Diochon, Le Petit-Quevilly en Seine-Maritime, couleurs rouge et jaune",
+        "titre_court": "Quevilly en Ligue 3 : portrait du club"
+    },
+    {
         "id": 137,
         "slug": "mercato-hiver-2027-ligue-1-dossiers-psg-om-ol-monaco-le-havre",
         "titre": "Mercato d'hiver 2027 en Ligue 1 : PSG, OM, OL, Monaco, Le Havre, les dossiers en cours et à suivre",

@@ -1210,4 +1210,10 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 - Article mercato id 137 (`mercato-hiver-2027-ligue-1-dossiers-psg-om-ol-monaco-le-havre`) : sources lues (actu-football, BeFootball/OneFootball x3, footballclubdemarseille, actufoot). Non repris : « Maza » (absent de toutes les sources) ; propos de Lorenzi (aucune citation). Le Havre : retrogradation « conservatoire » (levable selon la presse) et non definitive. Vignette de Muse conforme, reutilisee. A mettre a jour pendant le mercato (1er janvier - 1er fevrier 2027).
 - Programme : seul Metz - Nancy (L2) change dans matchs.json (samedi 2/1 14h00 -> lundi 4/1 20h45, selon Muse : sport.fr, kicker.ch, engagespourmetz.fr, non relus car bloques ; une page agregateur donne 14h45). Paris FC - Le Havre (3/1 17h15) et Annecy - Saint-Etienne (4/1 20h45) etaient deja bons.
 
-*Dernière mise à jour : 21 décembre 2026*
+### 22 decembre 2026 - Deux portraits Ligue 3 : Quevilly (id 138) et Le Puy (id 139)
+
+- Articles `quevilly-ligue-3-portrait-finaliste-coupe-france-2012-2026-2027` et `le-puy-ligue-3-portrait-club-velay-2026-2027` (categorie L3). Sources : Wikipedia (clubs et villes) ; stade Charles-Massot (Espaly-Saint-Marcel, ~4 800 places) selon FotMob et Soccerway. Chiffres de la saison calcules depuis data/matchs.json (15 journees, 10e Quevilly 20 pts, 11e Le Puy 19 pts), controles par assertions.
+- Non repris : couleurs du Puy (aucune source) ; date de fondation 1903 (un site de resultats) contredit Wikipedia (1941) : Wikipedia retenue et attribuee. Wikipedia indique « Ligue 3 depuis 2025-2026 » pour Le Puy : ecarte (incoherent avec nos donnees, premiere saison de la L3 en 2026-2027).
+- Vignettes generees (vign-l3b.ps1, sans logo : aucun logo officiel disponible, jamais de logo genere). Restent a faire : Bourg-Peronnas, Paris 13 Atletico, Thionville, Villefranche Beaujolais.
+
+*Dernière mise à jour : 22 décembre 2026*

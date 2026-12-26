@@ -1224,4 +1224,6 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 
 - **26 décembre 2026, ménage et maillage** : article mercato id 137 : lien vers l'article OM Harit/Kondogbia (id 141), `date_maj` 2026-12-26 ; `.gitignore` : `_fb/` et brouillon `qui-sera-meilleur-congolais…json` ; `todolist.md` : point de situation en tête. Programme officiel FFF des 16es de finale : non trouvé, horaires psg.fr conservés.
 
+- **26 décembre 2026, règle « À lire aussi »** : ajout de l'étape 3 « Maillage interne » à la procédure obligatoire de nouvel article (`CLAUDE.md`) : 1 à 3 liens internes « À lire aussi » dans le texte + lien retour depuis 1 ou 2 articles proches.
+
 *Dernière mise à jour : 26 décembre 2026*

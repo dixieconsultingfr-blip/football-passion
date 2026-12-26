@@ -216,7 +216,8 @@ Les publications Facebook sont gérées avec **Muse** (l'assistant est nommé «
 **🚨 Procédure obligatoire pour ajouter un nouvel article** :
 1. Créer `data/articles/{slug}.json` avec la structure complète ci-dessus (`id` = dernier id existant + 1).
 2. Ajouter l'entrée correspondante (champs légers uniquement) dans `data/articles-index.json`, **avec un `titre_court`** (règle du 15 novembre 2026) : 35 à 48 caractères, sans guillemets ni point final, qui dit l'essentiel (ex. « Zidane dément tout clash avec Mbappé », « Algérie 1-0 Togo en éliminatoires CAN 2027 »). Il sert au bandeau défilant de l'accueil (`templates/ticker-resultats.php`) ; sans lui, le titre est coupé à 48 caractères. Le choisir soi-même à chaque nouvel article, sans le demander.
-3. Les deux fichiers doivent être commités ensemble — ne jamais ajouter l'un sans l'autre.
+3. **Maillage interne « À lire aussi »** (règle du 26 décembre 2026) : à chaque nouvel article, ajouter dans le texte 1 à 3 liens internes vers des articles ou pages proches (même club, même compétition, même sujet), et les citer dans une phrase « À lire aussi : … » en fin de contenu, avant les sources. En plus, ajouter en retour un lien vers le nouvel article depuis 1 ou 2 articles existants proches (sans en dupliquer le contenu). Le bloc automatique « Articles liés » du blog (`blog/index.php`) ne remplace pas ces liens éditoriaux.
+4. Les fichiers (article, index, éventuelles modifications des articles liés) doivent être commités ensemble — ne jamais ajouter l'un sans l'autre.
 
 **Sitemap** : `sitemap.php` (accessible en `/sitemap.xml` via réécriture `.htaccess`) lit `data/articles-index.json` **à la volée à chaque requête** — aucune régénération manuelle n'est nécessaire. Tant que l'étape 2 ci-dessus est respectée pour chaque nouvel article, le sitemap est automatiquement à jour. `robots.txt` référence son URL.
 

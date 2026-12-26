@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/blog/helpers.php';
-$date_maj_page = '2026-12-20'; // à mettre à jour après chaque tour : tirage, nouvelles affiches, diffusion
+$date_maj_page = '2026-12-26'; // à mettre à jour après chaque tour : tirage, nouvelles affiches, diffusion
 
 $matchsAll = json_decode(@file_get_contents(__DIR__ . '/data/matchs.json'), true) ?? [];
 $matchsCdf = array_values(array_filter($matchsAll, fn($m) => ($m['competition'] ?? '') === 'CDF'));
@@ -22,7 +22,7 @@ $parJourTermines = $groupeParJour($termines);
 $calendrier = [
     ['32es de finale', 'du vendredi 18 au dimanche 20 décembre 2026', '2026-12-18'],
     ['Tirage des 16es de finale', 'effectué le dimanche 20 décembre 2026', '2026-12-20'],
-    ['16es de finale', 'week-end des 9 et 10 janvier 2027 (jours et horaires à confirmer)', '2027-01-09'],
+    ['16es de finale', 'du vendredi 8 au dimanche 10 janvier 2027 (horaires publiés par le PSG, à confirmer par la FFF)', '2027-01-08'],
     ['8es de finale', 'mercredi 3 février 2027', '2027-02-03'],
     ['Quarts de finale', 'mercredi 3 mars 2027', '2027-03-03'],
     ['Demi-finales', 'mercredi 21 avril 2027', '2027-04-21'],
@@ -30,10 +30,10 @@ $calendrier = [
 ];
 
 $faq = [
-    ['Quel est le prochain tour de la Coupe de France ?', "Les 16es de finale, le week-end des 9 et 10 janvier 2027. Le tirage au sort a eu lieu le 20 décembre 2026 ; les 16 affiches sont sur cette page, les jours et horaires de chaque match restent à confirmer."],
+    ['Quel est le prochain tour de la Coupe de France ?', "Les 16es de finale, du vendredi 8 au dimanche 10 janvier 2027. Le tirage au sort a eu lieu le 20 décembre 2026 ; les 16 affiches et les horaires publiés par le PSG sont sur cette page (à confirmer par la FFF)."],
     ['Où voir les matchs de la Coupe de France de football 2026-2027 ?', "Sur cette page : les résultats des 32 matchs des 32es de finale, les affiches des 16es et le calendrier jusqu'à la finale du 15 mai 2027. D'après la programmation de la FFF, beIN SPORTS a diffusé les matchs des 32es de finale."],
     ['Quand se jouent les 32es de finale de la Coupe de France 2026-2027 ?', "Du vendredi 18 au dimanche 20 décembre 2026. C'est le tour d'entrée des 18 clubs de Ligue 1."],
-    ['Quand a lieu le tirage des 16es de finale ?', "Le dimanche 20 décembre 2026 à 19h45, diffusé sur beIN SPORTS. Les 16es de finale se jouent le week-end des 9 et 10 janvier 2027 (jours et horaires à confirmer)."],
+    ['Quand a lieu le tirage des 16es de finale ?', "Le dimanche 20 décembre 2026 à 19h45, diffusé sur beIN SPORTS. Les 16es de finale se jouent du vendredi 8 au dimanche 10 janvier 2027."],
     ['Qui est le tenant du titre ?', "Le RC Lens, vainqueur de l'édition 2026 face à Nice (3-1) au Stade de France. C'était son premier titre dans la compétition."],
     ['Quel club a le plus de Coupes de France ?', "Le Paris Saint-Germain, avec 16 victoires. L'Olympique de Marseille suit avec 10 titres."],
     ['Quand a lieu la finale 2027 ?', "Le samedi 15 mai 2027. C'est la 110e édition de la Coupe de France."],
@@ -48,27 +48,27 @@ $articlesCdf = array_values(array_filter($articlesAll, fn($a) =>
 usort($articlesCdf, fn($a, $b) => strtotime($b['date']) <=> strtotime($a['date']));
 
 $page_title = 'Coupe de France 2026-2027 : matchs, prochain tour, résultats';
-$meta_desc  = "Matchs de Coupe de France de football 2026-2027 : résultats des 32es de finale, tirage et affiches des 16es (prochain tour, 9-10 janvier 2027), calendrier jusqu'à la finale.";
+$meta_desc  = "Matchs de Coupe de France de football 2026-2027 : résultats des 32es de finale, tirage et affiches des 16es (prochain tour, 8 au 10 janvier 2027), calendrier jusqu'à la finale.";
 $og_image   = '/images/coupe-de-france-32es-de-finale-programme.webp';
 
-// Tirage des 16es de finale du 20/12/2026 (Flashscore, Eurosport, Foot Mercato). [domicile, niveau, extérieur, niveau, note]
+// Tirage des 16es de finale du 20/12/2026 (Flashscore, Eurosport, Foot Mercato). [domicile, niveau, extérieur, niveau, note, jour et heure]
 $tirage16 = [
-    ['ES Thaon', 'N2', 'Olympique de Marseille', 'L1', ''],
-    ['Strasbourg', 'L1', 'Le Havre', 'L1', ''],
-    ['Brest', 'L1', 'Rennes', 'L1', ''],
-    ['Chambly', 'N1', 'AS Monaco', 'L1', ''],
-    ['Nîmes', 'N1', 'Montpellier', 'L2', "ordre domicile/extérieur selon les sources"],
-    ['Saint-Pryvé Saint-Hilaire', 'N1', 'Sochaux', 'L2', ''],
-    ["Les Genêts d'Anglet", 'N2', 'Annecy', 'L2', ''],
-    ['RC Lens', 'L1', 'Auxerre', 'L1', ''],
-    ['Les Ulis', 'R1', 'Lorient', 'L1', ''],
-    ['Bayonne', 'N1', 'Nice', 'L1', ''],
-    ['Concarneau', 'L3', 'Paris Saint-Germain', 'L1', ''],
-    ['Endoume Catalans', 'R1', 'Olympique Lyonnais', 'L1', ''],
-    ['Clermont ou Red Star', 'L2', 'Le Mans', 'L1', "recours sur Clermont - Red Star (6-1) en cours d'examen"],
-    ['Reims', 'L2', 'Versailles', 'L3', "ordre domicile/extérieur selon les sources"],
-    ['Racing Besançon', 'N2', 'Saint-Étienne', 'L2', ''],
-    ['Lille', 'L1', 'Troyes', 'L1', ''],
+    ['ES Thaon', 'N2', 'Olympique de Marseille', 'L1', '', 'dimanche 10 janvier, 21h10 (France Télévisions et beIN SPORTS)'],
+    ['Strasbourg', 'L1', 'Le Havre', 'L1', '', 'samedi 9 janvier, 15h (beIN SPORTS)'],
+    ['Brest', 'L1', 'Rennes', 'L1', '', 'samedi 9 janvier, 18h (beIN SPORTS)'],
+    ['Chambly', 'N1', 'AS Monaco', 'L1', '', 'dimanche 10 janvier, 15h (beIN SPORTS)'],
+    ['Nîmes', 'N1', 'Montpellier', 'L2', '', 'samedi 9 janvier, 15h (beIN SPORTS)'],
+    ['Saint-Pryvé Saint-Hilaire', 'N1', 'Sochaux', 'L2', '', 'dimanche 10 janvier, 15h (beIN SPORTS)'],
+    ["Les Genêts d'Anglet", 'N2', 'Annecy', 'L2', '', 'samedi 9 janvier, 15h (beIN SPORTS)'],
+    ['RC Lens', 'L1', 'Auxerre', 'L1', '', 'samedi 9 janvier, 18h (beIN SPORTS)'],
+    ['Les Ulis', 'R1', 'Lorient', 'L1', '', 'dimanche 10 janvier, 15h (beIN SPORTS)'],
+    ['Bayonne', 'N1', 'Nice', 'L1', '', 'dimanche 10 janvier, 15h (beIN SPORTS)'],
+    ['Concarneau', 'L3', 'Paris Saint-Germain', 'L1', '', 'samedi 9 janvier, 21h (beIN SPORTS)'],
+    ['Endoume Catalans', 'R1', 'Olympique Lyonnais', 'L1', '', 'vendredi 8 janvier, 21h (beIN SPORTS)'],
+    ['Clermont', 'L2', 'Le Mans', 'L1', "recours de Red Star rejeté par la commission fédérale le 22 décembre 2026 : le 6-1 est homologué (source : fflose.com)", 'samedi 9 janvier, 15h (beIN SPORTS)'],
+    ['Reims', 'L2', 'Versailles', 'L3', '', 'samedi 9 janvier, 18h (beIN SPORTS)'],
+    ['Racing Besançon', 'N2', 'Saint-Étienne', 'L2', '', 'samedi 9 janvier, 18h (beIN SPORTS)'],
+    ['Lille', 'L1', 'Troyes', 'L1', '', 'samedi 9 janvier, 18h (beIN SPORTS)'],
 ];
 
 // Une ligne de match : équipes, niveau, score ou heure
@@ -123,10 +123,10 @@ include __DIR__ . '/templates/header.php';
 <header class="mb-8 border-b border-gray-800 pb-6">
     <p class="text-green-400 text-xs font-semibold uppercase tracking-widest mb-1">110e édition · entrée des clubs de Ligue 1</p>
     <h1 class="text-4xl font-bold text-white mb-2">Coupe de France 2026-2027</h1>
-    <p class="text-gray-300 text-sm max-w-3xl mb-3"><strong class="text-white">Prochain tour de la Coupe de France :</strong> les 16es de finale, le week-end des 9 et 10 janvier 2027. Tous les matchs de la Coupe de France de football 2026-2027 sont ici : résultats des 32es de finale et affiches du tirage.</p>
+    <p class="text-gray-300 text-sm max-w-3xl mb-3"><strong class="text-white">Prochain tour de la Coupe de France :</strong> les 16es de finale, du vendredi 8 au dimanche 10 janvier 2027. Tous les matchs de la Coupe de France de football 2026-2027 sont ici : résultats des 32es de finale et affiches du tirage.</p>
     <p class="text-gray-400 text-sm mb-3">Calendriers · Résultats · Analyses — mis à jour le <time datetime="<?= $date_maj_page ?>"><?= date_fr_long($date_maj_page) ?></time></p>
     <dl class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm max-w-3xl">
-        <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tour en cours</dt><dd class="text-white font-semibold">16es de finale, 9-10 janvier</dd></div>
+        <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tour en cours</dt><dd class="text-white font-semibold">16es de finale, 8-10 janvier</dd></div>
         <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Tenant du titre</dt><dd class="text-white font-semibold">RC Lens</dd></div>
         <div class="bg-gray-900/60 border border-gray-800 rounded-lg px-4 py-2"><dt class="text-gray-500 text-xs uppercase tracking-wider">Finale</dt><dd class="text-white font-semibold">samedi 15 mai 2027</dd></div>
     </dl>
@@ -174,16 +174,17 @@ include __DIR__ . '/templates/header.php';
 
         <section id="tirage" style="scroll-margin-top:5rem" class="bg-gray-900/40 border border-green-800/40 rounded-xl p-5">
             <h2 class="text-xl font-bold text-white mb-2">Tirage des 16es de finale</h2>
-            <p class="text-gray-300 text-sm leading-relaxed mb-3">Le tirage au sort a eu lieu le <strong class="text-white">dimanche 20 décembre 2026</strong>. Les 16es de finale se jouent le week-end des 9 et 10 janvier 2027 ; les jours et horaires de chaque match ne sont pas encore connus.</p>
+            <p class="text-gray-300 text-sm leading-relaxed mb-3">Le tirage au sort a eu lieu le <strong class="text-white">dimanche 20 décembre 2026</strong>. Les 16es de finale se jouent du <strong class="text-white">vendredi 8 au dimanche 10 janvier 2027</strong>. Les jours et horaires ci-dessous sont ceux publiés par le site du Paris Saint-Germain ; ils restent à confirmer par la FFF.</p>
             <ul class="bg-gray-900/40 border border-gray-800 rounded-xl divide-y divide-gray-800">
-                <?php foreach ($tirage16 as [$d, $nd, $e, $ne, $note]): ?>
+                <?php foreach ($tirage16 as [$d, $nd, $e, $ne, $note, $quand]): ?>
                 <li class="px-3 py-2.5">
                     <p class="text-sm text-white leading-tight"><?= htmlspecialchars($d) ?><abbr title="<?= htmlspecialchars($niveauLibelle[$nd] ?? $nd) ?>" class="no-underline text-[10px] text-gray-500 ml-1 align-middle"><?= $nd ?></abbr> <span class="text-gray-500 mx-1">-</span> <?= htmlspecialchars($e) ?><abbr title="<?= htmlspecialchars($niveauLibelle[$ne] ?? $ne) ?>" class="no-underline text-[10px] text-gray-500 ml-1 align-middle"><?= $ne ?></abbr></p>
+                    <?php if ($quand): ?><p class="text-[11px] text-green-400 mt-0.5"><?= htmlspecialchars($quand) ?></p><?php endif; ?>
                     <?php if ($note): ?><p class="text-[11px] text-gray-500 mt-0.5"><?= htmlspecialchars($note) ?></p><?php endif; ?>
                 </li>
                 <?php endforeach; ?>
             </ul>
-            <p class="text-gray-500 text-xs mt-3">Source : tirage officiel relayé par Flashscore, Eurosport et Foot Mercato. Nous mettrons les affiches à jour dès la confirmation des dates, des heures et de la décision sur le recours Clermont - Red Star.</p>
+            <p class="text-gray-500 text-xs mt-3">Sources : tirage officiel relayé par Flashscore, Eurosport et Foot Mercato ; horaires publiés par psg.fr ; décision sur le recours Clermont - Red Star rapportée par fflose.com (23 décembre 2026). Nous mettrons la page à jour dès la confirmation de la FFF.</p>
         </section>
 
         <section id="faq" style="scroll-margin-top:5rem">
@@ -215,7 +216,7 @@ include __DIR__ . '/templates/header.php';
 
         <section class="bg-gray-900/40 border border-gray-800 rounded-xl p-5">
             <h2 class="text-lg font-bold text-white mb-2">Où regarder ?</h2>
-            <p class="text-gray-400 text-sm leading-relaxed">D'après la programmation de la FFF, beIN SPORTS diffuse les 32 matchs des 32es de finale. Voir aussi notre <a href="/droits-tv-football.php" class="text-green-400 underline hover:text-green-300">guide des droits TV du football</a>.</p>
+            <p class="text-gray-400 text-sm leading-relaxed">D'après la programmation de la FFF, beIN SPORTS a diffusé les 32 matchs des 32es de finale. Pour les 16es, le programme publié par le PSG indique beIN SPORTS pour les 16 matchs, avec ES Thaon - OM aussi sur France Télévisions (à confirmer). Voir aussi notre <a href="/droits-tv-football.php" class="text-green-400 underline hover:text-green-300">guide des droits TV du football</a>.</p>
         </section>
 
         <section class="bg-gray-900/40 border border-gray-800 rounded-xl p-5">

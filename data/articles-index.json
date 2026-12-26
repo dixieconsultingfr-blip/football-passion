@@ -1,5 +1,35 @@
 [
     {
+        "id": 141,
+        "slug": "om-harit-kondogbia-pas-de-prolongation-mercato-hiver-2027",
+        "titre": "Mercato OM : Harit et Kondogbia vers la sortie ? Pas de prolongation, selon L'Équipe",
+        "categorie": "L1",
+        "etiquettes": [
+            "OM",
+            "Mercato"
+        ],
+        "date": "2026-12-26",
+        "extrait": "Selon L'Équipe, l'OM ne prolongerait ni Amine Harit ni Geoffrey Kondogbia, sous contrat jusqu'au 30 juin 2027, et ne les vendrait pas cet hiver. Priorité : Jeffrey de Lange.",
+        "vignette": "/images/mercato-om-harit-kondogbia-fin-contrat-2027.webp",
+        "image_alt": "Mercato OM le 22 décembre 2026 : Harit et Kondogbia vers la sortie, pas de prolongation selon L'Équipe, priorité à la prolongation de Jeffrey de Lange",
+        "titre_court": "OM : Harit et Kondogbia vers la sortie ?"
+    },
+    {
+        "id": 140,
+        "slug": "endoume-bourg-peronnas-1-0-coupe-de-france-32es-de-finale-2026-2027",
+        "titre": "Coupe de France : Endoume (R1) fait tomber Bourg-Péronnas (Ligue 3) et s'offre l'OL en 16es",
+        "categorie": "Coupe de France",
+        "etiquettes": [
+            "Endoume",
+            "Coupe de France"
+        ],
+        "date": "2026-12-26",
+        "extrait": "Endoume (Régional 1) bat Bourg-Péronnas (Ligue 3) 1-0 grâce à Alexandre Mangoni à la 90e minute, en 32es de finale de la Coupe de France. Le rendez-vous : l'OL en 16es.",
+        "vignette": "/images/endoume-bourg-peronnas-coupe-de-france-2026-2027.webp",
+        "image_alt": "Endoume 1-0 Bourg-Péronnas en 32es de finale de la Coupe de France le 20 décembre 2026 : le club de Régional 1 élimine une Ligue 3",
+        "titre_court": "Endoume (R1) bat Bourg-Péronnas (L3)"
+    },
+    {
         "id": 139,
         "slug": "le-puy-ligue-3-portrait-club-velay-2026-2027",
         "titre": "Le Puy en Ligue 3 : portrait du Puy-en-Velay Football Club, de la Division 2 à la remontée, dans la ville de la dentelle et de la lentille",

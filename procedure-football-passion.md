@@ -712,7 +712,7 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **7 décembre 2026, article Ligue 1 journée 13 (id 127)** : `ligue-1-journee-13-psg-leader-om-nice-rennes-brest-2026-2027`, catégorie L1 ; 9 scores (4-6/12) et classement depuis `data/matchs.json` (PSG 32 pts, OM et Paris FC 24, Lyon et Monaco 23, Le Havre 1re victoire) ; vignette `l1 j13.png` (1,86 Mo) optimisée en WebP 1200x675 de 118 Ko, alt renseigné. Pas de buteurs ni de reel Facebook fournis.
 
-*Dernière mise à jour : 7 décembre 2026*
+*Dernière mise à jour : 26 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 
@@ -1216,4 +1216,6 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 - Non repris : couleurs du Puy (aucune source) ; date de fondation 1903 (un site de resultats) contredit Wikipedia (1941) : Wikipedia retenue et attribuee. Wikipedia indique « Ligue 3 depuis 2025-2026 » pour Le Puy : ecarte (incoherent avec nos donnees, premiere saison de la L3 en 2026-2027).
 - Vignettes generees (vign-l3b.ps1, sans logo : aucun logo officiel disponible, jamais de logo genere). Restent a faire : Bourg-Peronnas, Paris 13 Atletico, Thionville, Villefranche Beaujolais.
 
-*Dernière mise à jour : 22 décembre 2026*
+- **26 décembre 2026, 3 demandes Muse (Drive 05)** : (1) `data/matchs.json` : Reims - Laval (L2 J16, id 9000734) passé du 2/1 19h00 au lundi 4/1/2027 20h45, chaîne beIN SPORTS 3 (LFP, 16/12/2026) ; Metz - Nancy déjà correct. (2) Article id 140 `endoume-bourg-peronnas-1-0-coupe-de-france-32es-de-finale-2026-2027` (cat. Coupe de France) : Endoume (R1) 1-0 Bourg-Péronnas (L3), Mangoni 90e, 16es contre l'OL (9-10/1/2027) ; passe de Bosca = déduite de la fiche OneFootball (non étiquetée), formulée avec réserve ; sources FCM, QuatreTroisTrois, OneFootball, Sky Sports ; vignette de Muse (webp 1200x675). (3) Article id 141 `om-harit-kondogbia-pas-de-prolongation-mercato-hiver-2027` (cat. L1) présenté comme informations de presse (L'Équipe) ; buts/passes d'Harit du post Facebook NON repris (absents des sources) ; salaire d'Harit attribué à Foot Marseille, celui de Kondogbia à L'Équipe (enquête d'avril) ; vignette de Muse. Validation et anti-doublons OK.
+
+*Dernière mise à jour : 26 décembre 2026*

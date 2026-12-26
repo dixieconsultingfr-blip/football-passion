@@ -1222,4 +1222,6 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 
 - **26 décembre 2026, quatre portraits Ligue 3 (ids 142 à 145)** : Bourg-Péronnas, Paris 13 Atlético, Thionville, Villefranche Beaujolais (catégorie L3, slugs `*-ligue-3-portrait-club-*-2026-2027`). Sources : Wikipédia (clubs, stades, villes), attribuées dans le texte ; classement après J15 recalculé depuis `data/matchs.json`. Non repris : couleurs de Villefranche (aucune source fiable, mention explicite dans l'article). Vignettes 1200x675 sans logo (`vign-l3c.ps1`). Bloc « articles liés » du blog actif sur ces pages. Reste à faire : mise à jour des 18 portraits avec la J16 après la reprise (16 janvier 2027).
 
+- **26 décembre 2026, ménage et maillage** : article mercato id 137 : lien vers l'article OM Harit/Kondogbia (id 141), `date_maj` 2026-12-26 ; `.gitignore` : `_fb/` et brouillon `qui-sera-meilleur-congolais…json` ; `todolist.md` : point de situation en tête. Programme officiel FFF des 16es de finale : non trouvé, horaires psg.fr conservés.
+
 *Dernière mise à jour : 26 décembre 2026*

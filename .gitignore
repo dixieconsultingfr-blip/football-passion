@@ -34,3 +34,7 @@ build/
 # Dépendances (si besoin composer)
 vendor/
 composer.lock
+
+# Brouillons et dossiers de travail locaux
+_fb/
+data/articles/qui-sera-meilleur-congolais-ligue-1-2026-2027.json

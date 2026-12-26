@@ -147,6 +147,37 @@ if ($slug !== '') {
     </aside>
     <?php endif; ?>
 
+    <?php
+    // Maillage interne : articles liés (portraits de Ligue 3 entre eux, sinon même étiquette puis même catégorie)
+    $slugCourant = $article['slug'] ?? '';
+    $estPortraitL3 = str_contains($slugCourant, 'portrait') && ($article['categorie'] ?? '') === 'L3';
+    $prioritaires = [];
+    $secondaires = [];
+    foreach (load_articles_index(BASE_PATH) as $autre) {
+        if (($autre['slug'] ?? '') === $slugCourant || empty($autre['slug']) || empty($autre['titre'])) continue;
+        $memeCat = ($autre['categorie'] ?? '') === ($article['categorie'] ?? '');
+        if ($estPortraitL3) {
+            if ($memeCat && str_contains($autre['slug'], 'portrait')) $prioritaires[] = $autre;
+            continue;
+        }
+        $tagCommun = count(array_intersect($autre['etiquettes'] ?? [], $article['etiquettes'] ?? [])) > 0;
+        if ($tagCommun) $prioritaires[] = $autre;
+        elseif ($memeCat) $secondaires[] = $autre;
+    }
+    $articlesLies = array_slice(array_merge($prioritaires, $secondaires), 0, $estPortraitL3 ? 6 : 3);
+    ?>
+    <?php if ($articlesLies): ?>
+    <aside class="mt-10 bg-gray-800 border border-green-800/40 rounded-xl p-5" aria-label="Articles liés">
+        <p class="text-green-400 text-xs font-semibold uppercase tracking-wider mb-3"><?= $estPortraitL3 ? 'Autres portraits de clubs de Ligue 3' : 'À lire aussi' ?></p>
+        <ul class="space-y-2 text-sm">
+            <?php foreach ($articlesLies as $lie): ?>
+            <li><a href="/blog/<?= rawurlencode($lie['slug']) ?>" class="text-green-400 underline hover:text-green-300"><?= htmlspecialchars($lie['titre_court'] ?? $lie['titre']) ?></a></li>
+            <?php endforeach; ?>
+        </ul>
+        <?php if ($estPortraitL3): ?><p class="text-gray-400 text-xs mt-3">Retrouvez aussi le classement et les résultats sur la <a href="/ligue-3.php" class="text-green-400 underline hover:text-green-300">page Ligue 3</a>.</p><?php endif; ?>
+    </aside>
+    <?php endif; ?>
+
     <footer class="mt-12 pt-6 border-t border-gray-700">
         <?php if (!empty($article['etiquettes'])): ?>
         <div class="flex flex-wrap gap-2 mb-6">

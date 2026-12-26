@@ -1,5 +1,65 @@
 [
     {
+        "id": 145,
+        "slug": "villefranche-beaujolais-ligue-3-portrait-club-caladois-2026-2027",
+        "titre": "Villefranche Beaujolais en Ligue 3 : portrait du FC Villefranche, de la Division 2 à la Coupe de France contre le PSG, dans la capitale du Beaujolais",
+        "categorie": "L3",
+        "etiquettes": [
+            "FC Villefranche Beaujolais",
+            "Ligue 3"
+        ],
+        "date": "2026-12-26",
+        "extrait": "Fondé en 1927, passé par la Division 2 en 1983, adversaire du PSG en huitième de finale de la Coupe de France 2019 : le FC Villefranche Beaujolais est 16e de la Ligue 3. Portrait du club et de la capitale du Beaujolais.",
+        "vignette": "/images/villefranche-beaujolais-ligue-3-portrait-modele.jpg",
+        "image_alt": "FC Villefranche Beaujolais en Ligue 3, saison 2026-2027 : club du Rhône fondé en 1927, stade Armand-Chouffet, capitale du Beaujolais",
+        "titre_court": "Villefranche Beaujolais : portrait du club"
+    },
+    {
+        "id": 144,
+        "slug": "thionville-ligue-3-portrait-club-lusitanos-moselle-2026-2027",
+        "titre": "Thionville en Ligue 3 : portrait de l'US Thionville Lusitanos, de la Division 2 à la fusion de 2021, dans la ville de la tour aux Puces",
+        "categorie": "L3",
+        "etiquettes": [
+            "US Thionville Lusitanos",
+            "Ligue 3"
+        ],
+        "date": "2026-12-26",
+        "extrait": "Fondé en 1905, passé par la Division 2, relancé par la fusion de 2021 : l'US Thionville Lusitanos est 12e de la Ligue 3. Portrait du club de Moselle et de la ville de Thionville.",
+        "vignette": "/images/thionville-ligue-3-portrait-modele.jpg",
+        "image_alt": "US Thionville Lusitanos en Ligue 3, saison 2026-2027 : club de Moselle fondé en 1905, stade de Guentrange, couleurs jaune et bleu puis gris",
+        "titre_court": "Thionville en Ligue 3 : portrait du club"
+    },
+    {
+        "id": 143,
+        "slug": "paris-13-atletico-ligue-3-portrait-club-gobelins-2026-2027",
+        "titre": "Paris 13 Atlético en Ligue 3 : portrait du club du quartier des Gobelins, né dans un lycée en 1968, installé au stade Charléty",
+        "categorie": "L3",
+        "etiquettes": [
+            "Paris 13 Atlético",
+            "Ligue 3"
+        ],
+        "date": "2026-12-26",
+        "extrait": "Fondé en 1968 par des lycéens du quartier des Gobelins, champion de National 2 en 2022 et 2024, installé au stade Charléty : le Paris 13 Atlético est 14e de la Ligue 3. Portrait du club et de son arrondissement.",
+        "vignette": "/images/paris-13-atletico-ligue-3-portrait-modele.jpg",
+        "image_alt": "Paris 13 Atlético en Ligue 3, saison 2026-2027 : club du 13e arrondissement de Paris fondé en 1968, stade Charléty, couleurs vert et noir",
+        "titre_court": "Paris 13 Atlético en Ligue 3 : portrait du club"
+    },
+    {
+        "id": 142,
+        "slug": "bourg-peronnas-ligue-3-portrait-club-bresse-2026-2027",
+        "titre": "Bourg-Péronnas en Ligue 3 : portrait du Football Bourg-en-Bresse Péronnas 01, de la Ligue 2 aux exploits en Coupe de France, dans la ville du monastère de Brou",
+        "categorie": "L3",
+        "etiquettes": [
+            "Bourg-Péronnas",
+            "Ligue 3"
+        ],
+        "date": "2026-12-26",
+        "extrait": "Fondé en 1942, trois saisons en Ligue 2, quart de finaliste de la Coupe de France en 1998 : le FBBP01 est 18e de la Ligue 3. Portrait du club de l'Ain et de la ville de Bourg-en-Bresse.",
+        "vignette": "/images/bourg-peronnas-ligue-3-portrait-modele.jpg",
+        "image_alt": "Bourg-Péronnas (FBBP01) en Ligue 3, saison 2026-2027 : club de l'Ain fondé en 1942, stade Marcel-Verchère à Bourg-en-Bresse, couleurs bleu et blanc",
+        "titre_court": "Bourg-Péronnas en Ligue 3 : portrait du club"
+    },
+    {
         "id": 141,
         "slug": "om-harit-kondogbia-pas-de-prolongation-mercato-hiver-2027",
         "titre": "Mercato OM : Harit et Kondogbia vers la sortie ? Pas de prolongation, selon L'Équipe",

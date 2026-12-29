@@ -130,6 +130,8 @@ include __DIR__ . '/templates/ticker-resultats.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/templates/newsletter-encart.php'; ?>
+
 <!-- Derniers articles -->
 <?php
 // Du plus récent au plus ancien : date de mise à jour si elle existe, sinon date de création ; à égalité, l'article le plus récent (id le plus élevé) d'abord.

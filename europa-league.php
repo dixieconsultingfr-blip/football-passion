@@ -14,7 +14,8 @@ $derniersResultats = $derniereDate !== null
 
 // ── Prochains matchs, groupés par date ──
 $enDirect = array_values(array_filter($matchsEL, fn($m) => ($m['status'] ?? '') === 'LIVE'));
-$aVenir = array_values(array_filter($matchsEL, fn($m) => !in_array($m['status'] ?? 'SCHEDULED', ['FINISHED', 'LIVE'], true)));
+$aujourdhui = (new DateTime('now', new DateTimeZone('Europe/Paris')))->format('Y-m-d');
+$aVenir = array_values(array_filter($matchsEL, fn($m) => !in_array($m['status'] ?? 'SCHEDULED', ['FINISHED', 'LIVE'], true) && ($m['date'] ?? '9999') >= $aujourdhui));
 usort($aVenir, fn($a, $b) => strcmp($a['date'] . ($a['heure'] ?? ''), $b['date'] . ($b['heure'] ?? '')));
 $aVenir = array_slice($aVenir, 0, 20);
 $parDate = [];

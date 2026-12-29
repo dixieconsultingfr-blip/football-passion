@@ -160,11 +160,11 @@ include __DIR__ . '/templates/header.php';
         <h2 class="text-2xl font-bold text-white mb-4">Les 5 formules Ligue 1+ et leurs prix</h2>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-            <div class="bg-gray-800 border border-red-800 rounded-xl p-5">
-                <p class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-2">Offre Black Friday · jusqu'au 13 décembre 2026</p>
+            <div class="bg-gray-800 border border-gray-700 rounded-xl p-5">
+                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Engagement 12 mois</p>
                 <h3 class="text-white font-bold text-lg mb-1">Pass Ligue 1</h3>
-                <p class="text-3xl font-bold text-green-400 mb-1">9,99 €<span class="text-sm text-gray-400 font-normal"> /mois*</span></p>
-                <p class="text-gray-500 text-xs mb-4">*pendant 2 mois, puis 19,99 €/mois pour deux connexions — engagement 12 mois. Offre valable en France jusqu'au 13 décembre 2026 ; le tarif habituel est de 19,99 €/mois.</p>
+                <p class="text-3xl font-bold text-green-400 mb-1">19,99 €<span class="text-sm text-gray-400 font-normal"> /mois</span></p>
+                <p class="text-gray-500 text-xs mb-4">Pour deux connexions, engagement 12 mois.</p>
                 <ul class="text-gray-400 text-sm space-y-1.5">
                     <li>✓ 2 écrans simultanés</li>
                     <li>✓ TV, mobile, tablette, PC</li>

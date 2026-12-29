@@ -712,7 +712,7 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **7 décembre 2026, article Ligue 1 journée 13 (id 127)** : `ligue-1-journee-13-psg-leader-om-nice-rennes-brest-2026-2027`, catégorie L1 ; 9 scores (4-6/12) et classement depuis `data/matchs.json` (PSG 32 pts, OM et Paris FC 24, Lyon et Monaco 23, Le Havre 1re victoire) ; vignette `l1 j13.png` (1,86 Mo) optimisée en WebP 1200x675 de 118 Ko, alt renseigné. Pas de buteurs ni de reel Facebook fournis.
 
-*Dernière mise à jour : 26 décembre 2026*
+*Dernière mise à jour : 29 décembre 2026*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 
@@ -1226,4 +1226,6 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 
 - **26 décembre 2026, règle « À lire aussi »** : ajout de l'étape 3 « Maillage interne » à la procédure obligatoire de nouvel article (`CLAUDE.md`) : 1 à 3 liens internes « À lire aussi » dans le texte + lien retour depuis 1 ou 2 articles proches.
 
-*Dernière mise à jour : 26 décembre 2026*
+- **29 décembre 2026, feu vert lots A et B (Muse)** : A1 `data/matchs.json` Reipertswiller-Lens corrigé (Lens 2-0, score inversé, id 9000768) ; A2 `calendrier.php`, `europa-league.php`, `conference-league.php` : les matchs « à venir » dont la date est passée sans score (36 tours préliminaires d'août) ne s'affichent plus, la reprise des 2-4 janvier remonte ; A3 pied de page : Instagram @football.passion.fr ; A4 bloc Black Friday retiré de `droits-tv-ligue-1.php` et `droits-tv-football.php` (Pass Ligue 1 à 19,99 €/mois, 2 écrans, engagement 12 mois) ; A5 16 matchs des 16es de finale ajoutés à `data/matchs.json` (ids 9000769 à 9000784, horaires psg.fr, Clermont-Le Mans samedi 9 janvier 15h). B6 `templates/partage-article.php` (Facebook, X, WhatsApp, copier le lien) en fin d'article ; B7/B8 `templates/newsletter-encart.php` (accroche « Résultats et mercato, avec fair-play » + boutons Suivre Facebook et Instagram) sur l'accueil et en fin d'article.
+
+*Dernière mise à jour : 29 décembre 2026*

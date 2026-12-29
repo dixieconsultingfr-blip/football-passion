@@ -28,7 +28,9 @@ $matchsFiltres = $filtre
 
 $enDirect = array_values(array_filter($matchsFiltres, fn($m) => ($m['status'] ?? '') === 'LIVE'));
 
-$aVenir = array_values(array_filter($matchsFiltres, fn($m) => !in_array($m['status'] ?? 'SCHEDULED', ['FINISHED', 'LIVE'], true)));
+// Matchs a venir : on ecarte ceux dont la date est passee sans score confirme (ils ne doivent plus bloquer l'affichage des prochains matchs)
+$aujourdhui = (new DateTime('now', new DateTimeZone('Europe/Paris')))->format('Y-m-d');
+$aVenir = array_values(array_filter($matchsFiltres, fn($m) => !in_array($m['status'] ?? 'SCHEDULED', ['FINISHED', 'LIVE'], true) && ($m['date'] ?? '9999') >= $aujourdhui));
 usort($aVenir, fn($a, $b) => strcmp($a['date'] . ($a['heure'] ?? ''), $b['date'] . ($b['heure'] ?? '')));
 
 $termines = array_values(array_filter($matchsFiltres, fn($m) => ($m['status'] ?? '') === 'FINISHED'));

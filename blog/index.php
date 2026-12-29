@@ -178,6 +178,8 @@ if ($slug !== '') {
     </aside>
     <?php endif; ?>
 
+    <?php $partageUrl = $articleUrlAbs; $partageTitre = $article['titre']; include BASE_PATH . '/templates/partage-article.php'; include BASE_PATH . '/templates/newsletter-encart.php'; ?>
+
     <footer class="mt-12 pt-6 border-t border-gray-700">
         <?php if (!empty($article['etiquettes'])): ?>
         <div class="flex flex-wrap gap-2 mb-6">

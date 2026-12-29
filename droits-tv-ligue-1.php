@@ -34,7 +34,7 @@ include __DIR__ . '/templates/header.php';
       "name": "Quel est le prix de l'abonnement Ligue 1+ ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cinq formules : Pass Mobile à 19,99 €/mois (1 écran, sans engagement), Pass -26 ans à 11,99 €/mois (1 écran, sans engagement), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, engagement 12 mois ; offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026 ; une offre de lancement à 14,99 € avait été proposée en début de saison), Pass Direct 1 An à 199 € pour la saison complète (2 écrans, engagement 12 mois)."
+        "text": "Cinq formules : Pass Mobile à 19,99 €/mois (1 écran, sans engagement), Pass -26 ans à 11,99 €/mois (1 écran, sans engagement), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, engagement 12 mois ; une offre de lancement à 14,99 € avait été proposée en début de saison), Pass Direct 1 An à 199 € pour la saison complète (2 écrans, engagement 12 mois)."
       }
     },
     {
@@ -270,7 +270,7 @@ include __DIR__ . '/templates/header.php';
                     Quel est le prix de l'abonnement Ligue 1+ ?
                     <span class="text-green-400 shrink-0 group-open:rotate-45 transition-transform">＋</span>
                 </summary>
-                <p class="text-gray-400 text-sm leading-relaxed mt-3">Cinq formules : Pass Mobile à 19,99 €/mois (1 écran), Pass -26 ans à 11,99 €/mois (1 écran), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, 12 mois ; offre Black Friday à 9,99 € par mois les 2 premiers mois, valable en France jusqu'au 13 décembre 2026), Pass Direct 1 An à 199 € (2 écrans, 12 mois).</p>
+                <p class="text-gray-400 text-sm leading-relaxed mt-3">Cinq formules : Pass Mobile à 19,99 €/mois (1 écran), Pass -26 ans à 11,99 €/mois (1 écran), Pass Mensuel à 24,99 €/mois (2 écrans, sans engagement), Pass Ligue 1 à 19,99 €/mois (2 écrans, 12 mois ), Pass Direct 1 An à 199 € (2 écrans, 12 mois).</p>
             </details>
             <details class="group bg-gray-800 border border-gray-700 rounded-xl p-5 open:border-green-700">
                 <summary class="text-white font-semibold cursor-pointer list-none flex justify-between items-center gap-4">

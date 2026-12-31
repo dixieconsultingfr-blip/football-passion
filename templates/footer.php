@@ -17,6 +17,8 @@
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="/" class="hover:text-green-400 transition-colors">Accueil</a></li>
                         <li><a href="/calendrier.php" class="hover:text-green-400 transition-colors">Calendrier</a></li>
+                        <li><a href="/resultats-du-week-end.php" class="hover:text-green-400 transition-colors">Résultats du week-end</a></li>
+                        <li><a href="/blog/mercato-hiver-2027-ligue-1-dossiers-psg-om-ol-monaco-le-havre" class="hover:text-green-400 transition-colors">Mercato hiver 2027</a></li>
                         <li><a href="/archives.php" class="hover:text-green-400 transition-colors">Archives</a></li>
                         <li><a href="/blog/" class="hover:text-green-400 transition-colors">Blog</a></li>
                         <li><a href="/newsletter.php" class="hover:text-green-400 transition-colors">Newsletter</a></li>

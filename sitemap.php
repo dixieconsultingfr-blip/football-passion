@@ -9,6 +9,7 @@ $staticPages = [
     ['loc' => '/',                              'changefreq' => 'daily',   'priority' => '1.0'],
     ['loc' => '/blog/',                         'changefreq' => 'daily',   'priority' => '0.9'],
     ['loc' => '/calendrier.php',                'changefreq' => 'hourly',  'priority' => '0.9'],
+    ['loc' => '/resultats-du-week-end.php',     'changefreq' => 'daily',   'priority' => '0.8'],
     ['loc' => '/archives.php',                  'changefreq' => 'monthly', 'priority' => '0.4'],
     ['loc' => '/ligue-1.php',                   'changefreq' => 'daily',   'priority' => '0.8'],
     ['loc' => '/ligue-2.php',                   'changefreq' => 'daily',   'priority' => '0.8'],

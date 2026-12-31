@@ -130,6 +130,7 @@ include __DIR__ . '/templates/ticker-resultats.php';
     </div>
 </section>
 
+<?php include __DIR__ . '/templates/reels-recents.php'; ?>
 <?php include __DIR__ . '/templates/newsletter-encart.php'; ?>
 
 <!-- Derniers articles -->

@@ -2,6 +2,8 @@
 http_response_code(404);
 $page_title = 'Page introuvable — Football Passion';
 $meta_desc  = 'Cette page n\'existe pas ou plus. Retrouvez les derniers articles et le calendrier football sur Football Passion.';
+require_once __DIR__ . '/blog/helpers.php';
+$derniers = array_slice(load_articles_index(__DIR__), 0, 3);
 include __DIR__ . '/templates/header.php';
 ?>
 
@@ -35,6 +37,16 @@ include __DIR__ . '/templates/header.php';
             <a href="/a-propos.php" class="text-gray-400 hover:text-green-400 transition-colors">👤 À propos</a>
             <a href="/contact.php" class="text-gray-400 hover:text-green-400 transition-colors">✉️ Contact</a>
         </div>
+    </div>
+
+    <div class="bg-gray-800 rounded-xl border border-gray-700 p-6 text-left mt-6">
+        <h2 class="text-sm font-bold text-green-400 uppercase tracking-wider mb-4">Derniers articles</h2>
+        <ul class="space-y-2 text-sm">
+            <?php foreach ($derniers as $a): ?>
+            <li><a href="/blog/<?= htmlspecialchars($a['slug']) ?>" class="text-gray-300 hover:text-green-400 transition-colors"><?= htmlspecialchars($a['titre_court'] ?? $a['titre']) ?></a></li>
+            <?php endforeach; ?>
+        </ul>
+        <p class="text-xs text-gray-500 mt-4"><a href="/resultats-du-week-end.php" class="text-green-400 underline">Résultats du week-end</a> · <a href="/ligue-1.php" class="text-green-400 underline">Ligue 1</a> · <a href="/ligue-2.php" class="text-green-400 underline">Ligue 2</a> · <a href="/coupe-de-france.php" class="text-green-400 underline">Coupe de France</a></p>
     </div>
 
 </div>

@@ -1,5 +1,20 @@
 [
     {
+        "id": 146,
+        "slug": "coupe-de-france-16es-de-finale-programme-petits-exploit-2027",
+        "titre": "Coupe de France, les 16es arrivent : les petits rêvent d'exploit",
+        "categorie": "Coupe de France",
+        "etiquettes": [
+            "Coupe de France",
+            "16es de finale"
+        ],
+        "date": "2027-01-01",
+        "extrait": "Les 16es de la Coupe de France se jouent du 8 au 10 janvier 2027 : Endoume-Lyon, Concarneau-PSG au Roudourou, Thaon-OM sur France 3. Programme officiel FFF.",
+        "vignette": "/images/coupe-de-france-16es-petits-reversent-exploit-2027.webp",
+        "image_alt": "Coupe de France, 16es de finale du 8 au 10 janvier 2027 : Endoume-Lyon, Concarneau-PSG, Thaon-Marseille, les petits rêvent d'exploit",
+        "titre_court": "Coupe de France : les petits rêvent d'exploit"
+    },
+    {
         "id": 145,
         "slug": "villefranche-beaujolais-ligue-3-portrait-club-caladois-2026-2027",
         "titre": "Villefranche Beaujolais en Ligue 3 : portrait du FC Villefranche, de la Division 2 à la Coupe de France contre le PSG, dans la capitale du Beaujolais",

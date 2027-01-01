@@ -712,7 +712,7 @@ Premier point chiffré GSC (3 derniers mois) partagé par l'utilisateur via capt
 
 - **7 décembre 2026, article Ligue 1 journée 13 (id 127)** : `ligue-1-journee-13-psg-leader-om-nice-rennes-brest-2026-2027`, catégorie L1 ; 9 scores (4-6/12) et classement depuis `data/matchs.json` (PSG 32 pts, OM et Paris FC 24, Lyon et Monaco 23, Le Havre 1re victoire) ; vignette `l1 j13.png` (1,86 Mo) optimisée en WebP 1200x675 de 118 Ko, alt renseigné. Pas de buteurs ni de reel Facebook fournis.
 
-*Dernière mise à jour : 29 décembre 2026*
+*Dernière mise à jour : 1er janvier 2027*
 
 ### 3.73 Bug n8n : régression intermittente des statuts de matchs — 15 octobre 2026
 
@@ -1232,4 +1232,6 @@ Fichiers scores-coupe-de-france-2026-12-18.md (9 matchs) et -19.md (12 matchs) :
 
 - **31 décembre 2026, priorités du point du 28/12 (« fait tout »)** : nouvelle page `resultats-du-week-end.php` (fenêtre vendredi-lundi calculée en Europe/Paris, scores FINISHED de `data/matchs.json`, sitemap) ; bloc « Vu sur Facebook et Instagram » (`templates/reels-recents.php`, alimenté par `data/reels.json`, vide pour l'instant, rien n'est affiché sans entrée) ; liens « Résultats » et « Mercato » dans l'en-tête et le pied de page ; 404 avec les 3 derniers articles. Déjà existants et non refaits : classements L1/L2/L3 (pages compétitions), données structurées, sitemap dynamique, calendrier des prochains matchs. Dépôt d'attentes pour Krokmou : `A-FAIRE-krokmou-ce-que-claude-code-attend-2026-12-31.md` (Drive 05).
 
-*Dernière mise à jour : 29 décembre 2026*
+- **1er janvier 2027, article id 146 « Coupe de France, les 16es arrivent : les petits rêvent d'exploit »** (demande Jérôme/Krokmou, Drive 05) : programme officiel FFF des 16es intégré (`data/matchs.json` : Nîmes–Montpellier avancé au vendredi 8 à 20h45, Thaon–OM « France 3 et beIN SPORTS »), mentions « à confirmer » retirées de `coupe-de-france.php` (date_maj 2027-01-01, tirage des 8es dimanche 10 janvier 20h-20h30) et de l'article Endoume (id 140) ; vignette fournie 1200×675 ; liens retour depuis id 140 et id 133 (Concarneau) et depuis la page Coupe ; validate-data et check-duplicate OK.
+
+*Dernière mise à jour : 1er janvier 2027*
